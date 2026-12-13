@@ -6,6 +6,46 @@ Every flag here is a **lead to check, not a verdict**.
 
 > **Self-check, 2026-12-12 (same day).** A second pass over this report found errors, now fixed: C328 and C364 were marked supported but each has a clause no readable cited source shows (now partly supported); C383 was counted as supported while named as an error (now partly supported); spot-checking carried rows moved C274 from unsupported to partly supported; C223 has a second bad example (generosity is not among the 48 definitions); and the fetch gap was not a 400 s cap problem, because the Wayback fallback returned no data for every source. Counts below are the corrected ones. The first version is commit d0dadee. The article's text, the source's text, and the audit's reading are kept in separate columns. All judgments were made by one Grok Bot session. No person checked any row, and no step was blind.
 
+## Full re-read, 2026-12-12 (supersedes the carried-forward counts below)
+
+Jason asked for a ground-up re-read of the 385 carried rows. Every one of the 401 sentences now has a verdict set this pass against source text fetched or cached this pass ([data/pass2_full_verdicts.csv](data/pass2_full_verdicts.csv)). **0 rows are carried forward.** Every flag is still a lead to check, not a verdict.
+
+**How it was judged (plain account).**
+- `scripts/evidence_full.py` pulled, for each cited sentence, the best-matching windows from each cited source and listed the dates, numbers, names and quoted phrases that do not appear anywhere in the cited source text.
+- 75 rows were read by this Grok Bot session against those excerpts, targeted searches of the source file, or the Elwes *Ethics* (29 of the first 30 cited sentences, the Part III block, the changed sentences, the named errors, and every row the model called unsupported or miscited).
+- 225 rows were classified by a small decision model reading the same excerpts with the same written criteria, and were **not** each re-read by hand. Treat those verdicts as a first screen. Of the 36 rows the model called unsupported or miscited, this session kept 16 and changed 20 (14 on reading, 6 to unverifiable because their only source was an abstract or landing page); one model 'supported' call (C038) was also overruled. So the model rows carry real error.
+- 27 rows are unverifiable by rule: none of their cited sources gave readable text, or the only text was a publisher abstract or landing page.
+- Criteria: supported = every substantive claim in the sentence is in the readable cited source(s); partly supported = core claim there, but a date, name, quote or detail is missing or overstated; unsupported = contradicted, or main point absent; miscited = source about something else; unverifiable = no readable source text.
+- `scripts/build_full_verdicts.py` fails unless all 401 rows are present and every stored source excerpt is a verbatim substring of its cached source file (0 failures). `scripts/build_pass2_checks.py` re-verified the 19 quotes in `data/pass2_checks.csv`.
+
+**Sources.** Readable text for 154 of 169 sources, up from 107: 109 full pages fetched on 2026-12-12 ([39] recovered with browser-like headers, [141] via a second fetcher), 2 short location pages ([42], [43]), 6 Oxford abstract pages ([21], [24], [37], [41], [114], [117]; abstracts only), and 37 sources whose live fetch failed today but whose same URL was cached by pass 1 on 2026-10-15 (marked as such). Wayback still returned HTTP 000. For judging, these were treated as abstract or landing pages, not as source text: [8], [11], [21], [24], [33], [37], [41], [56], [76], [108], [109], [111], [114], [117], [129]. 15 sources stay unreadable: [4], [7], [31], [35], [94], [95], [97], [120], [125], [127], [152], [153], [157], [161], [169]. Full record: [data/fetch_log_full.csv](data/fetch_log_full.csv).
+
+| Verdict | Pass 1 as linked (2026-10-15) | Pass 2 carried forward (2060b5c) | Pass 2 full re-read |
+|---|---:|---:|---:|
+| supported | 30 | 140 | 103 |
+| partly supported | 81 | 129 | 179 |
+| unsupported | 73 | 36 | 18 |
+| miscited | 94 | 0 | 0 |
+| unverifiable | 47 | 22 | 27 |
+| uncited | 76 | 74 | 74 |
+
+**122 of 401 rows changed** from the carried-forward pass 2: supported to partly supported 56; unsupported to partly supported 23; partly supported to supported 22; partly supported to unsupported 7; partly supported to unverifiable 4; unverifiable to partly supported 4; unsupported to unverifiable 3; supported to unverifiable 2; supported to unsupported 1. Most of the shift is stricter scoring: many pass 1 'supported' rows hold their core claim but have a date, name or detail the cited text does not show.
+
+**Notable rows (article / source / audit read).**
+- **C120.** Article: interred 25 February 1677 in the Nieuwe Kerk "near the tomb of Grotius" [50]. Source ([50], pass 1 cache): "Spinoza was buried on 25 February in a rented vault in the Nieuwe Kerk, The Hague, close to the grave of Johan de Witt." Read: partly supported; the source names de Witt, not Grotius.
+- **C173, C177.** Article: Spinoza's example is 2 + 2 = 4 [71]. Elwes E2P40 note 2: "everyone can see that the fourth proportional is six". Read: unsupported (example misstated).
+- **C038.** Article: decree read in Hebrew and Portuguese with curses from Deuteronomy [19]. The cited text does not show those three details. Read: partly supported (carried pass 2 had unsupported; the model screen said supported, overruled here).
+- **C278.** Article: the Bible's authors accommodated their teaching to ordinary people [46]. No "accommodat" or equivalent passage in [46] (SEP political philosophy entry). Read: unsupported (carried pass 2 had supported). The claim is a standard reading of the TTP; the citation does not carry it.
+- **C300, C374.** Influence on Hegel and Einstein [60]; Mendelssohn and the Haskalah [142]: those names are not in the cited text. Read: unsupported.
+- **C368.** "1678 papal condemnation" [137]–[139]: not in the cited text. Read: partly supported (the d'Holbach/underground thread is there in part).
+- **C383.** "1929 interview" [148][149]: [148]: "Einstein, when asked by Rabbi Herbert S. Goldstein whether he believed in God, responded:" Read: partly supported.
+- **C223, C221, C220, C222, C209, C328, C364:** as in the table further down; unchanged by the full re-read.
+- **Upgrades:** 22 rows moved from partly supported to supported and 23 from unsupported to partly supported, mostly because a source unreadable in pass 1 (for example [6], [39], [144]) now reads.
+
+**Limits of the full re-read.** One Grok Bot session plus a small decision model; nothing blind or independent, and no person checked a row. Excerpt retrieval can miss the passage that supports a claim, which biases toward partly supported. Pass 1 repeat checks agreed on 55–68% of rows, so expect the fine counts to move on a second reader. TTP, TP and letters were judged against the cited secondary pages, not a primary text.
+
+The sections below are the earlier carried-forward version of this report, kept for the record; their counts are superseded by the table above.
+
 ## Scope
 
 - **Article:** https://grokipedia.com/page/Baruch_Spinoza. `curl` on 2026-12-12 returned HTTP 200 with no redirect, 106,338 bytes. That is much smaller than the 631,317 bytes on 2026-10-15, but `grokaudit.py parse` still finds the full article.
@@ -111,6 +151,8 @@ Run record: [idea_detection/RUN_SUMMARY.md](idea_detection/RUN_SUMMARY.md).
 | `data/claims.csv`, `sources.csv`, `structure.json`, `offset_probe.csv` | `grokaudit.py parse` of the snapshot |
 | `data/marker_mapping_vs_pass1.csv` | per-marker URL now vs pass 1 intended URL |
 | `data/pass2_checks.csv` | the 19 rows re-read this pass (incl. self-check changes) |
+| `data/pass2_full_verdicts.csv` | full re-read: verdict for all 401 sentences, prior verdicts, how judged, verbatim source excerpt, note |
+| `data/fetch_log_full.csv` | fetch status and method for all 169 sources (full re-read) |
 | `data/pass2_spotcheck.csv` | self-check spot check of 17 carried rows (14 drawn at random by verdict, seed 1212, plus C120, C368, C383) |
 | `data/fetch_log.csv`, `data/source_cache_manifest.csv` | refetch record, cache hashes |
 | `scripts/` | diff, md, refetch and check builders |

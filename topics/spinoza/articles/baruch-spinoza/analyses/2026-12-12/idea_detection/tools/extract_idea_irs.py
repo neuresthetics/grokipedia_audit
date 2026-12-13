@@ -10,13 +10,14 @@ Does not modify fallacy_catalog.
 """
 from __future__ import annotations
 
+import os
 import json
 import re
 import sys
 from pathlib import Path
 
 # Import validator from package (read-only)
-sys.path.insert(0, "/workspace/fallacy_catalog")
+sys.path.insert(0, os.environ.get("FALLACY_CATALOG", "fallacy_catalog"))
 from idea_detection.ir import validate  # noqa: E402
 
 SPEAKER_RE = re.compile(

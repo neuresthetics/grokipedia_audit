@@ -13,7 +13,7 @@
 | Topic | Run | Summary |
 |---|---|---|
 | Circumcision | [fallacy_catalog benchmark, 2026-10-08](topics/circumcision/runs/2026-10-08_fallacy_catalog/README.md) ([walkthrough](topics/circumcision/runs/2026-10-08_fallacy_catalog/WALKTHROUGH.md)) | 58 articles checked for fallacies by three AI reviewers; flags are leads, not verdicts. |
-| Spinoza | [pass 2, 2026-12-12](topics/spinoza/articles/baruch-spinoza/analyses/2026-12-12/README.md) (pass 1: [2026-10-15](topics/spinoza/articles/baruch-spinoza/analyses/2026-10-15/README.md)) | The live page fixed its footnote offset (0 miscited, down from 94). Working as-linked counts: 140 supported, 129 partly, 36 unsupported; 385 of 401 rows are carried from pass 1 without a re-read. Named content errors remain. idea_detection: 27 leads, none a reasoning fault on a manual read. |
+| Spinoza | [pass 2, 2026-12-12](topics/spinoza/articles/baruch-spinoza/analyses/2026-12-12/README.md) (pass 1: [2026-10-15](topics/spinoza/articles/baruch-spinoza/analyses/2026-10-15/README.md)) | The live page fixed its footnote offset (0 miscited, down from 94). Full re-read of all 401 rows (0 carried): 103 supported, 179 partly, 18 unsupported, 27 unverifiable. Named content errors remain. idea_detection: 27 leads, none a reasoning fault on a manual read. |
 
 ![Spinoza headline chart: same 401 sentences, citations as linked vs with the footnote shift undone](docs/img/spinoza/2026-10-15/headline_content_vs_citations.png)
 

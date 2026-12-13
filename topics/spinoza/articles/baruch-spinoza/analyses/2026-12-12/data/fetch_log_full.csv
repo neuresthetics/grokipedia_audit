@@ -1,0 +1,170 @@
+n,url,readable,kind,method,fetched,note
+1,https://research.rug.nl/files/71388054/Oberto_Marrama_Spinoza_Type_C.pdf,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 1),2026-10-15,"2026-12-12 live fetch failed (live HTTP 403; wayback HTTP 000, 0 chars); 43563 bytes from the 2026-10-15 fetch"
+2,https://www.tau.ac.il/~kasher/pspin.htm,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,122527 bytes
+3,https://www.neh.gov/article/why-spinoza-was-excommunicated,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,25242 bytes
+4,https://pubs.lib.umn.edu/index.php/aisthesis/article/view/50/35,no,,httpFetch + webFetch retries (2026-12-12); Wayback HTTP 000,,"httpFetch 200, 261 chars; webFetch 72 chars"
+5,https://www.merriam-webster.com/dictionary/Spinozism,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 153),2026-10-15,"2026-12-12 live fetch failed (live HTTP 403; wayback HTTP 000, 0 chars); 2944 bytes from the 2026-10-15 fetch"
+6,https://www.cambridge.org/core/books/spinozas-theologicalpolitical-treatise/F44C8F0EA7402357FDA89BA79FDF3A9E,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,76071 bytes
+7,https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119538349.ch1,no,,httpFetch + webFetch retries (2026-12-12); Wayback HTTP 000,,"httpFetch 403, 58 chars; webFetch error Error: Fetch timed out while retrieving content"
+8,https://www.cambridge.org/core/books/cambridge-companion-to-spinoza/spinozas-contribution-to-biblical-scholarship/21DCD738A57D5E689F78E90ABF96A081,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,8551 bytes
+9,https://www.jewishencyclopedia.com/articles/13964-Spinoza-baruch-benedict-de-spinoza,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,52774 bytes
+10,https://assets.cambridge.org/97805218/36203/excerpt/9780521836203_excerpt.pdf,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,30591 bytes
+11,https://www.cambridge.org/core/books/cambridge-companion-to-spinoza/spinozas-life/BB01FADE7D59D6E2A767D8481F875D4A,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,8194 bytes
+12,https://iep.utm.edu/spinoza/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,73389 bytes
+13,https://plato.stanford.edu/entries/spinoza/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,94288 bytes
+14,https://www.encyclopedia.com/people/philosophy-and-religion/philosophy-biographies/baruch-spinoza,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,76982 bytes
+15,https://spinozaweb.org/people/4,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,6963 bytes
+16,https://philosophynow.org/issues/56/Spinoza_Cursed_be_he_by_day_and_cursed_be_he_by_night,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,24759 bytes
+17,https://www.commentary.org/articles/yirmiahu-yovel/why-spinoza-was-excommunicated/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,37894 bytes
+18,https://monoskop.org/Baruch_Spinoza,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,43935 bytes
+19,https://capone.mtsu.edu/rbombard/RB/PDFs/Excommunication.pdf,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,4088 bytes
+20,https://www.thetorah.com/article/spinoza-who-wrote-the-bible-determines-how-we-read-it,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,4747 bytes
+21,https://academic.oup.com/book/2301/chapter/142428684,yes,abstract or landing page only,webFetch,2026-12-12,"httpFetch 403, 58 chars; webFetch 1640 chars"
+22,https://www.stephenhicks.org/2017/05/14/why-spinoza-was-excommunicated/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,5741 bytes
+23,https://www.jtsa.edu/torah/intra-jewish-censorship/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,8703 bytes
+24,https://academic.oup.com/book/46634/chapter/410072453,yes,abstract or landing page only,webFetch,2026-12-12,"httpFetch 403, 58 chars; webFetch 1982 chars"
+25,https://justinmurphy.studio/spinoza/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,64344 bytes
+26,https://spinozakringlier.weebly.com/collectie-mdj.html,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,306771 bytes
+27,https://kvond.files.wordpress.com/2008/12/spinozas-life-and-works-by-w-n-a-klever5.pdf,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,125570 bytes
+28,https://philarchive.org/archive/RICSBA-2,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 27),2026-10-15,"2026-12-12 live fetch failed (live HTTP 403; wayback HTTP 000, 0 chars); 517092 bytes from the 2026-10-15 fetch"
+29,https://jamanetwork.com/journals/jamaophthalmology/fullarticle/413771,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 28),2026-10-15,"2026-12-12 live fetch failed (live HTTP 403; wayback HTTP 000, 0 chars); 18784 bytes from the 2026-10-15 fetch"
+30,https://louiseboscacci.net/wp-content/uploads/2016/01/1_louise_boscacci_spinoza_lens_maker_120915_boscaccipublications2015.pdf,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,13388 bytes
+31,https://www.ajo.com/article/S0002-9394%2813%2900806-4/fulltext,no,,httpFetch + webFetch retries (2026-12-12); Wayback HTTP 000,,"httpFetch 403, 58 chars; webFetch error ToolError: Error fetching URL https://www.ajo.com/article/S0002-9394%2813%290080"
+32,https://kvond.wordpress.com/2008/07/15/did-the-huygenses-buy-spinozas-lens-polishing-technique/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,35586 bytes
+33,https://academic.oup.com/book/32889/chapter/276470306,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 32),2026-10-15,"2026-12-12 live fetch failed (live HTTP 403; wayback HTTP 000, 0 chars); 60362 bytes from the 2026-10-15 fetch"
+34,https://www.thecollector.com/who-was-baruch-spinoza-philosopher/,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 33),2026-10-15,"2026-12-12 live fetch failed (live HTTP 429; wayback HTTP 000, 0 chars); 9968 bytes from the 2026-10-15 fetch"
+35,https://www.wsj.com/articles/spinoza-a-heretical-and-modern-mind-11602283456,no,,httpFetch + webFetch retries (2026-12-12); Wayback HTTP 000,,"httpFetch 401, 51 chars; webFetch error Error: Fetch timed out while retrieving content"
+36,https://spinozaweb.org/locations/6,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,5456 bytes
+37,https://academic.oup.com/book/46634/chapter/410073059,yes,abstract or landing page only,webFetch,2026-12-12,"httpFetch 403, 58 chars; webFetch 2059 chars"
+38,https://spinozaweb.org/locations/7,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,2606 bytes
+39,https://workersliberty.org/story/2022-10-18/spinoza-rebels-life,yes,full page,httpFetch (browser-like headers),2026-12-12,"httpFetch 200, 14512 chars"
+40,https://www.newadvent.org/cathen/14217a.htm,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,27744 bytes
+41,https://academic.oup.com/book/46634/chapter/410073711,yes,abstract or landing page only,webFetch,2026-12-12,"httpFetch 403, 58 chars; webFetch 2408 chars"
+42,https://spinozaweb.org/locations/9,yes,"short page, full content",httpFetch (browser-like headers),2026-12-12,"httpFetch 200, 957 chars (short location page, full page content)"
+43,https://spinozaweb.org/locations/8,yes,"short page, full content",httpFetch (browser-like headers),2026-12-12,"httpFetch 200, 1189 chars (short location page, full page content)"
+44,https://www.historyofholland.com/spinoza.html,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,3711 bytes
+45,https://oll.libertyfund.org/titles/elwes-the-chief-works-of-benedict-de-spinoza-vol-1,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,6542 bytes
+46,https://plato.stanford.edu/entries/spinoza-political/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,87728 bytes
+47,https://www.newyorker.com/magazine/2024/02/12/baruch-spinoza-and-the-art-of-thinking-in-dangerous-times,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,23797 bytes
+48,https://sacred-texts.com/phi/spinoza/corr/corr51.htm,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,7339 bytes
+49,https://www.britannica.com/biography/Benedict-de-Spinoza/The-period-of-the-Ethics,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 48),2026-10-15,"2026-12-12 live fetch failed (live HTTP 403; wayback HTTP 000, 0 chars); 14425 bytes from the 2026-10-15 fetch"
+50,http://emlo-portal.bodleian.ox.ac.uk/collections/?catalogue=baruch-spinoza,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 49),2026-10-15,"2026-12-12 live fetch failed (live HTTP 000; wayback HTTP 000, 0 chars); 6168 bytes from the 2026-10-15 fetch"
+51,https://www.earlymoderntexts.com/assets/pdfs/spinoza1661.pdf,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,553035 bytes
+52,https://www.faculty.umb.edu/gary_zabel/Courses/Spinoza/Texts/Spinoza/let1532.htm,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 51),2026-10-15,"2026-12-12 live fetch failed (live HTTP 404; wayback HTTP 000, 0 chars); 8587 bytes from the 2026-10-15 fetch"
+53,https://faculty.umb.edu/gary_zabel/Courses/Spinoza/Texts/Spinoza/let2173.htm,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 52),2026-10-15,"2026-12-12 live fetch failed (live HTTP 404; wayback HTTP 000, 0 chars); 3984 bytes from the 2026-10-15 fetch"
+54,https://newt.to/benedict.spinoza/mgaUl6Q4Rv/qzVrilfiG8,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 53),2026-10-15,"2026-12-12 live fetch failed (live HTTP 000; wayback HTTP 000, 0 chars); 6699 bytes from the 2026-10-15 fetch"
+55,https://sacred-texts.com/phi/spinoza/corr/corr53.htm,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,6934 bytes
+56,https://sacred-texts.com/phi/spinoza/corr/index.htm,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,7682 bytes
+57,https://api.pageplace.de/preview/DT0400.9780429615344_A37370821/preview-9780429615344_A37370821.pdf,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,71151 bytes
+58,https://kvond.wordpress.com/2008/09/05/spinoza-and-tuberculosis-disease-and-devotion/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,32320 bytes
+59,https://euppublishingblog.com/2018/11/11/5-things-you-never-knew-about-spinoza/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,11485 bytes
+60,https://iep.utm.edu/spinoz-m/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,58737 bytes
+61,https://plato.stanford.edu/entries/spinoza-physics/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,110435 bytes
+62,https://ncfbusinesssolutions.files.wordpress.com/2015/06/comparative-philosophy-sample.pdf,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,25819 bytes
+63,https://www.marxists.org/reference/subject/philosophy/works/ne/ethics.htm,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,502033 bytes
+64,https://quod.lib.umich.edu/cgi/p/pod/dod-idx/spinoza-on-extension.pdf?c=phimp;idno=3521354.0015.014;format=pdf,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 63),2026-10-15,"2026-12-12 live fetch failed (live HTTP 403; wayback HTTP 000, 0 chars); 147556 bytes from the 2026-10-15 fetch"
+65,https://www.cambridge.org/core/books/cambridge-companion-to-descartes-meditations/descartes-dualism-and-its-relation-to-spinozas-metaphysics/22A4E6AF3C9145AA35D16FA4473B3334,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,7728 bytes
+66,https://philarchive.org/archive/VANTPI-15,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 65),2026-10-15,"2026-12-12 live fetch failed (live HTTP 403; wayback HTTP 000, 0 chars); 118188 bytes from the 2026-10-15 fetch"
+67,https://www.rochester.edu/college/faculty/alisonpeterman/Embodiment.pdf,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,82955 bytes
+68,https://www.thecollector.com/spinoza-mind-body-problem/,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 67),2026-10-15,"2026-12-12 live fetch failed (live HTTP 429; wayback HTTP 000, 0 chars); 12733 bytes from the 2026-10-15 fetch"
+69,https://works.hcommons.org/records/bzknm-1ea67/files/06-long-rhetoric-of-geometrical-method.pdf,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 68),2026-10-15,"2026-12-12 live fetch failed (live HTTP 302; wayback HTTP 000, 0 chars); 46409 bytes from the 2026-10-15 fetch"
+70,https://plato.stanford.edu/entries/spinoza-epistemology-mind/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,93347 bytes
+71,https://iep.utm.edu/spino-ep/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,53050 bytes
+72,https://www.faculty.umb.edu/gary_zabel/Courses/Spinoza/Texts/Spinoza/e2e.htm,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 71),2026-10-15,"2026-12-12 live fetch failed (live HTTP 404; wayback HTTP 000, 0 chars); 16010 bytes from the 2026-10-15 fetch"
+73,https://philarchive.org/archive/GRERAK-2,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 72),2026-10-15,"2026-12-12 live fetch failed (live HTTP 403; wayback HTTP 000, 0 chars); 46661 bytes from the 2026-10-15 fetch"
+74,https://iep.utm.edu/geo-meth/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,54494 bytes
+75,https://www.earlymoderntexts.com/assets/pdfs/spinoza1665.pdf,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,661934 bytes
+76,https://www.cambridge.org/core/books/cambridge-spinoza-lexicon/geometrical-method/9398330A75DFFA68CBD1FD771DA4A924,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,10670 bytes
+77,https://read.dukeupress.edu/poetics-today/article/28/3/443/20937/The-Geometrical-Method-in-Spinoza-s-Ethics,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 76),2026-10-15,"2026-12-12 live fetch failed (live HTTP 403; wayback HTTP 000, 0 chars); 6067 bytes from the 2026-10-15 fetch"
+78,https://www.gutenberg.org/files/3800/3800-h/3800-h.htm,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,529171 bytes
+79,https://plato.stanford.edu/entries/spinoza-psychological/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,68678 bytes
+80,https://iep.utm.edu/spinoza-free-will-determinism/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,107755 bytes
+81,https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3#Definition_3,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,132280 bytes
+82,https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3#Preface,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,132275 bytes
+83,https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3#Proposition_9,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,132281 bytes
+84,https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3#Proposition_11_Scholium,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,132291 bytes
+85,https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3#Proposition_13_Scholium,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,132291 bytes
+86,https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3#Definition_2,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,132280 bytes
+87,https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3#Proposition_1,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,132281 bytes
+88,https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3#Proposition_59_Scholium,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,132291 bytes
+89,https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3#Proposition_59,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,132282 bytes
+90,https://www.uky.edu/~look/essays/PPP.pdf,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,55626 bytes
+91,https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3#Definitions_of_the_Emotions,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,132295 bytes
+92,https://ndpr.nd.edu/reviews/spinoza-on-human-freedom-reason-autonomy-and-the-good-life/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,18740 bytes
+93,http://www.quebecoislibre.org/06/060507-2.htm,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 83),2026-10-15,"2026-12-12 live fetch failed (live HTTP 000; wayback HTTP 000, 0 chars); 31759 bytes from the 2026-10-15 fetch"
+94,https://www.tandfonline.com/doi/abs/10.1080/09672559.2022.2136734,no,,httpFetch + webFetch retries (2026-12-12); Wayback HTTP 000,,"httpFetch 403, 58 chars; webFetch error Error: Fetch timed out while retrieving content"
+95,https://compass.onlinelibrary.wiley.com/doi/abs/10.1111/phc3.12838,no,,httpFetch + webFetch retries (2026-12-12); Wayback HTTP 000,,"httpFetch 403, 58 chars; webFetch error Error: Fetch timed out while retrieving content"
+96,https://plato.stanford.edu/entries/emotions-17th18th/LD5Spinoza.html,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,29804 bytes
+97,https://www.researchgate.net/publication/365019103_The_Intellectual_Love_of_God_in_Spinoza,no,,httpFetch + webFetch retries (2026-12-12); Wayback HTTP 000,,"httpFetch 403, 361 chars; webFetch error Error: Fetch timed out while retrieving content"
+98,https://www.thecollector.com/what-was-baruch-spinoza-concept-freedom/,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 88),2026-10-15,"2026-12-12 live fetch failed (live HTTP 429; wayback HTTP 000, 0 chars); 9844 bytes from the 2026-10-15 fetch"
+99,https://www.earlymoderntexts.com/assets/pdfs/spinoza1669.pdf,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,742357 bytes
+100,https://en.wikisource.org/wiki/Theologico-Political_Treatise_1862/Chapter_14,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,23301 bytes
+101,https://faculty.umb.edu/gary_zabel/Courses/Spinoza/Texts/Spinoza/tpt16.htm,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 91),2026-10-15,"2026-12-12 live fetch failed (live HTTP 404; wayback HTTP 000, 0 chars); 35636 bytes from the 2026-10-15 fetch"
+102,https://iep.utm.edu/spin-pol/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,39734 bytes
+103,https://www.mdpi.com/2409-9287/6/3/67,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,54959 bytes
+104,https://www.philosophers.world/spinoza/ethics.html,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,5159 bytes
+105,http://dbanach.com/archive/mickelsen/spinozas_method.html,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 95),2026-10-15,"2026-12-12 live fetch failed (live HTTP 000; wayback HTTP 000, 0 chars); 24228 bytes from the 2026-10-15 fetch"
+106,https://daily.jstor.org/nice-guy-spinoza-finishes-first/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,11369 bytes
+107,https://www.hackettpublishing.com/the-complete-works,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,7322 bytes
+108,https://www.cambridge.org/core/books/cambridge-spinoza-lexicon/short-treatise-on-god-man-and-his-wellbeing/524C1FD0D2A30DAA64BBE499D4118D7D,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,10833 bytes
+109,https://www.cambridge.org/core/books/cambridge-spinoza-lexicon/treatise-on-the-emendation-of-the-intellect/E931822ABFB48CF29805A8E4E18486F8,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,10946 bytes
+110,https://www.gutenberg.org/files/1016/1016-h/1016-h.htm,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,95030 bytes
+111,https://hackettpublishing.com/principles-of-cartesian-philosophy,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,4400 bytes
+112,https://www.spinozaweb.org/letters/77,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,2244 bytes
+113,https://www.caute.lautre.net/hyperspinoza/Lettre-46-Spinoza-a-Leibniz-9-novembre-1671,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,18694 bytes
+114,https://academic.oup.com/book/46634/chapter/410082358,yes,abstract or landing page only,webFetch,2026-12-12,"httpFetch 403, 58 chars; webFetch 2136 chars"
+115,https://philosophynow.org/issues/151/Was_Spinoza_Actually_An_Atheist,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,15229 bytes
+116,https://philarchive.org/archive/PETSMO-2,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 103),2026-10-15,"2026-12-12 live fetch failed (live HTTP 403; wayback HTTP 000, 0 chars); 46606 bytes from the 2026-10-15 fetch"
+117,https://academic.oup.com/book/58063/chapter/477641569,yes,abstract or landing page only,webFetch,2026-12-12,"httpFetch 403, 58 chars; webFetch 2314 chars"
+118,https://philarchive.org/archive/GOOSNAv1,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 105),2026-10-15,"2026-12-12 live fetch failed (live HTTP 403; wayback HTTP 000, 0 chars); 128156 bytes from the 2026-10-15 fetch"
+119,https://newhumanist.org.uk/articles/964/spinoza-the-atheist,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,7403 bytes
+120,https://academic.oup.com/fs/article/77/1/121/6754813,no,,httpFetch + webFetch retries (2026-12-12); Wayback HTTP 000,,"httpFetch 403, 58 chars; webFetch error ToolError: Error fetching URL https://academic.oup.com/fs/article/77/1/121/67548"
+121,https://philarchive.org/archive/MELTCO-14,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 108),2026-10-15,"2026-12-12 live fetch failed (live HTTP 403; wayback HTTP 000, 0 chars); 90971 bytes from the 2026-10-15 fetch"
+122,https://alioshabielenberg.com/spinoza-conatus-and-ethics-in-a-world-of-absolute-necessity/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,23262 bytes
+123,https://philarchive.org/archive/LUCSEF-2,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 110),2026-10-15,"2026-12-12 live fetch failed (live HTTP 403; wayback HTTP 000, 0 chars); 26363 bytes from the 2026-10-15 fetch"
+124,https://journals.ku.edu/auslegung/article/download/12910/12206/25541,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,29477 bytes
+125,https://www.jstor.org/stable/44148500,no,,httpFetch + webFetch retries (2026-12-12); Wayback HTTP 000,,"httpFetch 200, 303 chars; webFetch error ToolError: Error fetching URL https://www.jstor.org/stable/44148500: WebFetch co"
+126,https://www.quod.lib.umich.edu/e/ergo/12405314.0002.015/--leibniz-spinoza-and-an-alleged-dilemma-for-rationalists?rgn=main%3Bview=fulltext,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 113),2026-10-15,"2026-12-12 live fetch failed (live HTTP 403; wayback HTTP 000, 0 chars); 81923 bytes from the 2026-10-15 fetch"
+127,https://www.jstor.org/stable/2180831,no,,httpFetch + webFetch retries (2026-12-12); Wayback HTTP 000,,"httpFetch 200, 303 chars; webFetch error ToolError: Error fetching URL https://www.jstor.org/stable/2180831: WebFetch cou"
+128,https://jmphil.org/article/id/2133/,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 115),2026-10-15,"2026-12-12 live fetch failed (live 200 but 270 chars / bot wall; wayback HTTP 000, 0 chars); 90299 bytes from the 2026-10-15 fetch"
+129,https://muse.jhu.edu/article/388281/summary,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 116),2026-10-15,2026-12-12 live fetch failed (stub); 6772 bytes from the 2026-10-15 fetch
+130,https://www.3-16am.co.uk/articles/having-cake-and-eating-it-with-hume-and-spinoza,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,33184 bytes
+131,https://philosophy.stackexchange.com/questions/65802/what-are-some-critiques-of-spinoza-that-are-generally-regarded-as-holding-weight,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 118),2026-10-15,2026-12-12 live fetch failed (stub); 12322 bytes from the 2026-10-15 fetch
+132,https://www.crisiscritique.org/storage/app/media/2021-07-09/60e83c3c0bb0d077702222.pdf,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,72770 bytes
+133,https://casopisi.junis.ni.ac.rs/index.php/FUPhilSocPsyHist/article/viewFile/3435/2116,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,38957 bytes
+134,https://www.ias.edu/ideas/2007/israel-spinoza,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 120),2026-10-15,2026-12-12 live fetch failed (stub); 8219 bytes from the 2026-10-15 fetch
+135,https://www.mhra.org.uk/pdf/wph-2-1.pdf,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,22489 bytes
+136,https://www.leftvoice.org/spinozas-radical-enlightenment/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,31633 bytes
+137,https://essentialscholars.org/enlightenment,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,24040 bytes
+138,https://www.citizenphilosophy.net/Baruch_Spinoza.html,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,158555 bytes
+139,https://marxist.com/the-enlightenment-and-spinoza-s-revolutionary-rationalism.htm,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,36973 bytes
+140,https://blogs.timesofisrael.com/for-gods-sake-remove-the-ban-on-spinoza/,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 126),2026-10-15,2026-12-12 live fetch failed (stub); 15749 bytes from the 2026-10-15 fetch
+141,https://www.jewishnews.co.uk/spinoza-writ-is-still-valid/,yes,full page,webFetch,2026-12-12,"httpFetch 403, 58 chars; webFetch 2655 chars"
+142,https://jewishstudies.washington.edu/jewish-history-and-thought/marc-cohen-reconsidering-spinoza/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,8060 bytes
+143,https://www.equip.org/articles/baruch-spinozas-scientific-pantheism/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,18811 bytes
+144,http://engelsbergideas.com/essays/the-salvation-of-spinoza/,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 130),2026-10-15,2026-12-12 live fetch failed (stub); 18799 bytes from the 2026-10-15 fetch
+145,https://www.reddit.com/r/askphilosophy/comments/92vv83/how_did_christian_spinozists_reconcile_spinozas/,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 131),2026-10-15,2026-12-12 live fetch failed (stub); 16599 bytes from the 2026-10-15 fetch
+146,https://www.reasonablefaith.org/podcasts/defenders-podcast-series-3/s3-doctrine-of-creation/doctrine-of-creation-part-16,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,31509 bytes
+147,https://jewishstudies.washington.edu/jewish-history-and-thought/spinoza-heretic-or-theologian/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,12878 bytes
+148,https://philosophybreak.com/articles/pantheism-spinoza-and-the-god-that-einstein-believed-in/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,7861 bytes
+149,https://www.prospectmagazine.co.uk/culture/37996/spinozas-god-einstein-believed-in-it-but-what-was-it,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,14287 bytes
+150,https://sites.dartmouth.edu/dujs/2013/11/03/einsteins-bad-love-poem-2/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,6615 bytes
+151,https://donaldrobertson.name/2014/04/18/spinozas-philosophical-psychotherapy/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,50132 bytes
+152,https://www.papertrell.com/apps/preview/The-Handy-Psychology-Answer-Book/Handy%2520Answer%2520book/How-did-Spinoza-contribute-to-the-history-of-psychology/001137018/content/SC/52cafee382fad14abfa5c2e0_default.html,no,,httpFetch + webFetch retries (2026-12-12); Wayback HTTP 000,,"httpFetch 500, 75 chars; webFetch error ToolError: Error fetching URL https://www.papertrell.com/apps/preview/The-Handy-"
+153,https://psycnet.apa.org/record/1972-30054-001,no,,httpFetch + webFetch retries (2026-12-12); Wayback HTTP 000,,"httpFetch 200, 83 chars; webFetch error ToolError: Error fetching URL https://psycnet.apa.org/record/1972-30054-001: Web"
+154,https://phil.washington.edu/research/publications/spinozas-political-philosophy,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,7225 bytes
+155,https://curate.nd.edu/ndownloader/files/43576095/1,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 141),2026-10-15,2026-12-12 live fetch failed (stub); 563554 bytes from the 2026-10-15 fetch
+156,https://ndpr.nd.edu/reviews/becoming-political-spinozas-vital-republicanism-and-the-democratic-power-of-judgment/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,11143 bytes
+157,https://www.researchgate.net/publication/395745031_What_kind_of_monism_is_Spinoza%27s-A_new_analysis,no,,httpFetch + webFetch retries (2026-12-12); Wayback HTTP 000,,"httpFetch 403, 361 chars; webFetch error Error: Fetch timed out while retrieving content"
+158,https://www.semanticscholar.org/paper/Spinoza%25E2%2580%2599s-%25E2%2580%2598Infinite-Modes%25E2%2580%2599-Reconsidered-Primus/e48feb39a2a7369058144078b2216f6f35118388,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 144),2026-10-15,2026-12-12 live fetch failed (stub); 8646 bytes from the 2026-10-15 fetch
+159,https://philosophynews.com/spinoza-reborn/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,3682 bytes
+160,https://www.scirp.org/journal/paperinformation?paperid=76577,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,33826 bytes
+161,https://www.researchgate.net/publication/355254529_Reconsidering_Spinoza%27s_%27Rationalism%27,no,,httpFetch + webFetch retries (2026-12-12); Wayback HTTP 000,,"httpFetch 403, 362 chars; webFetch error ToolError: Error fetching URL https://www.researchgate.net/publication/355254529"
+162,https://news.wisc.edu/qa-spinoza-probably-wouldnt-care-but-debate-over-forgiving-him-goes-on/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,9755 bytes
+163,https://www.jta.org/2015/12/10/global/3-centuries-after-excommunication-is-it-time-to-lift-ban-on-spinoza,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,10054 bytes
+164,https://www.sourcesjournal.org/articles/lifting-the-ban-spinoza-and-the-boundaries-of-belonging,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,31350 bytes
+165,https://jewishstudies.washington.edu/jewish-history-and-thought/daniel-schwartz-ban-on-spinoza/,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,9245 bytes
+166,https://www.timesofisrael.com/in-echo-of-excommunication-top-spinoza-scholar-banned-from-amsterdam-synagogue/,yes,full page (pass 1 cache),pass 1 cache of the same URL (pass 1 ref 150),2026-10-15,2026-12-12 live fetch failed (stub); 31663 bytes from the 2026-10-15 fetch
+167,https://www.mdpi.com/journal/philosophies/special_issues/Spinoza_theological_political_treatise,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,8433 bytes
+168,https://www.project-syndicate.org/onpoint/spinoza-free-thought-against-intolerance-illiberalism-by-enrique-krauze-2024-07,yes,full page,grokaudit fetch / refetch.py (2026-12-12),2026-12-12,3620 bytes
+169,https://en.wikisource.org/wiki/Ethics_(Spinoza,no,,httpFetch + webFetch retries (2026-12-12); Wayback HTTP 000,,"httpFetch 429, 740 chars; webFetch error ToolError: Error fetching URL https://en.wikisource.org/wiki/Ethics_(Spinoza: Er"
