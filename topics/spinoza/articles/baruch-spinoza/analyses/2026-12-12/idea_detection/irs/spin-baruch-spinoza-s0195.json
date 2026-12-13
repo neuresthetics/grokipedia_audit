@@ -1,0 +1,68 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0195",
+  "source_text": "In Ethics IIp25, Spinoza demonstrates that \"the idea of each modification of the human body does not involve an adequate knowledge of the external body,\" because sensory perceptions capture only effects on the perceiver, mutilating the object's true nature by omitting infinite concurrent causes. [78]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In Ethics IIp25, Spinoza demonstrates that \"the idea of each modification of the human body does not involve an adequate knowledge of the ex"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In Ethics IIp25, Spinoza demonstrates that \"the idea of each modification of the human body does not involve an adequate knowledge of the external body,\".",
+      "span": {
+        "quote": "In Ethics IIp25, Spinoza demonstrates that \"the idea of each modification of the human body does not involve an adequate knowledge of the external body,\""
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true,
+      "asserts_cause": true
+    },
+    {
+      "id": "c2",
+      "text": "Sensory perceptions capture only effects on the perceiver, mutilating the object's true nature by omitting infinite concurrent causes. [78].",
+      "span": {
+        "quote": "sensory perceptions capture only effects on the perceiver, mutilating the object's true nature by omitting infinite concurrent causes. [78]"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "asserts_cause": true
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "because sensory perceptions capture only effects on the perceiver, m"
+      },
+      "warrant": "asserted"
+    },
+    {
+      "id": "e2",
+      "type": "causes",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "causes"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

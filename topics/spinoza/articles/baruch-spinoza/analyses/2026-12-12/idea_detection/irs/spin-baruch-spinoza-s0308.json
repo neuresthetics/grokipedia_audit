@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0308",
+  "source_text": "In chapters 6\u201311, Spinoza evaluates monarchy, aristocracy, and democracy as practical regimes, prioritizing stability and the accommodation of human passions over idealized rationality.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In chapters 6\u201311, Spinoza evaluates monarchy, aristocracy, and democracy as practical regimes, prioritizing stability and the accommodation"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In chapters 6\u201311, Spinoza evaluates monarchy, aristocracy, and democracy as practical regimes, prioritizing stability and the accommodation of human passions ov.",
+      "span": {
+        "quote": "In chapters 6\u201311, Spinoza evaluates monarchy, aristocracy, and democracy as practical regimes, prioritizing stability and the accommodation of human passions ov"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

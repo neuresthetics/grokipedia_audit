@@ -1,0 +1,55 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0134",
+  "source_text": "This framework implies determinism: every mode follows with mathematical certainty from God's nature, akin to theorems from axioms in geometry (Ethics I, Proposition 29). [60]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This framework implies determinism: every mode follows with mathematical certainty from God's nature, akin to theorems from axioms in geomet"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This framework implies determinism: every mode follows with mathematical certainty from God's nature, akin to theorems from axioms in geometry (Ethics I, Propos.",
+      "span": {
+        "quote": "This framework implies determinism: every mode follows with mathematical certainty from God's nature, akin to theorems from axioms in geometry (Ethics I, Propos"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    },
+    {
+      "id": "c2",
+      "text": "This framework implies determinism: every mode follows with mathe.",
+      "span": {
+        "quote": "This framework implies determinism: every mode follows with mathe"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "instantiates",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "This framework implies determinism: every mode follows with"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

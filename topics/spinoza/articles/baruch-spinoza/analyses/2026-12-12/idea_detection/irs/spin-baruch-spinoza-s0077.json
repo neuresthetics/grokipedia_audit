@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0077",
+  "source_text": "Associates such as Adriaan Koerbagh, Theodorus Kerckring, and Burchard de Volder frequented the area, fostering intellectual exchange amid Spinoza's cautious dissemination of heterodox views to avoid persecution. [36]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Associates such as Adriaan Koerbagh, Theodorus Kerckring, and Burchard de Volder frequented the area, fostering intellectual exchange amid S"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Associates such as Adriaan Koerbagh, Theodorus Kerckring, and Burchard de Volder frequented the area, fostering intellectual exchange amid Spinoza's cautious di.",
+      "span": {
+        "quote": "Associates such as Adriaan Koerbagh, Theodorus Kerckring, and Burchard de Volder frequented the area, fostering intellectual exchange amid Spinoza's cautious di"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

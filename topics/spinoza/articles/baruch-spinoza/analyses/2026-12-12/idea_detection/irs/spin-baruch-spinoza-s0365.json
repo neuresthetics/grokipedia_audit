@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0365",
+  "source_text": "In the broader Enlightenment context, Spinoza's radical critique of organized religion and superstition in the Tractatus Theologico-Politicus (1670) laid groundwork for secular rational inquiry, inspiring Pierre Bayle's Historical and Critical Dictionary (1697), which echoed Spinozist biblical hermeneutics by questioning scriptural authority through historical analysis.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In the broader Enlightenment context, Spinoza's radical critique of organized religion and superstition in the Tractatus Theologico-Politicu"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In the broader Enlightenment context, Spinoza's radical critique of organized religion and superstition in the Tractatus Theologico-Politicus (1670) laid ground.",
+      "span": {
+        "quote": "In the broader Enlightenment context, Spinoza's radical critique of organized religion and superstition in the Tractatus Theologico-Politicus (1670) laid ground"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

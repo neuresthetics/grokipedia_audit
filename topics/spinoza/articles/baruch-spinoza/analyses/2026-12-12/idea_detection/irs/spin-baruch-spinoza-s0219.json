@@ -1,0 +1,105 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0219",
+  "source_text": "Central to Spinoza's distinction is the active-passive dichotomy: an affect is active when the mind is the adequate cause, arising from clear and distinct ideas aligned with reason, thereby enhancing self-determination; it is passive (a passion) when the mind is only a partial cause, stemming from inadequate, confused ideas of external influences that constrain or aid the body's power unpredictably. [86] [87]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Central to Spinoza's distinction is the active-passive dichotomy: an affect is active when the mind is the adequate cause, arising from clea"
+      },
+      "claim_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Central to Spinoza's distinction is the active-passive dichotomy: an affect is active when the mind is the adequate cause, arising from clear and distinct ideas.",
+      "span": {
+        "quote": "Central to Spinoza's distinction is the active-passive dichotomy: an affect is active when the mind is the adequate cause, arising from clear and distinct ideas"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "asserts_cause": true
+    },
+    {
+      "id": "c2",
+      "text": "Enhancing self-determination; it is passive (a passion) when the mind is only a partial cause, stemming from inadequate, confused ideas of external influences t.",
+      "span": {
+        "quote": "enhancing self-determination; it is passive (a passion) when the mind is only a partial cause, stemming from inadequate, confused ideas of external influences t"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true,
+      "asserts_cause": true
+    },
+    {
+      "id": "c3",
+      "text": "Aligned with reason.",
+      "span": {
+        "quote": "aligned with reason"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "thereby"
+      },
+      "warrant": "asserted"
+    },
+    {
+      "id": "e2",
+      "type": "causes",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "cause"
+      }
+    },
+    {
+      "id": "e3",
+      "type": "supports",
+      "source": "c3",
+      "target": "c2",
+      "span": {
+        "quote": "aligned with reason"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  },
+  "agents": [
+    {
+      "id": "agent_assoc",
+      "name_span": {
+        "quote": "aligned"
+      },
+      "traits": [
+        {
+          "id": "assoc1",
+          "label": "aligned with reason",
+          "span": {
+            "quote": "aligned with reason"
+          }
+        }
+      ]
+    }
+  ]
+}

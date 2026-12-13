@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0230",
+  "source_text": "Unlike sensory or imaginative knowledge, which binds the mind to mutable bodies and transient affects, intuitive knowledge (scientia intuitiva) enables the mind to view singular things under the aspect of eternity (sub specie aeternitatis), revealing their essence as modes of God's attributes and thereby generating this active joy. [96]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Unlike sensory or imaginative knowledge, which binds the mind to mutable bodies and transient affects, intuitive knowledge (scientia intuiti"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Ects, intuitive knowledge (scientia intuitiva) enables the mind to view singular things under the aspect of eternity (sub specie aeternitatis), revealing their.",
+      "span": {
+        "quote": "ects, intuitive knowledge (scientia intuitiva) enables the mind to view singular things under the aspect of eternity (sub specie aeternitatis), revealing their "
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    },
+    {
+      "id": "c2",
+      "text": "Generating this active joy. [96].",
+      "span": {
+        "quote": "generating this active joy. [96]"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "thereby"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

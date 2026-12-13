@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0259",
+  "source_text": "Individuals may dissent intellectually from theological tenets without violating piety, as long as they obey laws and scripture's universal moral commands\u2014love of God and neighbor\u2014which align with reason's dictates for self-preservation and societal peace. [101]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Individuals may dissent intellectually from theological tenets without violating piety, as long as they obey laws and scripture's universal"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "they",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Individuals may dissent intellectually from theological tenets without violating piety, as long as they obey laws and scripture's universal moral commands\u2014love.",
+      "span": {
+        "quote": "Individuals may dissent intellectually from theological tenets without violating piety, as long as they obey laws and scripture's universal moral commands\u2014love "
+      },
+      "role": "report",
+      "hedge": "weak",
+      "scope": "truth",
+      "speaker": "they"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

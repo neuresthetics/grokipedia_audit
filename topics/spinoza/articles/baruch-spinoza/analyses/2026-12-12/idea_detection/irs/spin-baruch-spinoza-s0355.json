@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0355",
+  "source_text": "Leibniz, a fellow rationalist, critiqued Spinoza's necessitarianism as undermining contingency and divine freedom, arguing that Spinoza's identification of God with an eternally determining nature precludes alternative possible worlds and fails to explain the actual world's existence over others. [125]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Leibniz, a fellow rationalist, critiqued Spinoza's necessitarianism as undermining contingency and divine freedom, arguing that Spinoza's id"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Leibniz, a fellow rationalist, critiqued Spinoza's necessitarianism as undermining contingency and divine freedom, arguing that Spinoza's identification of God.",
+      "span": {
+        "quote": "Leibniz, a fellow rationalist, critiqued Spinoza's necessitarianism as undermining contingency and divine freedom, arguing that Spinoza's identification of God "
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

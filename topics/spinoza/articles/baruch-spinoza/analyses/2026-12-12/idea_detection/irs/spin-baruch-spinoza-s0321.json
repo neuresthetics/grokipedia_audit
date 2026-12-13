@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0321",
+  "source_text": "Divided into parts on God, the soul, and human welfare, it bridges Cartesian influences with Spinoza's emerging pantheistic framework, emphasizing affects and the path to freedom through adequate knowledge.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Divided into parts on God, the soul, and human welfare, it bridges Cartesian influences with Spinoza's emerging pantheistic framework, empha"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Divided into parts on God, the soul, and human welfare, it bridges Cartesian influences with Spinoza's emerging pantheistic framework, emphasizing affects and t.",
+      "span": {
+        "quote": "Divided into parts on God, the soul, and human welfare, it bridges Cartesian influences with Spinoza's emerging pantheistic framework, emphasizing affects and t"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

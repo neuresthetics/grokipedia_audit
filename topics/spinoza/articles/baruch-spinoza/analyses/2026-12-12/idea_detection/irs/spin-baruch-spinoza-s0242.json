@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0242",
+  "source_text": "By insisting on interpretation from the \"history of the language\" and the usage of words in their original context, he treated languages like Hebrew as natural, human creations subject to ambiguity and evolution, rather than divinely perfect or transparent mediums.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "By insisting on interpretation from the \"history of the language\" and the usage of words in their original context, he treated languages lik"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "he",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "By insisting on interpretation from the \"history of the language\" and the usage of words in their original context, he treated languages like Hebrew as natural,.",
+      "span": {
+        "quote": "By insisting on interpretation from the \"history of the language\" and the usage of words in their original context, he treated languages like Hebrew as natural,"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

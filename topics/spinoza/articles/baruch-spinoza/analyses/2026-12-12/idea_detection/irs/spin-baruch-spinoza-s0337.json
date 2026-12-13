@@ -1,0 +1,59 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0337",
+  "source_text": "Contemporary critics, including the Amsterdam Jewish community that excommunicated Spinoza on July 27, 1656, and later Christian authorities who banned his Tractatus Theologico-Politicus (1670) in multiple jurisdictions by 1674, accused him of atheism for portraying God as devoid of will, intellect directed toward creation, or capacity for miracles, rendering traditional religious narratives incompatible with his deterministic naturalism. [3]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Contemporary critics, including the Amsterdam Jewish community that excommunicated Spinoza on July 27, 1656, and later Christian authorities"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "speaker": "critics"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Contemporary critics, including the Amsterdam Jewish community that excommunicated Spinoza on July 27, 1656, and later Christian authorities who banned his Trac.",
+      "span": {
+        "quote": "Contemporary critics, including the Amsterdam Jewish community that excommunicated Spinoza on July 27, 1656, and later Christian authorities who banned his Trac"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "critics",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Who.",
+      "span": {
+        "quote": "who"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "critics"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "appeals_to_source",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "who"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

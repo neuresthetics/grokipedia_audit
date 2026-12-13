@@ -1,0 +1,36 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0194",
+  "source_text": "The primary limitation of imagination lies in its inadequacy, meaning the ideas lack the intrinsic marks of truth and involve external causes beyond the mind's full comprehension.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The primary limitation of imagination lies in its inadequacy, meaning the ideas lack the intrinsic marks of truth and involve external cause"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The primary limitation of imagination lies in its inadequacy, meaning the ideas lack the intrinsic marks of truth and involve external causes beyond the mind's.",
+      "span": {
+        "quote": "The primary limitation of imagination lies in its inadequacy, meaning the ideas lack the intrinsic marks of truth and involve external causes beyond the mind's "
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true,
+      "asserts_cause": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

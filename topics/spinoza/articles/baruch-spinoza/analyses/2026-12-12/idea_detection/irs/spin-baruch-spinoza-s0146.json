@@ -1,0 +1,55 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0146",
+  "source_text": "Finite extended modes, like particular objects, participate in this infinite extension but depend on it for their existence and conceivability, preserving the unity of substance across all modifications.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Finite extended modes, like particular objects, participate in this infinite extension but depend on it for their existence and conceivabili"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Finite extended modes, like particular objects, participate in this infinite extension but depend on it for their existence and conceivability, preserving the u.",
+      "span": {
+        "quote": "Finite extended modes, like particular objects, participate in this infinite extension but depend on it for their existence and conceivability, preserving the u"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    },
+    {
+      "id": "c2",
+      "text": "This infinite extension but depend on it for their existence and.",
+      "span": {
+        "quote": "this infinite extension but depend on it for their existence and"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "instantiates",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "this infinite extension but depend on it for their existence"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

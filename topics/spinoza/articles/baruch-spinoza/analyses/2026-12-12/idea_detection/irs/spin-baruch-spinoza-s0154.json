@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0154",
+  "source_text": "A core flaw Spinoza identifies in dualism is the mind-body interaction problem: if mind and body are ontologically distinct, their causal relations\u2014such as volitions causing motions\u2014become inexplicable without positing an arbitrary divine concurrence or a problematic union, as Descartes attempted via the pineal gland.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "A core flaw Spinoza identifies in dualism is the mind-body interaction problem: if mind and body are ontologically distinct, their causal re"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A core flaw Spinoza identifies in dualism is the mind-body interaction problem: if mind and body are ontologically distinct, their causal relations\u2014such as voli.",
+      "span": {
+        "quote": "A core flaw Spinoza identifies in dualism is the mind-body interaction problem: if mind and body are ontologically distinct, their causal relations\u2014such as voli"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0225",
+  "source_text": "This freedom emerges as the mind increases its power of understanding, thereby diminishing the influence of passive emotions (affectus passivi) that arise from inadequate ideas and external contingencies. [92]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This freedom emerges as the mind increases its power of understanding, thereby diminishing the influence of passive emotions (affectus passi"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This freedom emerges as the mind increases its power of understanding.",
+      "span": {
+        "quote": "This freedom emerges as the mind increases its power of understanding"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    },
+    {
+      "id": "c2",
+      "text": "Diminishing the influence of passive emotions (affectus passivi) that arise from inadequate ideas and external contingencies. [92].",
+      "span": {
+        "quote": "diminishing the influence of passive emotions (affectus passivi) that arise from inadequate ideas and external contingencies. [92]"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "thereby"
+      },
+      "warrant": "asserted"
+    },
+    {
+      "id": "e2",
+      "type": "causes",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "increases"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,217 @@
+{
+ "fallacy_catalog": "1bfbd615bc6446cd9988d45c1bcc6f0d793143b8",
+ "n_seeds": 27,
+ "breaks_flagged": [
+  {
+   "passage_id": "spin-baruch-spinoza-s0332",
+   "stress": "breaks",
+   "outcome": "flagged",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0351",
+   "stress": "breaks",
+   "outcome": "flagged",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  }
+ ],
+ "breaks_open": [
+  {
+   "passage_id": "spin-baruch-spinoza-s0001",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0002",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0009",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0013",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0020",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0021",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0041",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0042",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0050",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0051",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0094",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0106",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0108",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0119",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0186",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0209",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0257",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0298",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0300",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0337",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0364",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0368",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0382",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0383",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 2,
+   "n_checked_nodes": 5
+  },
+  {
+   "passage_id": "spin-baruch-spinoza-s0400",
+   "stress": "breaks",
+   "outcome": "open",
+   "max_depth": 1,
+   "n_checked_nodes": 2
+  }
+ ],
+ "survives": [],
+ "counts": {
+  "seeds": 27,
+  "breaks": 27,
+  "survives": 0,
+  "flagged": 2,
+  "open": 25,
+  "max_depth_hist": {
+   "1": 26,
+   "2": 1
+  },
+  "checked_nodes": 57,
+  "peel_kinds": {
+   "cite": 58,
+   "atom": 51,
+   "premise": 4,
+   "excerpt": 2
+  },
+  "records": 57
+ }
+}

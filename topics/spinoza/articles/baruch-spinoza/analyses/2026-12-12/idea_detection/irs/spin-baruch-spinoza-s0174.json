@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0174",
+  "source_text": "Though adequate within its scope, reason remains discursive and limited to general truths, falling short of the singular essence of individual things in their eternal necessity. [73]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Though adequate within its scope, reason remains discursive and limited to general truths, falling short of the singular essence of individu"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Though adequate within its scope, reason remains discursive and limited to general truths, falling short of the singular essence of individual things in their e.",
+      "span": {
+        "quote": "Though adequate within its scope, reason remains discursive and limited to general truths, falling short of the singular essence of individual things in their e"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

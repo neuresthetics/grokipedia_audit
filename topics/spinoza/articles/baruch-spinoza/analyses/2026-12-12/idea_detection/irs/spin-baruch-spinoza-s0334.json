@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0334",
+  "source_text": "Spinoza's philosophical system, particularly in the Ethics (1677), centers on the identification of God with Nature, encapsulated in the phrase Deus sive Natura (\"God or Nature\"), which posits that God is the infinite substance comprising all reality, with finite things as modes thereof. [115]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza's philosophical system, particularly in the Ethics (1677), centers on the identification of God with Nature, encapsulated in the phr"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza's philosophical system, particularly in the Ethics (1677), centers on the identification of God with Nature, encapsulated in the phrase Deus sive Natura.",
+      "span": {
+        "quote": "Spinoza's philosophical system, particularly in the Ethics (1677), centers on the identification of God with Nature, encapsulated in the phrase Deus sive Natura"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0010",
+  "source_text": "The Spinoza family traced its roots to Sephardic Jews from the Iberian Peninsula, with the surname derived from the town of Espinosa in Le\u00f3n, Spain. [9]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The Spinoza family traced its roots to Sephardic Jews from the Iberian Peninsula, with the surname derived from the town of Espinosa in Le\u00f3n"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The Spinoza family traced its roots to Sephardic Jews from the Iberian Peninsula, with the surname derived from the town of Espinosa in Le\u00f3n, Spain. [9].",
+      "span": {
+        "quote": "The Spinoza family traced its roots to Sephardic Jews from the Iberian Peninsula, with the surname derived from the town of Espinosa in Le\u00f3n, Spain. [9]"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

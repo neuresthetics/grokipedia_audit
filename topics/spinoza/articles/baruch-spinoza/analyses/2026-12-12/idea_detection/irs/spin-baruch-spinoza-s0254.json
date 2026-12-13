@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0254",
+  "source_text": "Thus, the Bible's authority rests in its ethical imperatives, which demand piety without requiring intellectual assent to its literal or metaphorical interpretations beyond practical utility. [99]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Thus, the Bible's authority rests in its ethical imperatives, which demand piety without requiring intellectual assent to its literal or met"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The Bible's authority rests in its ethical imperatives, which demand piety without requiring intellectual assent to its literal or metaphorical interpretations.",
+      "span": {
+        "quote": "the Bible's authority rests in its ethical imperatives, which demand piety without requiring intellectual assent to its literal or metaphorical interpretations "
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0035",
+  "source_text": "Further fueling his skepticism, Spinoza studied Latin under Franciscus van den Enden, a former Jesuit and advocate of Cartesian philosophy, between approximately 1654 and 1656; van den Enden's freethinking circle exposed him to radical egalitarian and anti-clerical ideas that challenged rabbinic authority. [18] [2]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Further fueling his skepticism, Spinoza studied Latin under Franciscus van den Enden, a former Jesuit and advocate of Cartesian philosophy,"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "proponents",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Further fueling his skepticism, Spinoza studied Latin under Franciscus van den Enden, a former Jesuit and advocate of Cartesian philosophy, between approximatel.",
+      "span": {
+        "quote": "Further fueling his skepticism, Spinoza studied Latin under Franciscus van den Enden, a former Jesuit and advocate of Cartesian philosophy, between approximatel"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "proponents"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

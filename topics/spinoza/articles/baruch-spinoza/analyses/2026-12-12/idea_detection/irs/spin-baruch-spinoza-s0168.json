@@ -1,0 +1,69 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0168",
+  "source_text": "He regarded natural languages as conventional systems of signs that primarily serve to evoke associated images and experiences in the mind, thereby remaining within the passive and inadequate realm of imagination.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "He regarded natural languages as conventional systems of signs that primarily serve to evoke associated images and experiences in the mind,"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "speaker": "he"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "He regarded natural languages as conventional systems of signs that primarily serve to evoke associated images and experiences in the mind.",
+      "span": {
+        "quote": "He regarded natural languages as conventional systems of signs that primarily serve to evoke associated images and experiences in the mind"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    },
+    {
+      "id": "c2",
+      "text": "Remaining within the passive and inadequate realm of imagination.",
+      "span": {
+        "quote": "remaining within the passive and inadequate realm of imagination."
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "thereby"
+      },
+      "warrant": "asserted"
+    },
+    {
+      "id": "e2",
+      "type": "correlates",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "associated"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

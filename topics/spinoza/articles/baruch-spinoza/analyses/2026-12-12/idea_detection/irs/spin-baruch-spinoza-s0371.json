@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0371",
+  "source_text": "The writ forbade all communication, favor, or proximity within four ells, attributing his expulsion to \"abominable heresies\" and \"monstrous deeds,\" likely encompassing his denial of the Torah's divine authorship, rejection of prophecy as historical revelation, and skepticism toward personal immortality and divine providence. [3] [19]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The writ forbade all communication, favor, or proximity within four ells, attributing his expulsion to \"abominable heresies\" and \"monstrous"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The writ forbade all communication, favor, or proximity within four ells, attributing his expulsion to \"abominable heresies\" and \"monstrous deeds,\" likely encom.",
+      "span": {
+        "quote": "The writ forbade all communication, favor, or proximity within four ells, attributing his expulsion to \"abominable heresies\" and \"monstrous deeds,\" likely encom"
+      },
+      "role": "report",
+      "hedge": "weak",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

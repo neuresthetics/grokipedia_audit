@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0280",
+  "source_text": "This approach separates the pursuit of certain knowledge\u2014achievable through reason alone\u2014from the variable interpretations of scripture, which should be evaluated empirically based on linguistic, historical, and authorial evidence.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This approach separates the pursuit of certain knowledge\u2014achievable through reason alone\u2014from the variable interpretations of scripture, whi"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This approach separates the pursuit of certain knowledge\u2014achievable through reason alone\u2014from the variable interpretations of scripture, which should be evaluat.",
+      "span": {
+        "quote": "This approach separates the pursuit of certain knowledge\u2014achievable through reason alone\u2014from the variable interpretations of scripture, which should be evaluat"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

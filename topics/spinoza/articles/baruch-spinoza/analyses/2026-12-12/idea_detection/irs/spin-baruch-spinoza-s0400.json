@@ -1,0 +1,59 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0400",
+  "source_text": "In 2021, Spinoza scholar Yitzhak Melamed was denied permission by Rabbi Joseph Serfaty of Amsterdam's Portuguese Synagogue to film a documentary inside the premises, with the rabbi citing the cherem's ongoing validity and declaring Melamed persona non grata, exemplifying continued communal enforcement amid scholarly calls for reassessment. [166]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In 2021, Spinoza scholar Yitzhak Melamed was denied permission by Rabbi Joseph Serfaty of Amsterdam's Portuguese Synagogue to film a documen"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "speaker": "scholar"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In 2021, Spinoza scholar Yitzhak Melamed was denied permission by Rabbi Joseph Serfaty of Amsterdam's Portuguese Synagogue to film a documentary inside the prem.",
+      "span": {
+        "quote": "In 2021, Spinoza scholar Yitzhak Melamed was denied permission by Rabbi Joseph Serfaty of Amsterdam's Portuguese Synagogue to film a documentary inside the prem"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "scholar",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Citing the cherem's ongoing validity and declaring Melamed persona non grata.",
+      "span": {
+        "quote": "citing the cherem's ongoing validity and declaring Melamed persona non grata"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "scholar"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "appeals_to_source",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "citing the cherem's ongoing validity and declaring Melamed persona non grata"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

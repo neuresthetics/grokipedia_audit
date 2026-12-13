@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0352",
+  "source_text": "Virtue equates to this self-preserving power exercised through reason, where good is whatever aids the conatus (e.g., knowledge and social utility) and evil whatever diminishes it, independent of arbitrary divine commands or uncaused choices. [123]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Virtue equates to this self-preserving power exercised through reason, where good is whatever aids the conatus (e.g., knowledge and social u"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Virtue equates to this self-preserving power exercised through reason, where good is whatever aids the conatus (e.g., knowledge and social utility) and evil wha.",
+      "span": {
+        "quote": "Virtue equates to this self-preserving power exercised through reason, where good is whatever aids the conatus (e.g., knowledge and social utility) and evil wha"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

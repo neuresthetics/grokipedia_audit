@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0069",
+  "source_text": "To maintain financial independence, Spinoza continued lens grinding, producing optical instruments both for livelihood and scientific experimentation. [37]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "To maintain financial independence, Spinoza continued lens grinding, producing optical instruments both for livelihood and scientific experi"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Financial independence, Spinoza continued lens grinding, producing optical instruments both for livelihood and scientific experimentation.",
+      "span": {
+        "quote": "financial independence, Spinoza continued lens grinding, producing optical instruments both for livelihood and scientific experimentation."
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

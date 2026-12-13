@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0325",
+  "source_text": "Spinoza maintained an active correspondence from 1661 until his death, with 88 letters surviving\u201450 authored by him and 38 from recipients\u2014primarily in Latin and addressing philosophical, theological, and scientific queries.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza maintained an active correspondence from 1661 until his death, with 88 letters surviving\u201450 authored by him and 38 from recipients\u2014p"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "N active correspondence from 1661 until his death, with 88 letters surviving\u201450 authored by him and 38 from recipients\u2014primarily in Latin and addressing philoso.",
+      "span": {
+        "quote": "n active correspondence from 1661 until his death, with 88 letters surviving\u201450 authored by him and 38 from recipients\u2014primarily in Latin and addressing philoso"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

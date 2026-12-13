@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0252",
+  "source_text": "Theology, derived from scripture, serves to foster obedience to God, which Spinoza equates with the practice of justice and charity toward one's neighbor, rather than to convey speculative knowledge about the divine essence or natural order. [100]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Theology, derived from scripture, serves to foster obedience to God, which Spinoza equates with the practice of justice and charity toward o"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Theology, derived from scripture, serves to foster obedience to God, which Spinoza equates with the practice of justice and charity toward one's neighbor, rathe.",
+      "span": {
+        "quote": "Theology, derived from scripture, serves to foster obedience to God, which Spinoza equates with the practice of justice and charity toward one's neighbor, rathe"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

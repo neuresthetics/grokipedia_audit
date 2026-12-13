@@ -1,0 +1,69 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0129",
+  "source_text": "Scholars compare natura naturans, as the self-causing active nature/God, to the Daoist concept of ziran (\u81ea\u7136\u800c\u7136, spontaneity or self-so), both denoting self-generating processes without external purpose.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Scholars compare natura naturans, as the self-causing active nature/God, to the Daoist concept of ziran (\u81ea\u7136\u800c\u7136, spontaneity or self-so), both"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "speaker": "scholars"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Scholars compare natura naturans, as the self-causing active nature/God, to the Daoist concept of ziran (\u81ea\u7136\u800c\u7136, spontaneity or self-.",
+      "span": {
+        "quote": "Scholars compare natura naturans, as the self-causing active nature/God, to the Daoist concept of ziran (\u81ea\u7136\u800c\u7136, spontaneity or self-"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "scholars"
+    },
+    {
+      "id": "c2",
+      "text": "), both denoting self-generating processes without external purpose.",
+      "span": {
+        "quote": "), both denoting self-generating processes without external purpose."
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "scholars",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "so"
+      },
+      "warrant": "asserted"
+    },
+    {
+      "id": "e2",
+      "type": "causes",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "causing"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

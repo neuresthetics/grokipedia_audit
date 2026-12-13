@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0282",
+  "source_text": "He advocates for freedom of thought and expression as compatible with republican governance, provided they do not incite disobedience, and critiques theocratic models by showing how Hebrew polity under Moses integrated religion into civil law for unity, a model ill-suited to diverse modern states. [99]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "He advocates for freedom of thought and expression as compatible with republican governance, provided they do not incite disobedience, and c"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "he",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "He advocates for freedom of thought and expression as compatible with republican governance, provided they do not incite disobedience, and critiques theocratic.",
+      "span": {
+        "quote": "He advocates for freedom of thought and expression as compatible with republican governance, provided they do not incite disobedience, and critiques theocratic "
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

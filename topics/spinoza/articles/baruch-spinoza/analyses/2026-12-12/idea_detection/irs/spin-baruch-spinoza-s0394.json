@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0394",
+  "source_text": "The longstanding pantheism-versus-atheism controversy persists, with scholars divided on whether Spinoza's equation of Deus sive Natura affirms a theistic pantheism or effectively dissolves God into impersonal necessity, rendering traditional religious concepts incoherent; this tension is evident in critiques that his denial of divine anthropomorphism aligns more closely with atheism despite rhetorical concessions to biblical language. [13]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The longstanding pantheism-versus-atheism controversy persists, with scholars divided on whether Spinoza's equation of Deus sive Natura affi"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "scholars",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The longstanding pantheism-versus-atheism controversy persists, with scholars divided on whether Spinoza's equation of Deus sive Natura affirms a theistic panth.",
+      "span": {
+        "quote": "The longstanding pantheism-versus-atheism controversy persists, with scholars divided on whether Spinoza's equation of Deus sive Natura affirms a theistic panth"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "scholars"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

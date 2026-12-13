@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0399",
+  "source_text": "In historical and communal contexts, debates intensify around Spinoza's 1656 excommunication (cherem) by Amsterdam's Sephardic synagogue, with rabbinic authorities and scholars in 2024-2025 questioning its ongoing validity amid preparations for the 350th anniversary of his 1677 death; proponents of lifting the ban cite evolving Jewish inclusivity, while opponents invoke enduring theological divergences, such as Spinoza's rejection of revealed prophecy, highlighting persistent tensions between philosophical rationalism and orthodox belonging. [164] [165]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In historical and communal contexts, debates intensify around Spinoza's 1656 excommunication (cherem) by Amsterdam's Sephardic synagogue, wi"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "scholars",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In historical and communal contexts, debates intensify around Spinoza's 1656 excommunication (cherem) by Amsterdam's Sephardic synagogue, with rabbinic authorit.",
+      "span": {
+        "quote": "In historical and communal contexts, debates intensify around Spinoza's 1656 excommunication (cherem) by Amsterdam's Sephardic synagogue, with rabbinic authorit"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "scholars"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

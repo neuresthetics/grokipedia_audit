@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0343",
+  "source_text": "Despite such debates, Spinoza's framework has influenced subsequent pantheistic traditions, including Einstein's admiration for its harmony with scientific determinism, without resolving the atheism charge. [118]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Despite such debates, Spinoza's framework has influenced subsequent pantheistic traditions, including Einstein's admiration for its harmony"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Despite such debates, Spinoza's framework has influenced subsequent pantheistic traditions, including Einstein's admiration for its harmony with scientific dete.",
+      "span": {
+        "quote": "Despite such debates, Spinoza's framework has influenced subsequent pantheistic traditions, including Einstein's admiration for its harmony with scientific dete"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

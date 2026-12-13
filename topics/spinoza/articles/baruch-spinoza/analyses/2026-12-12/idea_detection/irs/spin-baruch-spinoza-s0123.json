@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0123",
+  "source_text": "Spinoza argues deductively that only one such substance can exist, as multiple substances sharing an attribute would limit each other, contradicting the infinitude inherent to substance by definition (Ethics I, Definition 6: substance is \"absolutely infinite\"). [60]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza argues deductively that only one such substance can exist, as multiple substances sharing an attribute would limit each other, contr"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Deductively that only one such substance can exist, as multiple substances sharing an attribute would limit each other, contradicting the infinitude inherent to.",
+      "span": {
+        "quote": "deductively that only one such substance can exist, as multiple substances sharing an attribute would limit each other, contradicting the infinitude inherent to"
+      },
+      "role": "conclusion",
+      "hedge": "weak",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

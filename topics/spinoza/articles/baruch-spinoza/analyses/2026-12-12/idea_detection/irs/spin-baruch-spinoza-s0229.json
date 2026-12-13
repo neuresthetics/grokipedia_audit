@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0229",
+  "source_text": "This love is not sentimental or devotional in a traditional sense but an intellectual affirmation of one's place within the infinite causal necessity of substance, yielding beatitudo\u2014a stable contentment of mind that is eternal insofar as it inheres in the mind's adequate and eternal ideas. [95]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This love is not sentimental or devotional in a traditional sense but an intellectual affirmation of one's place within the infinite causal"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This love is not sentimental or devotional in a traditional sense but an intellectual affirmation of one's place within the infinite causal necessity of substan.",
+      "span": {
+        "quote": "This love is not sentimental or devotional in a traditional sense but an intellectual affirmation of one's place within the infinite causal necessity of substan"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

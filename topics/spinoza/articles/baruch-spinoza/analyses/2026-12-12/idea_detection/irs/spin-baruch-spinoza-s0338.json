@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0338",
+  "source_text": "These charges stemmed from Spinoza's rejection of divine providence and teleology, interpreting Deus sive Natura as a rhetorical mask for materialist irreligion that undermines scriptural authority and moral accountability to a personal God. [117]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "These charges stemmed from Spinoza's rejection of divine providence and teleology, interpreting Deus sive Natura as a rhetorical mask for ma"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "These charges stemmed from Spinoza's rejection of divine providence and teleology, interpreting Deus sive Natura as a rhetorical mask for materialist irreligion.",
+      "span": {
+        "quote": "These charges stemmed from Spinoza's rejection of divine providence and teleology, interpreting Deus sive Natura as a rhetorical mask for materialist irreligion"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0042",
+  "source_text": "His associations with radical Cartesians and freethinkers outside the community, including debates at the home of non-Jewish intellectuals, further alarmed leaders who feared his ideas could provoke gentile authorities to revoke Jewish privileges, especially amid recent Calvinist pressures on religious nonconformity. [22]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "His associations with radical Cartesians and freethinkers outside the community, including debates at the home of non-Jewish intellectuals,"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "speaker": "WHO"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "His associations with radical Cartesians and freethinkers outside the community, including debates at the home of non-Jewish intellectuals, further alarmed lead.",
+      "span": {
+        "quote": "His associations with radical Cartesians and freethinkers outside the community, including debates at the home of non-Jewish intellectuals, further alarmed lead"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Who.",
+      "span": {
+        "quote": "who"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "appeals_to_source",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "who"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0260",
+  "source_text": "Spinoza critiques clerical interference, where priests claim interpretive monopoly, as fostering intolerance; separating theology's pastoral function from philosophy's rational pursuit ensures neither hampers the other, promoting enlightened governance over fanaticism. [46]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza critiques clerical interference, where priests claim interpretive monopoly, as fostering intolerance; separating theology's pastoral"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Interpretive monopoly, as fostering intolerance;.",
+      "span": {
+        "quote": "interpretive monopoly, as fostering intolerance;"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Spinoza critiques clerical interference, where priests.",
+      "span": {
+        "quote": "Spinoza critiques clerical interference, where priests"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "claim"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

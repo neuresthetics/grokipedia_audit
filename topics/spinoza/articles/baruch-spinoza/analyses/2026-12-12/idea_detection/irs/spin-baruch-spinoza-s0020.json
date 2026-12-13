@@ -1,0 +1,59 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0020",
+  "source_text": "Baruch Spinoza, born Bento de Spinoza on 24 November 1632 in Amsterdam, was the middle son of Michael de Spinoza, a merchant of moderate means in the Portuguese-Jewish community, and Hanna Deborah, who died in 1638 when he was nearly six years old. [12]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Baruch Spinoza, born Bento de Spinoza on 24 November 1632 in Amsterdam, was the middle son of Michael de Spinoza, a merchant of moderate mea"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "speaker": "WHO"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Baruch Spinoza, born Bento de Spinoza on 24 November 1632 in Amsterdam, was the middle son of Michael de Spinoza, a merchant of moderate means in the Portuguese.",
+      "span": {
+        "quote": "Baruch Spinoza, born Bento de Spinoza on 24 November 1632 in Amsterdam, was the middle son of Michael de Spinoza, a merchant of moderate means in the Portuguese"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Who.",
+      "span": {
+        "quote": "who"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "appeals_to_source",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "who"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

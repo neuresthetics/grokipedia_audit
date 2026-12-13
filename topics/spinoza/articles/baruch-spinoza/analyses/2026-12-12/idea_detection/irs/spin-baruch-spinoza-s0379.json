@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0379",
+  "source_text": "Some radical Enlightenment Christians, such as Johann Georg Hamann's opponents or later pantheists, attempted reconciliation by allegorizing Christ as an exemplary sage embodying intellectual love of God rather than divine savior, aligning Spinoza's ethics with moral piety minus orthodoxy. [145]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Some radical Enlightenment Christians, such as Johann Georg Hamann's opponents or later pantheists, attempted reconciliation by allegorizing"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "opponents",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Some radical Enlightenment Christians, such as Johann Georg Hamann's opponents or later pantheists, attempted reconciliation by allegorizing Christ as an exempl.",
+      "span": {
+        "quote": "Some radical Enlightenment Christians, such as Johann Georg Hamann's opponents or later pantheists, attempted reconciliation by allegorizing Christ as an exempl"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "opponents"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

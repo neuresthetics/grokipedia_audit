@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0139",
+  "source_text": "Although infinite in number, Spinoza demonstrates the system primarily through two attributes accessible to human understanding: thought, under which modes are ideas; and extension, under which modes are bodies or spatial modifications.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Although infinite in number, Spinoza demonstrates the system primarily through two attributes accessible to human understanding: thought, un"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Although infinite in number, Spinoza demonstrates the system primarily through two attributes accessible to human understanding: thought, under which modes are.",
+      "span": {
+        "quote": "Although infinite in number, Spinoza demonstrates the system primarily through two attributes accessible to human understanding: thought, under which modes are "
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

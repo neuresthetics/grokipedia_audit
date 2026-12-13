@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0130",
+  "source_text": "Spinoza rejects teleology: change in natura naturata (modes/existence) is necessary and deterministic, without purpose, akin to the purposeless spontaneous transformations in Daoist ziran. [60] [62]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza rejects teleology: change in natura naturata (modes/existence) is necessary and deterministic, without purpose, akin to the purposel"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza rejects teleology: change in natura naturata (modes/existence) is necessary and deterministic, without purpose, akin to the purposeless spontaneous tran.",
+      "span": {
+        "quote": "Spinoza rejects teleology: change in natura naturata (modes/existence) is necessary and deterministic, without purpose, akin to the purposeless spontaneous tran"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

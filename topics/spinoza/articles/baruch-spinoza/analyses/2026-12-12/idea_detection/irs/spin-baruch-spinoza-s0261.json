@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0261",
+  "source_text": "Empirical observation of historical religious conflicts, such as those in Spinoza's own Dutch Republic amid Calvinist orthodoxy, underscores his causal reasoning that conflation invites persecution, whereas separation correlates with tolerance and intellectual progress. [99]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Empirical observation of historical religious conflicts, such as those in Spinoza's own Dutch Republic amid Calvinist orthodoxy, underscores"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Empirical observation of historical religious conflicts, such as those in Spinoza's own Dutch Republic amid Calvinist orthodoxy, underscores his causal reasonin.",
+      "span": {
+        "quote": "Empirical observation of historical religious conflicts, such as those in Spinoza's own Dutch Republic amid Calvinist orthodoxy, underscores his causal reasonin"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

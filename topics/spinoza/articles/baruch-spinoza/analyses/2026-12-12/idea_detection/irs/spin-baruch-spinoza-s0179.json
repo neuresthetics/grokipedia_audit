@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0179",
+  "source_text": "Spinoza's Ethics (Ethica ordine geometrico demonstrata), composed primarily between 1662 and 1675, employs a deductive structure modeled on Euclidean geometry to systematically derive metaphysical, epistemological, and ethical conclusions from foundational principles. [74]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza's Ethics (Ethica ordine geometrico demonstrata), composed primarily between 1662 and 1675, employs a deductive structure modeled on"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza's Ethics (Ethica ordine geometrico demonstrata), composed primarily between 1662 and 1675, employs a deductive structure modeled on Euclidean geometry t.",
+      "span": {
+        "quote": "Spinoza's Ethics (Ethica ordine geometrico demonstrata), composed primarily between 1662 and 1675, employs a deductive structure modeled on Euclidean geometry t"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

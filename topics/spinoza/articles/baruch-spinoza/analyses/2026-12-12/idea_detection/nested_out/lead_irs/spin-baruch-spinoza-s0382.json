@@ -1,0 +1,59 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0382",
+  "source_text": "Spinoza's deterministic conception of nature as a single substance governed by necessary laws resonated with the mechanistic worldview of classical physics, influencing scientists who sought a unified explanation of the universe without anthropomorphic divinity.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza's deterministic conception of nature as a single substance governed by necessary laws resonated with the mechanistic worldview of cl"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "speaker": "WHO"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza's deterministic conception of nature as a single substance governed by necessary laws resonated with the mechanistic worldview of classical physics, inf.",
+      "span": {
+        "quote": "Spinoza's deterministic conception of nature as a single substance governed by necessary laws resonated with the mechanistic worldview of classical physics, inf"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Who.",
+      "span": {
+        "quote": "who"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "appeals_to_source",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "who"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

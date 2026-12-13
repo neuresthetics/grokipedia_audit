@@ -1,0 +1,108 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0348",
+  "source_text": "In Ethics Part II, Propositions 48 and 49, he argues that the human mind is determined by causes of which it is often ignorant, leading to the false belief in self-determination; the will is merely an appetite of which one is conscious, not a free faculty distinct from understanding or desire. [121]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In Ethics Part II, Propositions 48 and 49, he argues that the human mind is determined by causes of which it is often ignorant, leading to t"
+      },
+      "claim_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "speaker": "he"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "E human mind is determined by causes of which it is often ignorant, leading to the false belief in self-determination;.",
+      "span": {
+        "quote": "e human mind is determined by causes of which it is often ignorant, leading to the false belief in self-determination;"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he",
+      "is_argument_or_proposal": true,
+      "asserts_cause": true
+    },
+    {
+      "id": "c2",
+      "text": "In Ethics Part II, Propositions 48 and 49, he.",
+      "span": {
+        "quote": "In Ethics Part II, Propositions 48 and 49, he"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    },
+    {
+      "id": "c3",
+      "text": "Ignorant.",
+      "span": {
+        "quote": "ignorant"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "argues"
+      },
+      "warrant": "asserted"
+    },
+    {
+      "id": "e2",
+      "type": "causes",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "causes"
+      }
+    },
+    {
+      "id": "e3",
+      "type": "attacks_person",
+      "source": "c3",
+      "target": "c1",
+      "span": {
+        "quote": "ignorant"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  },
+  "agents": [
+    {
+      "id": "agent1",
+      "name_span": {
+        "quote": "he"
+      },
+      "traits": [
+        {
+          "id": "t1",
+          "label": "ignorant",
+          "span": {
+            "quote": "ignorant"
+          }
+        }
+      ]
+    }
+  ]
+}

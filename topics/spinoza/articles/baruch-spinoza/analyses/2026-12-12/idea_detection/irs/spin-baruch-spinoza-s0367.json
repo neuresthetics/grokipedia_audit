@@ -1,0 +1,81 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0367",
+  "source_text": "Spinoza's political philosophy, advocating separation of church and state alongside democratic governance grounded in natural right, informed the radical Enlightenment's push for toleration and individual liberty, influencing figures who prioritized reason as the sole arbiter of truth over revelation, though mainstream moderates like Voltaire distanced themselves, with Voltaire in 1772 dismissing the Ethics as a \"famous book so little read\" amid accusations of atheism.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza's political philosophy, advocating separation of church and state alongside democratic governance grounded in natural right, informe"
+      },
+      "claim_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "speaker": "WHO"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Gures who prioritized reason as the sole arbiter of truth over revelation, though mainstream moderates like Voltaire distanced themselves, with Voltaire in 1772.",
+      "span": {
+        "quote": "gures who prioritized reason as the sole arbiter of truth over revelation, though mainstream moderates like Voltaire distanced themselves, with Voltaire in 1772"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO"
+    },
+    {
+      "id": "c2",
+      "text": "Little read\" amid accusations of atheism.",
+      "span": {
+        "quote": "little read\" amid accusations of atheism."
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c3",
+      "text": "Who.",
+      "span": {
+        "quote": "who"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "so"
+      },
+      "warrant": "asserted"
+    },
+    {
+      "id": "e2",
+      "type": "appeals_to_source",
+      "source": "c3",
+      "target": "c2",
+      "span": {
+        "quote": "who"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

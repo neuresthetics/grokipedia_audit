@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0173",
+  "source_text": "Spinoza illustrates this with arithmetic: recognizing that 2 + 2 = 4 stems from the common property of equality among numbers, yielding necessity rather than mere enumeration. [71]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza illustrates this with arithmetic: recognizing that 2 + 2 = 4 stems from the common property of equality among numbers, yielding nece"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza illustrates this with arithmetic: recognizing that 2 + 2 = 4 stems from the common property of equality among numbers, yielding necessity rather than me.",
+      "span": {
+        "quote": "Spinoza illustrates this with arithmetic: recognizing that 2 + 2 = 4 stems from the common property of equality among numbers, yielding necessity rather than me"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0089",
+  "source_text": "Spinoza's Tractatus Theologico-Politicus (1670), published anonymously, advanced arguments for freedom of philosophizing as essential to political stability, critiquing clerical interference in state affairs and aligning implicitly with de Witt's policies of religious tolerance and republican governance. [45]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza's Tractatus Theologico-Politicus (1670), published anonymously, advanced arguments for freedom of philosophizing as essential to pol"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza's Tractatus Theologico-Politicus (1670), published anonymously, advanced arguments for freedom of philosophizing as essential to political stability, cr.",
+      "span": {
+        "quote": "Spinoza's Tractatus Theologico-Politicus (1670), published anonymously, advanced arguments for freedom of philosophizing as essential to political stability, cr"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

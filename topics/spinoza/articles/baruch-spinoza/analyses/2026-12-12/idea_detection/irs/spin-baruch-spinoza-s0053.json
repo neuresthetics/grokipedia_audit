@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0053",
+  "source_text": "Jelles, a wealthy ship-owner, later funded Spinoza's publications and contributed prefaces advocating geometric method in philosophy, while de Vries offered a substantial annuity\u2014initially 2,000 guilders annually, negotiated down to 300 guilders plus a deathbed bequest\u2014which ensured Spinoza's independence without full reliance on manual labor.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Jelles, a wealthy ship-owner, later funded Spinoza's publications and contributed prefaces advocating geometric method in philosophy, while"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Jelles, a wealthy ship-owner, later funded Spinoza's publications and contributed prefaces advocating geometric method in philosophy, while de Vries offered a s.",
+      "span": {
+        "quote": "Jelles, a wealthy ship-owner, later funded Spinoza's publications and contributed prefaces advocating geometric method in philosophy, while de Vries offered a s"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0026",
+  "source_text": "Nonetheless, Spinoza was recognized as an intellectually gifted student, a star pupil whose precocity suggested potential for scholarly distinction within the congregation. [13]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Nonetheless, Spinoza was recognized as an intellectually gifted student, a star pupil whose precocity suggested potential for scholarly dist"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Potential for scholarly distinction within the congregation.",
+      "span": {
+        "quote": "potential for scholarly distinction within the congregation."
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Nonetheless, Spinoza was recognized as an intellectually gifted student, a star pupil whose precocity.",
+      "span": {
+        "quote": "Nonetheless, Spinoza was recognized as an intellectually gifted student, a star pupil whose precocity"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "suggested"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

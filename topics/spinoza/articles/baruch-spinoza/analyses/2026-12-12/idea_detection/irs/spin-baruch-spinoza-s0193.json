@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0193",
+  "source_text": "Such ideas are inherently partial, reflecting the body's current disposition rather than the full causal order of nature, as explicated in Ethics Part II, Proposition 17: \"If the human body is affected in a manner which involves the nature of any external body, the human mind will regard the said external body as actually existing.\" [78]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Such ideas are inherently partial, reflecting the body's current disposition rather than the full causal order of nature, as explicated in E"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Such ideas are inherently partial, reflecting the body's current disposition rather than the full causal order of nature, as explicated in Ethics Part II, Propo.",
+      "span": {
+        "quote": "Such ideas are inherently partial, reflecting the body's current disposition rather than the full causal order of nature, as explicated in Ethics Part II, Propo"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

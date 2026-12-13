@@ -1,0 +1,55 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0141",
+  "source_text": "All particular things\u2014finite or infinite\u2014exist as modes inhering in the one substance and conceived through one of its attributes.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "All particular things\u2014finite or infinite\u2014exist as modes inhering in the one substance and conceived through one of its attributes."
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "All particular things\u2014finite or infinite\u2014exist as modes inhering in the one substance and conceived through one of its attributes.",
+      "span": {
+        "quote": "All particular things\u2014finite or infinite\u2014exist as modes inhering in the one substance and conceived through one of its attributes."
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    },
+    {
+      "id": "c2",
+      "text": "One substance and conceived through one of its attributes.",
+      "span": {
+        "quote": "one substance and conceived through one of its attributes"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "instantiates",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "one substance and conceived through one of its attributes"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

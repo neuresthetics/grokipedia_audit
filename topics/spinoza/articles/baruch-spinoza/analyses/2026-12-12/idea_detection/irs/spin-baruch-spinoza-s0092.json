@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0092",
+  "source_text": "In response to the political upheavals, Spinoza composed the Tractatus Politicus, an unfinished work begun around 1675\u20131676 that systematically defends democracy as the regime most consonant with human equality and liberty, while analyzing monarchy and aristocracy as viable but inferior alternatives under specific conditions. [46]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In response to the political upheavals, Spinoza composed the Tractatus Politicus, an unfinished work begun around 1675\u20131676 that systematica"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In response to the political upheavals, Spinoza composed the Tractatus Politicus, an unfinished work begun around 1675\u20131676 that systematically defends democrac.",
+      "span": {
+        "quote": "In response to the political upheavals, Spinoza composed the Tractatus Politicus, an unfinished work begun around 1675\u20131676 that systematically defends democrac"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

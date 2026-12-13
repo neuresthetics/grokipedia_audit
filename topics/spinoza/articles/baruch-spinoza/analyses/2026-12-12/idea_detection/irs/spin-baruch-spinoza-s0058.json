@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0058",
+  "source_text": "This occupation involved meticulously grinding and polishing glass lenses for scientific instruments, including telescopes and microscopes, which were in demand during the era's burgeoning optical advancements. [29] [30]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This occupation involved meticulously grinding and polishing glass lenses for scientific instruments, including telescopes and microscopes,"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This occupation involved meticulously grinding and polishing glass lenses for scientific instruments, including telescopes and microscopes, which were in demand.",
+      "span": {
+        "quote": "This occupation involved meticulously grinding and polishing glass lenses for scientific instruments, including telescopes and microscopes, which were in demand"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0281",
+  "source_text": "Politically, Spinoza defends the sovereignty of the state over religious interpretation to maintain peace, asserting that the sovereign holds the right to determine what doctrines are taught publicly, as threats to stability arise from actions, not private thoughts. [46]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Politically, Spinoza defends the sovereignty of the state over religious interpretation to maintain peace, asserting that the sovereign hold"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Peace, asserting that the sovereign holds the right to determine what doctrines are taught publicly, as threats to stability arise from actions, not private tho.",
+      "span": {
+        "quote": "peace, asserting that the sovereign holds the right to determine what doctrines are taught publicly, as threats to stability arise from actions, not private tho"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Politically, Spinoza defends the sovereignty of the state over religious interpretation to.",
+      "span": {
+        "quote": "Politically, Spinoza defends the sovereignty of the state over religious interpretation to"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "maintain"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0072",
+  "source_text": "During the Rijnsburg years, Spinoza advanced his independent philosophical system, drafting elements that prefigured the Ethics. [37]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "During the Rijnsburg years, Spinoza advanced his independent philosophical system, drafting elements that prefigured the Ethics. [37]"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "During the Rijnsburg years, Spinoza advanced his independent philosophical system, drafting elements that prefigured the Ethics. [37].",
+      "span": {
+        "quote": "During the Rijnsburg years, Spinoza advanced his independent philosophical system, drafting elements that prefigured the Ethics. [37]"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

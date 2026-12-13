@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0393",
+  "source_text": "This reassessment underscores causal realism in Spinoza's system, where the whole determines the parts without implying mereological composition, influencing discussions on his modal metaphysics and the status of infinite modes as immediate necessities of God's essence rather than derivative extensions. [158]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This reassessment underscores causal realism in Spinoza's system, where the whole determines the parts without implying mereological composi"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This reassessment underscores causal realism in Spinoza's system, where the whole determines the parts without implying mereological composition, influencing di.",
+      "span": {
+        "quote": "This reassessment underscores causal realism in Spinoza's system, where the whole determines the parts without implying mereological composition, influencing di"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

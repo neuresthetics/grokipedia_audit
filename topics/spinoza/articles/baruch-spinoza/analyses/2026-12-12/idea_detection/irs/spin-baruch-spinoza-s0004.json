@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0004",
+  "source_text": "His Tractatus Theologico-Politicus (1670), published anonymously, pioneered historical-critical biblical interpretation by treating Scripture as a human product to be understood through its historical context and authors' intentions rather than divine dictation, while arguing for freedom of thought and expression as essential to piety and state stability. [6]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "His Tractatus Theologico-Politicus (1670), published anonymously, pioneered historical-critical biblical interpretation by treating Scriptur"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "authors",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "His Tractatus Theologico-Politicus (1670), published anonymously, pioneered historical-critical biblical interpretation by treating Scripture as a human product.",
+      "span": {
+        "quote": "His Tractatus Theologico-Politicus (1670), published anonymously, pioneered historical-critical biblical interpretation by treating Scripture as a human product"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "authors"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

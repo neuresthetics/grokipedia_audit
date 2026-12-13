@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0342",
+  "source_text": "This tension persists, with interpretations varying by whether one prioritizes Spinoza's terminology\u2014affirming \"God\"\u2014or the causal implications of his monism, which causal realism suggests renders divine personality causally inert and thus nonexistent in orthodox terms. [120]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This tension persists, with interpretations varying by whether one prioritizes Spinoza's terminology\u2014affirming \"God\"\u2014or the causal implicati"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Retations varying by whether one prioritizes Spinoza's terminology\u2014affirming \"God\"\u2014or the causal implications of his monism, which causal realism suggests rende.",
+      "span": {
+        "quote": "retations varying by whether one prioritizes Spinoza's terminology\u2014affirming \"God\"\u2014or the causal implications of his monism, which causal realism suggests rende"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    },
+    {
+      "id": "c2",
+      "text": "Nonexistent in orthodox terms. [120].",
+      "span": {
+        "quote": "nonexistent in orthodox terms. [120]"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "thus"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

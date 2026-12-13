@@ -1,0 +1,55 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0320",
+  "source_text": "Composed as an accessible summary for associates, the Short Treatise expounds Spinoza's substance monism, asserting God as the sole infinite substance encompassing all attributes and modes, with human blessedness achieved via rational comprehension of this unity rather than through faith or passions.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Composed as an accessible summary for associates, the Short Treatise expounds Spinoza's substance monism, asserting God as the sole infinite"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Composed as an accessible summary for associates, the Short Treatise expounds Spinoza's substance monism, asserting God as the sole infinite substance encompass.",
+      "span": {
+        "quote": "Composed as an accessible summary for associates, the Short Treatise expounds Spinoza's substance monism, asserting God as the sole infinite substance encompass"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    },
+    {
+      "id": "c2",
+      "text": "An accessible summary for associates.",
+      "span": {
+        "quote": "an accessible summary for associates"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "instantiates",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "an accessible summary for associates"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

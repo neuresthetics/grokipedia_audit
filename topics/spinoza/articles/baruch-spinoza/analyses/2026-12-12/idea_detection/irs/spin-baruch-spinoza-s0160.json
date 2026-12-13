@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0160",
+  "source_text": "In Ethics Part II, Proposition 40, Scholium 2, Spinoza classifies human cognition into three distinct kinds, ordered by increasing adequacy and certainty: the knowledge of imagination, the knowledge of reason, and intuitive knowledge. [70]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In Ethics Part II, Proposition 40, Scholium 2, Spinoza classifies human cognition into three distinct kinds, ordered by increasing adequacy"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In Ethics Part II, Proposition 40, Scholium 2, Spinoza classifies human cognition into three distinct kinds, ordered by increasing adequacy and certainty: the k.",
+      "span": {
+        "quote": "In Ethics Part II, Proposition 40, Scholium 2, Spinoza classifies human cognition into three distinct kinds, ordered by increasing adequacy and certainty: the k"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

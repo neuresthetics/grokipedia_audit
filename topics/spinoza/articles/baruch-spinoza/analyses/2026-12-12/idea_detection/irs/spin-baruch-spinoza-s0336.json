@@ -1,0 +1,69 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0336",
+  "source_text": "Proponents of the pantheist interpretation argue that Spinoza explicitly affirms God's existence as the necessary, eternal substance underlying all things, distinguishing his view from outright denial of divinity, though it rejects anthropomorphic conceptions. [115]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Proponents of the pantheist interpretation argue that Spinoza explicitly affirms God's existence as the necessary, eternal substance underly"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "speaker": "proponents"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza explicitly affirms God's existence as the necessary, eternal substance underlying all things, distinguishing his view from outright denial of divinity,.",
+      "span": {
+        "quote": "Spinoza explicitly affirms God's existence as the necessary, eternal substance underlying all things, distinguishing his view from outright denial of divinity, "
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "proponents",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Proponents of the pantheist interpretation.",
+      "span": {
+        "quote": "Proponents of the pantheist interpretation"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "proponents"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "argue"
+      },
+      "warrant": "asserted"
+    },
+    {
+      "id": "e2",
+      "type": "attacks_claim",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "Proponents of the pantheist interpretation argue that Spinoza explicitly affirms"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

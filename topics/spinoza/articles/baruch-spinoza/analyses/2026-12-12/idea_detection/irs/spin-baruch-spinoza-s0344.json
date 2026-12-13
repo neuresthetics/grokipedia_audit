@@ -1,0 +1,87 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0344",
+  "source_text": "Spinoza's determinism asserts that the universe operates under strict necessity, with every event and action resulting from an unbroken chain of causes originating in the essence of God or Nature (Deus sive Natura), as demonstrated in Part I of his Ethics (1677). [13]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza's determinism asserts that the universe operates under strict necessity, with every event and action resulting from an unbroken chai"
+      },
+      "claim_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "E universe operates under strict necessity, with every event and action resulting from an unbroken chain of causes originating in the essence of God or Nature (.",
+      "span": {
+        "quote": "e universe operates under strict necessity, with every event and action resulting from an unbroken chain of causes originating in the essence of God or Nature ("
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true,
+      "asserts_cause": true
+    },
+    {
+      "id": "c2",
+      "text": "Spinoza's determinism.",
+      "span": {
+        "quote": "Spinoza's determinism"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    },
+    {
+      "id": "c3",
+      "text": "An unbroken chain of causes originating in the essence of God o.",
+      "span": {
+        "quote": "an unbroken chain of causes originating in the essence of God o"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "asserts"
+      },
+      "warrant": "asserted"
+    },
+    {
+      "id": "e2",
+      "type": "causes",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "causes"
+      }
+    },
+    {
+      "id": "e3",
+      "type": "instantiates",
+      "source": "c3",
+      "target": "c1",
+      "span": {
+        "quote": "an unbroken chain of causes originating in the essence of Go"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

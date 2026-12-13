@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0235",
+  "source_text": "This revelation is adapted to the prophet's pre-existing opinions and temperament, ensuring the message promotes piety and obedience among the common people. [99]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This revelation is adapted to the prophet's pre-existing opinions and temperament, ensuring the message promotes piety and obedience among t"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This revelation is adapted to the prophet's pre-existing opinions and temperament, ensuring the message promotes piety and obedience among the common people. [9.",
+      "span": {
+        "quote": "This revelation is adapted to the prophet's pre-existing opinions and temperament, ensuring the message promotes piety and obedience among the common people. [9"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

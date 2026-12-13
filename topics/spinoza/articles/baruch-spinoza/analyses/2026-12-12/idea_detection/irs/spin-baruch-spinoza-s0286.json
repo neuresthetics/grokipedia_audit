@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0286",
+  "source_text": "Ethics Demonstrated in Geometrical Order, Spinoza's magnum opus, systematically expounds his metaphysical, epistemological, psychological, and ethical doctrines through a deductive framework modeled on Euclidean geometry.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Ethics Demonstrated in Geometrical Order, Spinoza's magnum opus, systematically expounds his metaphysical, epistemological, psychological, a"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Ethics Demonstrated in Geometrical Order, Spinoza's magnum opus, systematically expounds his metaphysical, epistemological, psychological, and ethical doctrines.",
+      "span": {
+        "quote": "Ethics Demonstrated in Geometrical Order, Spinoza's magnum opus, systematically expounds his metaphysical, epistemological, psychological, and ethical doctrines"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

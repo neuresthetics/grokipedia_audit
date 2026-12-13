@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0369",
+  "source_text": "Spinoza's reception within Jewish tradition began with severe ostracism.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza's reception within Jewish tradition began with severe ostracism."
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza's reception within Jewish tradition began with severe ostracism.",
+      "span": {
+        "quote": "Spinoza's reception within Jewish tradition began with severe ostracism."
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

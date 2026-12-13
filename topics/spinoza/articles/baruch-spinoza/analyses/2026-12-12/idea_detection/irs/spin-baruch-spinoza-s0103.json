@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0103",
+  "source_text": "These discussions highlighted Spinoza's integration of optical and physical insights from contemporaries, though Oldenburg expressed reservations about Spinoza's apparent atheism. [52] [53] [51]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "These discussions highlighted Spinoza's integration of optical and physical insights from contemporaries, though Oldenburg expressed reserva"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "These discussions highlighted Spinoza's integration of optical and physical insights from contemporaries, though Oldenburg expressed reservations about Spinoza'.",
+      "span": {
+        "quote": "These discussions highlighted Spinoza's integration of optical and physical insights from contemporaries, though Oldenburg expressed reservations about Spinoza'"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

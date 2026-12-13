@@ -1,0 +1,88 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0132",
+  "source_text": "Spinoza's substance monism underscores the immanence of God or Nature, wherein the divine substance inheres actively within all modes as their immanent cause, rather than existing as a transcendent entity apart from the world; finite things thus arise as inherent modifications of the infinite substance itself. [13]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza's substance monism underscores the immanence of God or Nature, wherein the divine substance inheres actively within all modes as the"
+      },
+      "claim_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "He immanence of God or Nature, wherein the divine substance inheres actively within all modes as their immanent cause, rather than existing as a transcendent en.",
+      "span": {
+        "quote": "he immanence of God or Nature, wherein the divine substance inheres actively within all modes as their immanent cause, rather than existing as a transcendent en"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "asserts_cause": true
+    },
+    {
+      "id": "c2",
+      "text": "Arise as inherent modifications of the infinite substance itself. [13].",
+      "span": {
+        "quote": "arise as inherent modifications of the infinite substance itself. [13]"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true,
+      "asserts_cause": true
+    },
+    {
+      "id": "c3",
+      "text": "A transcendent entity apart from the world.",
+      "span": {
+        "quote": "a transcendent entity apart from the world"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "thus"
+      },
+      "warrant": "asserted"
+    },
+    {
+      "id": "e2",
+      "type": "causes",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "cause"
+      }
+    },
+    {
+      "id": "e3",
+      "type": "instantiates",
+      "source": "c3",
+      "target": "c2",
+      "span": {
+        "quote": "a transcendent entity apart from the world"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

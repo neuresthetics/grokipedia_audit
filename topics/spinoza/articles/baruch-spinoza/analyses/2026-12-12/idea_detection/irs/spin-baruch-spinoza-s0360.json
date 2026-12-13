@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0360",
+  "source_text": "Hume argued that Spinoza's assertion of necessary causal chains within God/Nature overextends beyond empirical evidence, where causation appears merely habitual rather than metaphysically binding, rendering Spinoza's deterministic ontology an unverified hypothesis akin to dogmatic system-building. [130]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Hume argued that Spinoza's assertion of necessary causal chains within God/Nature overextends beyond empirical evidence, where causation app"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza's assertion of necessary causal chains within God/Nature overextends beyond empirical evidence, where causation appears merely habitual rather than meta.",
+      "span": {
+        "quote": "Spinoza's assertion of necessary causal chains within God/Nature overextends beyond empirical evidence, where causation appears merely habitual rather than meta"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

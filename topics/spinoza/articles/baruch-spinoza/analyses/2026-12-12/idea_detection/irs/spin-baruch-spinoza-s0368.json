@@ -1,0 +1,59 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0368",
+  "source_text": "Despite bans\u2014such as the 1678 papal condemnation\u2014Spinozism fueled underground networks, contributing to the French Revolution's ideological currents via intermediaries like d'Holbach, who drew on Spinozist pantheism to promote atheism and social reform. [137] [138] [139]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Despite bans\u2014such as the 1678 papal condemnation\u2014Spinozism fueled underground networks, contributing to the French Revolution's ideological"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "speaker": "WHO"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Despite bans\u2014such as the 1678 papal condemnation\u2014Spinozism fueled underground networks, contributing to the French Revolution's ideological currents via interme.",
+      "span": {
+        "quote": "Despite bans\u2014such as the 1678 papal condemnation\u2014Spinozism fueled underground networks, contributing to the French Revolution's ideological currents via interme"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Who.",
+      "span": {
+        "quote": "who"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "appeals_to_source",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "who"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

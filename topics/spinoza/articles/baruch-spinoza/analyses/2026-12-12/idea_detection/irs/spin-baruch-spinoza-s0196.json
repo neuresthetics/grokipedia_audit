@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0196",
+  "source_text": "This partiality renders imaginative knowledge confused and obscure (IIp28), as the mind compounds ideas without discerning their necessary connections, leading to representations that vary with bodily states rather than fixed realities. [78]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This partiality renders imaginative knowledge confused and obscure (IIp28), as the mind compounds ideas without discerning their necessary c"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This partiality renders imaginative knowledge confused and obscure (IIp28), as the mind compounds ideas without discerning their necessary connections, leading.",
+      "span": {
+        "quote": "This partiality renders imaginative knowledge confused and obscure (IIp28), as the mind compounds ideas without discerning their necessary connections, leading "
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

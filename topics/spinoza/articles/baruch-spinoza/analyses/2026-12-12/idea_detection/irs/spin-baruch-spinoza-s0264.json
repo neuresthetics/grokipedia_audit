@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0264",
+  "source_text": "The primary purpose of the state is to secure peace and mutual security among individuals, freeing them from the fear and instability of the state of nature where each pursues self-preservation through limited personal power. [46] [102]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The primary purpose of the state is to secure peace and mutual security among individuals, freeing them from the fear and instability of the"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The primary purpose of the state is to secure peace and mutual security among individuals, freeing them from the fear and instability of the state of nature whe.",
+      "span": {
+        "quote": "The primary purpose of the state is to secure peace and mutual security among individuals, freeing them from the fear and instability of the state of nature whe"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

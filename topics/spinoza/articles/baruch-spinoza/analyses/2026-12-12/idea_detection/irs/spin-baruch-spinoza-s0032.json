@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0032",
+  "source_text": "Spinoza demonstrated minimal commitment to commercial activities, often prioritizing independent study over daily operations, which strained family expectations. [3]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza demonstrated minimal commitment to commercial activities, often prioritizing independent study over daily operations, which strained"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza demonstrated minimal commitment to commercial activities, often prioritizing independent study over daily operations, which strained family expectations.",
+      "span": {
+        "quote": "Spinoza demonstrated minimal commitment to commercial activities, often prioritizing independent study over daily operations, which strained family expectations"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

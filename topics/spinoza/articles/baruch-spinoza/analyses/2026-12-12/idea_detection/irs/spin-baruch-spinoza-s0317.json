@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0317",
+  "source_text": "The Treatise on the Emendation of the Intellect seeks to establish a reliable method for attaining true knowledge by identifying and rectifying errors in understanding, prioritizing the criterion of clear and distinct ideas over sensory experience or imagination.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The Treatise on the Emendation of the Intellect seeks to establish a reliable method for attaining true knowledge by identifying and rectify"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The Treatise on the Emendation of the Intellect seeks to establish a reliable method for attaining true knowledge by identifying and rectifying errors in unders.",
+      "span": {
+        "quote": "The Treatise on the Emendation of the Intellect seeks to establish a reliable method for attaining true knowledge by identifying and rectifying errors in unders"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0186",
+  "source_text": "Unlike Descartes, who applied it selectively and prioritized intuition over strict deduction for foundational truths like the cogito, Spinoza extends it comprehensively to encompass his entire system, rejecting Cartesian reliance on clear and distinct ideas derived from doubt. [76]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Unlike Descartes, who applied it selectively and prioritized intuition over strict deduction for foundational truths like the cogito, Spinoz"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "speaker": "WHO"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Unlike Descartes, who applied it selectively and prioritized intuition over strict deduction for foundational truths like the cogito, Spinoza extends it compreh.",
+      "span": {
+        "quote": "Unlike Descartes, who applied it selectively and prioritized intuition over strict deduction for foundational truths like the cogito, Spinoza extends it compreh"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Who.",
+      "span": {
+        "quote": "who"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "appeals_to_source",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "who"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0176",
+  "source_text": "Unlike reason's stepwise inference, it yields immediate, holistic insight sub specie aeternitatis, transforming passive affects into active joy and intellectual love of God, culminating in beatitudo (blessedness). [70]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Unlike reason's stepwise inference, it yields immediate, holistic insight sub specie aeternitatis, transforming passive affects into active"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Unlike reason's stepwise inference, it yields immediate, holistic insight sub specie aeternitatis, transforming passive affects into active joy and intellectual.",
+      "span": {
+        "quote": "Unlike reason's stepwise inference, it yields immediate, holistic insight sub specie aeternitatis, transforming passive affects into active joy and intellectual"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

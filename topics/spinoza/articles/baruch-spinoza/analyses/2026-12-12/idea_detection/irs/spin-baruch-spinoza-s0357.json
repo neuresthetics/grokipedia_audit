@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0357",
+  "source_text": "Cartesian rationalists, adhering to substance dualism, rejected Spinoza's monism as collapsing distinct mind and body substances into modes of a single infinite substance, thereby erasing the independence of thought from extension and implying atheism by subordinating a transcendent God to impersonal nature. [127]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Cartesian rationalists, adhering to substance dualism, rejected Spinoza's monism as collapsing distinct mind and body substances into modes"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Cartesian rationalists, adhering to substance dualism, rejected Spinoza's monism as collapsing distinct mind and body substances into modes of a single infinite.",
+      "span": {
+        "quote": "Cartesian rationalists, adhering to substance dualism, rejected Spinoza's monism as collapsing distinct mind and body substances into modes of a single infinite"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    },
+    {
+      "id": "c2",
+      "text": "Erasing the independence of thought from extension and implying atheism by subordinating a transcendent God to impersonal nature. [127].",
+      "span": {
+        "quote": "erasing the independence of thought from extension and implying atheism by subordinating a transcendent God to impersonal nature. [127]"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "thereby"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

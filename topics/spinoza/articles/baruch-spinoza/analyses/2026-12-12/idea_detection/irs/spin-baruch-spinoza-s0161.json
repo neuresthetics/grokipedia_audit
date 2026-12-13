@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0161",
+  "source_text": "This division arises from his analysis of how ideas form in the mind as modes of thought corresponding to bodily affections, with adequacy determined by whether an idea involves only the object's essence or extraneous factors. [71]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This division arises from his analysis of how ideas form in the mind as modes of thought corresponding to bodily affections, with adequacy d"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This division arises from his analysis of how ideas form in the mind as modes of thought corresponding to bodily affections, with adequacy determined by whether.",
+      "span": {
+        "quote": "This division arises from his analysis of how ideas form in the mind as modes of thought corresponding to bodily affections, with adequacy determined by whether"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0233",
+  "source_text": "Spinoza emphasizes that this path demands disciplined intellectual effort, as the mind's default entanglement in imagination favors error and servitude, but rational demonstration and ethical practice can elevate it to union with the divine intellect, where freedom is realized as necessity embraced. [98]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza emphasizes that this path demands disciplined intellectual effort, as the mind's default entanglement in imagination favors error an"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Is path demands disciplined intellectual effort, as the mind's default entanglement in imagination favors error and servitude, but rational demonstration and et.",
+      "span": {
+        "quote": "is path demands disciplined intellectual effort, as the mind's default entanglement in imagination favors error and servitude, but rational demonstration and et"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

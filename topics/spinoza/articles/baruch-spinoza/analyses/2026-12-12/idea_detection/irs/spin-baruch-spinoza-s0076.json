@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0076",
+  "source_text": "Spinoza maintained scientific correspondences, exchanging 34 letters with Henry Oldenburg and discussing experiments with Robert Boyle via intermediary, reflecting his integration of empirical observation with rational deduction. [36]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza maintained scientific correspondences, exchanging 34 letters with Henry Oldenburg and discussing experiments with Robert Boyle via i"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Scientific correspondences, exchanging 34 letters with Henry Oldenburg and discussing experiments with Robert Boyle via intermediary, reflecting his integration.",
+      "span": {
+        "quote": "scientific correspondences, exchanging 34 letters with Henry Oldenburg and discussing experiments with Robert Boyle via intermediary, reflecting his integration"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

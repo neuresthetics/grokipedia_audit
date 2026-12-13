@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0212",
+  "source_text": "He argues that affects arise necessarily from the interaction of bodies, determined by their essences and external encounters, rather than from arbitrary volition or supernatural intervention. [82]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "He argues that affects arise necessarily from the interaction of bodies, determined by their essences and external encounters, rather than f"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "he"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Ffects arise necessarily from the interaction of bodies, determined by their essences and external encounters, rather than from arbitrary volition or supernatur.",
+      "span": {
+        "quote": "ffects arise necessarily from the interaction of bodies, determined by their essences and external encounters, rather than from arbitrary volition or supernatur"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

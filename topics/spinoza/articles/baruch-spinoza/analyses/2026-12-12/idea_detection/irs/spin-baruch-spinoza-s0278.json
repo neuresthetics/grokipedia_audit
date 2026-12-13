@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0278",
+  "source_text": "He contends that the Bible's authors accommodated their teachings to the capacities of ordinary people, conveying moral and political lessons through imaginative language rather than universal philosophical truths. [46]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "He contends that the Bible's authors accommodated their teachings to the capacities of ordinary people, conveying moral and political lesson"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "he"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "E Bible's authors accommodated their teachings to the capacities of ordinary people, conveying moral and political lessons through imaginative language rather t.",
+      "span": {
+        "quote": "e Bible's authors accommodated their teachings to the capacities of ordinary people, conveying moral and political lessons through imaginative language rather t"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

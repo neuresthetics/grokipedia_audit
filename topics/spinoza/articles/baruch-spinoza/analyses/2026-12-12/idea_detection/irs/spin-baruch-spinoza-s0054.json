@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0054",
+  "source_text": "The circle, influenced by Collegiant practices of unstructured Bible readings and rejection of clerical hierarchy, convened informally to debate Cartesianism, theology, and metaphysics, fostering Spinoza's development of monistic views away from traditional theism. [27]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The circle, influenced by Collegiant practices of unstructured Bible readings and rejection of clerical hierarchy, convened informally to de"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The circle, influenced by Collegiant practices of unstructured Bible readings and rejection of clerical hierarchy, convened informally to debate Cartesianism, t.",
+      "span": {
+        "quote": "The circle, influenced by Collegiant practices of unstructured Bible readings and rejection of clerical hierarchy, convened informally to debate Cartesianism, t"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

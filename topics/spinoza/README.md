@@ -2,7 +2,7 @@
 
 A sentence-by-sentence check of the citations and facts in the Grokipedia article on Baruch Spinoza, from snapshots saved on 2026-10-01 and 2026-10-15. Back to the [repo README](../../README.md).
 
-## Status: rebuilding (superseded by [Update 2026-10-15](#update-2026-10-15) below)
+## Status: current run is [pass 2, 2026-12-12](#update-2026-12-12-pass-2); earlier runs kept below
 
 There are no current results for this topic yet. The October 2026 audit below was made before the switch to the plain method described in the repo README, and it will be redone with that method.
 
@@ -17,6 +17,8 @@ The earlier audit found that from citation [90] onward the article's citation nu
 | `articles/baruch-spinoza/analyses/2026-10-01/` | Earlier audit, retired method (record only): the audit report (`spinoza_audit.md`), the per-sentence log (`spinoza_audit_log.csv`) and its inputs (`data/`) |
 | `articles/baruch-spinoza/snapshots/2026-10-15.{html,md}` | Fresh snapshot used by the current run |
 | [articles/baruch-spinoza/analyses/2026-10-15/](articles/baruch-spinoza/analyses/2026-10-15/README.md) | Current run: per-sentence log, rechecks, corrections, method |
+| `articles/baruch-spinoza/snapshots/2026-12-12.{html,md}` | Snapshot used by pass 2 |
+| [articles/baruch-spinoza/analyses/2026-12-12/](articles/baruch-spinoza/analyses/2026-12-12/README.md) | Pass 2: diff, offset recheck, re-read rows, idea_detection scan |
 | `articles/baruch-spinoza/edit_submissions/` | Correction drafts for Grokipedia (none yet) |
 
 There is no `runs/` folder: this topic has a single-article audit and no cross-article scan runs yet. The earlier audit was done with [tools/grokaudit](../../tools/grokaudit/README.md).
@@ -24,6 +26,16 @@ There is no `runs/` folder: this topic has a single-article audit and no cross-a
 ```
 me: why is the necessary? Why should this be necessary when we have these massive teams of brain jars with access to all of the worlds data? Elon cannot afford a clean copy of Ethics to stash in the grokipedia library? these AI companies scraped the ENTIRE black market for digital books RIGHT before they shut down libgen forever. coincidence? They could at least return the books to the public so their AI systems can make accurate references. this is GREEEEEEED.
 ```
+
+## Update 2026-12-12: pass 2
+
+[Pass 2 README](articles/baruch-spinoza/analyses/2026-12-12/README.md), built on a fresh snapshot (2026-12-12). Flags are leads to check, not verdicts.
+
+- **The footnote offset is repaired on the live page.** The list grew from 153 to 169 entries. 375 of 388 markers on unchanged sentences now link to the URL pass 1 judged as intended, and no marker dangles.
+- **Three sentences changed** (C328, C364, C398): Leibniz letters and visit dates, and the 2015 cherem symposium. All three are now cited and supported.
+- **Working as-linked counts:** 143 supported, 125 partly supported, 37 unsupported, 0 miscited, 22 unverifiable, 74 uncited. Most of these rows carry forward pass 1's "intended" verdicts; 11 sentences in the Part III block and the 3 changed sentences were re-read.
+- **Still wrong in the article:** the 2 + 2 = 4 example (C173, C177), the E4P37 locator (C209), the burial near Grotius (C120), the 1678 papal condemnation (C368), and the Einstein "interview" (C383). New: C223 lists wonder as an affect, but Spinoza excludes it.
+- **fallacy_catalog idea_detection** (`1bfbd61`): 27 possible_issue out of 401; nested peel 0 survive, 2 flagged, 25 open. On a manual read none is a reasoning fault; 19 come from an extractor "who"/WHO artifact.
 
 ## Update 2026-10-15
 

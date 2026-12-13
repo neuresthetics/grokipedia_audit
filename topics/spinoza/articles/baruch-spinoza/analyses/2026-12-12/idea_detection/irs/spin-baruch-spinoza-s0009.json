@@ -1,0 +1,59 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0009",
+  "source_text": "Michael himself died on March 28, 1654, after remarrying in 1641 to Esther Fernand, who predeceased him in 1653. [9] [10]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Michael himself died on March 28, 1654, after remarrying in 1641 to Esther Fernand, who predeceased him in 1653. [9] [10]"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "speaker": "WHO"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Michael himself died on March 28, 1654, after remarrying in 1641 to Esther Fernand, who predeceased him in 1653. [9] [10].",
+      "span": {
+        "quote": "Michael himself died on March 28, 1654, after remarrying in 1641 to Esther Fernand, who predeceased him in 1653. [9] [10]"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Who.",
+      "span": {
+        "quote": "who"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "appeals_to_source",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "who"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0126",
+  "source_text": "In Definition 6 of Ethics Part I, God is \"a being absolutely infinite\u2014that is, a substance consisting in infinite attributes, each of which expresses eternal and infinite essentiality.\" [13]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In Definition 6 of Ethics Part I, God is \"a being absolutely infinite\u2014that is, a substance consisting in infinite attributes, each of which"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In Definition 6 of Ethics Part I, God is \"a being absolutely infinite\u2014that is, a substance consisting in infinite attributes, each of which expresses eternal an.",
+      "span": {
+        "quote": "In Definition 6 of Ethics Part I, God is \"a being absolutely infinite\u2014that is, a substance consisting in infinite attributes, each of which expresses eternal an"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

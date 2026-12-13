@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0313",
+  "source_text": "Freedom of thought persists under any stable regime, but political liberty consists in living securely under laws assented to by rational participation, distinguishing his view from Hobbesian absolutism by permitting resistance if it enhances communal power (TP 16:204). [102]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Freedom of thought persists under any stable regime, but political liberty consists in living securely under laws assented to by rational pa"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Freedom of thought persists under any stable regime, but political liberty consists in living securely under laws assented to by rational participation, disting.",
+      "span": {
+        "quote": "Freedom of thought persists under any stable regime, but political liberty consists in living securely under laws assented to by rational participation, disting"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

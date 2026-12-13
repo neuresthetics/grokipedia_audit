@@ -1,0 +1,36 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0347",
+  "source_text": "Spinoza rejects the traditional notion of free will, viewing it as an illusion born of inadequate knowledge of determining causes.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza rejects the traditional notion of free will, viewing it as an illusion born of inadequate knowledge of determining causes."
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza rejects the traditional notion of free will, viewing it as an illusion born of inadequate knowledge of determining causes.",
+      "span": {
+        "quote": "Spinoza rejects the traditional notion of free will, viewing it as an illusion born of inadequate knowledge of determining causes."
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true,
+      "asserts_cause": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0309",
+  "source_text": "Monarchy, critiqued for risks of arbitrary rule, requires constitutional safeguards such as large advisory councils and laws against corruption to prevent sovereign overreach (TP 6.15\u201330). [46]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Monarchy, critiqued for risks of arbitrary rule, requires constitutional safeguards such as large advisory councils and laws against corrupt"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Monarchy, critiqued for risks of arbitrary rule, requires constitutional safeguards such as large advisory councils and laws against corruption to prevent sover.",
+      "span": {
+        "quote": "Monarchy, critiqued for risks of arbitrary rule, requires constitutional safeguards such as large advisory councils and laws against corruption to prevent sover"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true,
+      "asserts_cause": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

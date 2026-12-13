@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0339",
+  "source_text": "In the 18th century, the Pantheismusstreit (Pantheism Controversy) of 1785, triggered by Friedrich Heinrich Jacobi's revelation of Gotthold Ephraim Lessing's Spinozist leanings, revived accusations of atheism, with Jacobi equating Spinozism to fatalism and godlessness, though figures like Johann Wolfgang von Goethe defended it as a profound, immanent divinity. [118]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In the 18th century, the Pantheismusstreit (Pantheism Controversy) of 1785, triggered by Friedrich Heinrich Jacobi's revelation of Gotthold"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In the 18th century, the Pantheismusstreit (Pantheism Controversy) of 1785, triggered by Friedrich Heinrich Jacobi's revelation of Gotthold Ephraim Lessing's Sp.",
+      "span": {
+        "quote": "In the 18th century, the Pantheismusstreit (Pantheism Controversy) of 1785, triggered by Friedrich Heinrich Jacobi's revelation of Gotthold Ephraim Lessing's Sp"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

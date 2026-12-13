@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0216",
+  "source_text": "Joy signifies a passive transition to greater perfection, wherein the mind's power of thinking increases alongside the body's enhanced capacity to act. [84]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Joy signifies a passive transition to greater perfection, wherein the mind's power of thinking increases alongside the body's enhanced capac"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Joy signifies a passive transition to greater perfection, wherein the mind's power of thinking increases alongside the body's enhanced capacity to act. [84].",
+      "span": {
+        "quote": "Joy signifies a passive transition to greater perfection, wherein the mind's power of thinking increases alongside the body's enhanced capacity to act. [84]"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

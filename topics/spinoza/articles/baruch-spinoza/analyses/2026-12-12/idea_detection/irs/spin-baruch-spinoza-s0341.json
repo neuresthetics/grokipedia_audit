@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0341",
+  "source_text": "Others contend that, historically and substantively, Spinoza's impersonal God equates to atheism, as it precludes worship, prayer, or ethical imperatives derived from divine command, aligning more with naturalistic ontology than theistic metaphysics; for instance, his denial of God's transcendence implies no supernatural realm, effectively secularizing ontology. [119]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Others contend that, historically and substantively, Spinoza's impersonal God equates to atheism, as it precludes worship, prayer, or ethica"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": ", historically and substantively, Spinoza's impersonal God equates to atheism, as it precludes worship, prayer, or ethical imperatives derived from divine comma.",
+      "span": {
+        "quote": ", historically and substantively, Spinoza's impersonal God equates to atheism, as it precludes worship, prayer, or ethical imperatives derived from divine comma"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

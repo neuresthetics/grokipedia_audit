@@ -1,0 +1,37 @@
+{
+  "paragraphs": 125,
+  "sentences": 401,
+  "cited_sentences": 327,
+  "uncited_sentences": 74,
+  "uncited_sentences_no_later_cite_in_paragraph": 13,
+  "citation_markers": 396,
+  "distinct_numbers_cited": 168,
+  "sources_listed": 169,
+  "max_number_cited": 168,
+  "dangling_numbers": [],
+  "dangling_marker_count": 0,
+  "claims_with_dangling": [],
+  "unused_sources": [
+    169
+  ],
+  "duplicate_source_urls": {
+    "en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3": [
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      91
+    ]
+  },
+  "malformed_source_urls": [
+    169
+  ],
+  "markup_leak_claims": [
+    "C213"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0385",
+  "source_text": "In psychology, Spinoza's theory of affects, detailed in Part III of the Ethics, posits emotions as transitions in the power of acting arising from encounters between the body and external bodies, providing an early naturalistic framework for emotional dynamics that prefigures modern scientific psychology's focus on causal mechanisms over dualistic mind-body splits.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In psychology, Spinoza's theory of affects, detailed in Part III of the Ethics, posits emotions as transitions in the power of acting arisin"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In psychology, Spinoza's theory of affects, detailed in Part III of the Ethics, posits emotions as transitions in the power of acting arising from encounters be.",
+      "span": {
+        "quote": "In psychology, Spinoza's theory of affects, detailed in Part III of the Ethics, posits emotions as transitions in the power of acting arising from encounters be"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

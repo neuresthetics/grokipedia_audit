@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0056",
+  "source_text": "This network provided a bulwark against isolation, enabling Spinoza to refine his ideas amid broader Dutch intellectual currents, including Remonstrant and Quaker influences, before relocating to Rijnsburg in 1661 with ongoing support from the same associates. [18]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This network provided a bulwark against isolation, enabling Spinoza to refine his ideas amid broader Dutch intellectual currents, including"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This network provided a bulwark against isolation, enabling Spinoza to refine his ideas amid broader Dutch intellectual currents, including Remonstrant and Quak.",
+      "span": {
+        "quote": "This network provided a bulwark against isolation, enabling Spinoza to refine his ideas amid broader Dutch intellectual currents, including Remonstrant and Quak"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

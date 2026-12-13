@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0184",
+  "source_text": "This chain of deductions builds cumulatively across five parts, from the nature of substance and God (Part I) to human bondage and freedom (Parts IV\u2013V), preventing gaps or ad hoc assumptions. [74]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This chain of deductions builds cumulatively across five parts, from the nature of substance and God (Part I) to human bondage and freedom ("
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This chain of deductions builds cumulatively across five parts, from the nature of substance and God (Part I) to human bondage and freedom (Parts IV\u2013V), prevent.",
+      "span": {
+        "quote": "This chain of deductions builds cumulatively across five parts, from the nature of substance and God (Part I) to human bondage and freedom (Parts IV\u2013V), prevent"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

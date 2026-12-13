@@ -1,0 +1,67 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0198",
+  "source_text": "As stated in Ethics IIp41, \"knowledge of the first kind is the only cause of falsity,\" since inadequate ideas constitute a privation of knowledge, mistaking fragmentary experiences for complete truths (IIp35). [78]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "As stated in Ethics IIp41, \"knowledge of the first kind is the only cause of falsity,\" since inadequate ideas constitute a privation of know"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "As stated in Ethics IIp41, \"knowledge of the first kind is the only cause of falsity,\".",
+      "span": {
+        "quote": "As stated in Ethics IIp41, \"knowledge of the first kind is the only cause of falsity,\""
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true,
+      "asserts_cause": true
+    },
+    {
+      "id": "c2",
+      "text": "Inadequate ideas constitute a privation of knowledge, mistaking fragmentary experiences for complete truths (IIp35). [78].",
+      "span": {
+        "quote": "inadequate ideas constitute a privation of knowledge, mistaking fragmentary experiences for complete truths (IIp35). [78]"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "since inadequate ideas constitute a privation of knowledge, mistak"
+      },
+      "warrant": "asserted"
+    },
+    {
+      "id": "e2",
+      "type": "causes",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "cause"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

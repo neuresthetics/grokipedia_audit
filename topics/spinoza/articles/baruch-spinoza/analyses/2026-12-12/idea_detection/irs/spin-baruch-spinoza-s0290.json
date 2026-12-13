@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0290",
+  "source_text": "This approach seeks to eliminate ambiguity and reliance on empirical contingency, mirroring mathematical certainty to reveal the eternal truths of Deus sive Natura (God or Nature). [104] [105]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This approach seeks to eliminate ambiguity and reliance on empirical contingency, mirroring mathematical certainty to reveal the eternal tru"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This approach seeks to eliminate ambiguity and reliance on empirical contingency, mirroring mathematical certainty to reveal the eternal truths of Deus sive Nat.",
+      "span": {
+        "quote": "This approach seeks to eliminate ambiguity and reliance on empirical contingency, mirroring mathematical certainty to reveal the eternal truths of Deus sive Nat"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0234",
+  "source_text": "Spinoza analyzed prophecy primarily in chapters 1 and 2 of his Tractatus Theologico-Politicus, defining it as certain knowledge of unseen things revealed by God through the imagination rather than reason. [99]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza analyzed prophecy primarily in chapters 1 and 2 of his Tractatus Theologico-Politicus, defining it as certain knowledge of unseen th"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza analyzed prophecy primarily in chapters 1 and 2 of his Tractatus Theologico-Politicus, defining it as certain knowledge of unseen things revealed by God.",
+      "span": {
+        "quote": "Spinoza analyzed prophecy primarily in chapters 1 and 2 of his Tractatus Theologico-Politicus, defining it as certain knowledge of unseen things revealed by God"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

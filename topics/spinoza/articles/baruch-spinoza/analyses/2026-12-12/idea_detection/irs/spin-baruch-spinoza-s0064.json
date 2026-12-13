@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0064",
+  "source_text": "Supplemented sparingly by gifts from a small circle of supporters, such as Pieter Serrurier, this arrangement underscored his commitment to unencumbered reasoning, free from institutional or donor influence. [34]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Supplemented sparingly by gifts from a small circle of supporters, such as Pieter Serrurier, this arrangement underscored his commitment to"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "proponents",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Supplemented sparingly by gifts from a small circle of supporters, such as Pieter Serrurier, this arrangement underscored his commitment to unencumbered reasoni.",
+      "span": {
+        "quote": "Supplemented sparingly by gifts from a small circle of supporters, such as Pieter Serrurier, this arrangement underscored his commitment to unencumbered reasoni"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "proponents"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

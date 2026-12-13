@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0016",
+  "source_text": "This migration preserved a distinct Iberian-Jewish identity, blending commercial acumen with cautious religious observance shaped by prior crypto-Judaism. [10] [11]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This migration preserved a distinct Iberian-Jewish identity, blending commercial acumen with cautious religious observance shaped by prior c"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This migration preserved a distinct Iberian-Jewish identity, blending commercial acumen with cautious religious observance shaped by prior crypto-Judaism. [10].",
+      "span": {
+        "quote": "This migration preserved a distinct Iberian-Jewish identity, blending commercial acumen with cautious religious observance shaped by prior crypto-Judaism. [10] "
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0218",
+  "source_text": "All other affects are composites or derivatives of these primaries; for instance, love is joy accompanied by the idea of an external cause, while hate is sadness with such an idea. [85]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "All other affects are composites or derivatives of these primaries; for instance, love is joy accompanied by the idea of an external cause,"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "All other affects are composites or derivatives of these primaries; for instance, love is joy accompanied by the idea of an external cause, while hate is sadnes.",
+      "span": {
+        "quote": "All other affects are composites or derivatives of these primaries; for instance, love is joy accompanied by the idea of an external cause, while hate is sadnes"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true,
+      "asserts_cause": true
+    },
+    {
+      "id": "c2",
+      "text": "These primaries.",
+      "span": {
+        "quote": "these primaries"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "instantiates",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "these primaries"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

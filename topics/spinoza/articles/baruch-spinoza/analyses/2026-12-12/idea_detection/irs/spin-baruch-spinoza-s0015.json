@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0015",
+  "source_text": "Many such families, including Spinoza's ancestors, relocated first to Antwerp in the 1570s amid the Dutch Revolt's disruptions to Spanish trade, then to tolerant Amsterdam by the early 17th century, where they openly reverted to Judaism under the protection of Dutch authorities. [10]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Many such families, including Spinoza's ancestors, relocated first to Antwerp in the 1570s amid the Dutch Revolt's disruptions to Spanish tr"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "they",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Many such families, including Spinoza's ancestors, relocated first to Antwerp in the 1570s amid the Dutch Revolt's disruptions to Spanish trade, then to toleran.",
+      "span": {
+        "quote": "Many such families, including Spinoza's ancestors, relocated first to Antwerp in the 1570s amid the Dutch Revolt's disruptions to Spanish trade, then to toleran"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "they"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

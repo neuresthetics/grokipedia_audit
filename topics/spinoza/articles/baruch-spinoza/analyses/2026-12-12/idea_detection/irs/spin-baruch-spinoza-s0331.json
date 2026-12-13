@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0331",
+  "source_text": "Published posthumously that year in his Opera Posthuma, the work reflects his lifelong engagement with Hebrew, the language from which he was expelled in 1656.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Published posthumously that year in his Opera Posthuma, the work reflects his lifelong engagement with Hebrew, the language from which he wa"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "he",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Published posthumously that year in his Opera Posthuma, the work reflects his lifelong engagement with Hebrew, the language from which he was expelled in 1656.",
+      "span": {
+        "quote": "Published posthumously that year in his Opera Posthuma, the work reflects his lifelong engagement with Hebrew, the language from which he was expelled in 1656."
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

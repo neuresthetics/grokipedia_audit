@@ -1,0 +1,56 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0298",
+  "source_text": "Freedom emerges not as free will but as living according to reason's necessity, aligning with nature's deterministic laws. [60]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Freedom emerges not as free will but as living according to reason's necessity, aligning with nature's deterministic laws. [60]"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Freedom emerges not as free will but as living according to reason's necessity, aligning with nature's deterministic laws. [60].",
+      "span": {
+        "quote": "Freedom emerges not as free will but as living according to reason's necessity, aligning with nature's deterministic laws. [60]"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "According to reason's necessity.",
+      "span": {
+        "quote": "according to reason's necessity"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "appeals_to_source",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "according to reason's necessity"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

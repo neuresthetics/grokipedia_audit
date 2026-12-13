@@ -1,0 +1,72 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0045",
+  "source_text": "No primary document details the exact deliberations, but Spinoza's own later Tractatus Theologico-Politicus (1670) elaborates critiques of biblical literalism and miracles as natural events, supporting inferences that his pre-excommunication teachings aligned with these \"heresies.\" [2]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "No primary document details the exact deliberations, but Spinoza's own later Tractatus Theologico-Politicus (1670) elaborates critiques of b"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "No primary document details the exact deliberations, but Spinoza's own later Tractatus Theologico-Politicus (1670) elaborates critiques of biblical literalism a.",
+      "span": {
+        "quote": "No primary document details the exact deliberations, but Spinoza's own later Tractatus Theologico-Politicus (1670) elaborates critiques of biblical literalism a"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    },
+    {
+      "id": "c2",
+      "text": "Aligned with these \"heresies.",
+      "span": {
+        "quote": "aligned with these \"heresies"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "aligned with these \"heresies"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  },
+  "agents": [
+    {
+      "id": "agent_assoc",
+      "name_span": {
+        "quote": "aligned"
+      },
+      "traits": [
+        {
+          "id": "assoc1",
+          "label": "aligned with these \"heresies",
+          "span": {
+            "quote": "aligned with these \"heresies"
+          }
+        }
+      ]
+    }
+  ]
+}

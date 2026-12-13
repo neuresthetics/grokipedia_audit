@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0200",
+  "source_text": "Such errors extend to memory, where associations of past affections form haphazard links (IIp18), fostering superstitions or unfounded judgments detached from causal necessity. [78]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Such errors extend to memory, where associations of past affections form haphazard links (IIp18), fostering superstitions or unfounded judgm"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Such errors extend to memory, where associations of past affections form haphazard links (IIp18), fostering superstitions or unfounded judgments detached from c.",
+      "span": {
+        "quote": "Such errors extend to memory, where associations of past affections form haphazard links (IIp18), fostering superstitions or unfounded judgments detached from c"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

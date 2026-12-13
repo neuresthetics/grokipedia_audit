@@ -1,0 +1,59 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0002",
+  "source_text": "At age 23, he was excommunicated by the Portuguese-Jewish community in Amsterdam on 27 July 1656 with an unusually severe cherem (ban), citing his \"abominable heresies\" and refusal to recant, which severed his ties to the synagogue and community. [2] [3]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "At age 23, he was excommunicated by the Portuguese-Jewish community in Amsterdam on 27 July 1656 with an unusually severe cherem (ban), citi"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "speaker": "he"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "At age 23, he was excommunicated by the Portuguese-Jewish community in Amsterdam on 27 July 1656 with an unusually severe cherem (ban), citing his \"abominable h.",
+      "span": {
+        "quote": "At age 23, he was excommunicated by the Portuguese-Jewish community in Amsterdam on 27 July 1656 with an unusually severe cherem (ban), citing his \"abominable h"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Citing his \"abominable heresies\" and refusal to recant.",
+      "span": {
+        "quote": "citing his \"abominable heresies\" and refusal to recant"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "appeals_to_source",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "citing his \"abominable heresies\" and refusal to recant"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

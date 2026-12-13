@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0079",
+  "source_text": "The precise motivation for the relocation remains unclear, though it coincided with his ongoing need for seclusion to pursue independent scholarship amid growing intellectual isolation from Amsterdam's Jewish community. [12]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The precise motivation for the relocation remains unclear, though it coincided with his ongoing need for seclusion to pursue independent sch"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The precise motivation for the relocation remains unclear, though it coincided with his ongoing need for seclusion to pursue independent scholarship amid growin.",
+      "span": {
+        "quote": "The precise motivation for the relocation remains unclear, though it coincided with his ongoing need for seclusion to pursue independent scholarship amid growin"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

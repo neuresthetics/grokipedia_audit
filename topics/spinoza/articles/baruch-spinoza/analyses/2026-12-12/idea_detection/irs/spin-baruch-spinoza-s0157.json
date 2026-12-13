@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0157",
+  "source_text": "Spinoza further argues that Descartes' criterion for distinguishing substances\u2014mutual inconceivability\u2014erroneously infers ontological separation from conceptual distinction.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza further argues that Descartes' criterion for distinguishing substances\u2014mutual inconceivability\u2014erroneously infers ontological separa"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Descartes' criterion for distinguishing substances\u2014mutual inconceivability\u2014erroneously infers ontological separation from conceptual distinction.",
+      "span": {
+        "quote": "Descartes' criterion for distinguishing substances\u2014mutual inconceivability\u2014erroneously infers ontological separation from conceptual distinction."
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

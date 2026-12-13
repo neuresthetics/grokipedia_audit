@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0007",
+  "source_text": "Baruch Spinoza was born on November 24, 1632, in Amsterdam to Michael de Spinoza, a prominent merchant in the Portuguese-Jewish community, and his second wife, Hannah Deborah Senior. [9] [10]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Baruch Spinoza was born on November 24, 1632, in Amsterdam to Michael de Spinoza, a prominent merchant in the Portuguese-Jewish community, a"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Baruch Spinoza was born on November 24, 1632, in Amsterdam to Michael de Spinoza, a prominent merchant in the Portuguese-Jewish community, and his second wife,.",
+      "span": {
+        "quote": "Baruch Spinoza was born on November 24, 1632, in Amsterdam to Michael de Spinoza, a prominent merchant in the Portuguese-Jewish community, and his second wife, "
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

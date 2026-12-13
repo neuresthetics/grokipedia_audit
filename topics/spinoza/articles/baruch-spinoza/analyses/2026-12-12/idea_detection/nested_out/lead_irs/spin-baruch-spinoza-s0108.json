@@ -1,0 +1,56 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0108",
+  "source_text": "By Letter 38 (March 1665), Spinoza curtailed the dialogue, citing irreconcilable premises rooted in scriptural literalism versus geometric reasoning. [54]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "By Letter 38 (March 1665), Spinoza curtailed the dialogue, citing irreconcilable premises rooted in scriptural literalism versus geometric r"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "By Letter 38 (March 1665), Spinoza curtailed the dialogue, citing irreconcilable premises rooted in scriptural literalism versus geometric reasoning. [54].",
+      "span": {
+        "quote": "By Letter 38 (March 1665), Spinoza curtailed the dialogue, citing irreconcilable premises rooted in scriptural literalism versus geometric reasoning. [54]"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Citing irreconcilable premises rooted in scriptural literalism versus geometric.",
+      "span": {
+        "quote": "citing irreconcilable premises rooted in scriptural literalism versus geometric"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "appeals_to_source",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "citing irreconcilable premises rooted in scriptural literalism versus geometric"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0116",
+  "source_text": "He engaged in scientific discourse, including critiques of Robert Boyle's experiments shared through contacts in the Royal Society, reflecting his ongoing interest in natural philosophy. [57]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "He engaged in scientific discourse, including critiques of Robert Boyle's experiments shared through contacts in the Royal Society, reflecti"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "he",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "He engaged in scientific discourse, including critiques of Robert Boyle's experiments shared through contacts in the Royal Society, reflecting his ongoing inter.",
+      "span": {
+        "quote": "He engaged in scientific discourse, including critiques of Robert Boyle's experiments shared through contacts in the Royal Society, reflecting his ongoing inter"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

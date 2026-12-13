@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0204",
+  "source_text": "This principle derives from Spinoza's metaphysics, where finite modes express God's infinite power finitely, such that perseverance aligns with the necessity of nature rather than teleological purpose. [79]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This principle derives from Spinoza's metaphysics, where finite modes express God's infinite power finitely, such that perseverance aligns w"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This principle derives from Spinoza's metaphysics, where finite modes express God's infinite power finitely, such that perseverance aligns with the necessity of.",
+      "span": {
+        "quote": "This principle derives from Spinoza's metaphysics, where finite modes express God's infinite power finitely, such that perseverance aligns with the necessity of"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

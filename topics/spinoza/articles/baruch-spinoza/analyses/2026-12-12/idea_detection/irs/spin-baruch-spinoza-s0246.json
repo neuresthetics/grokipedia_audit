@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0246",
+  "source_text": "Interpretations must prioritize clear, frequently repeated doctrines over obscure passages, resolving ambiguities by cross-referencing similar texts and accepting inconsistencies as signs of multiple human authors rather than divine perfection. [99]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Interpretations must prioritize clear, frequently repeated doctrines over obscure passages, resolving ambiguities by cross-referencing simil"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "authors",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Interpretations must prioritize clear, frequently repeated doctrines over obscure passages, resolving ambiguities by cross-referencing similar texts and accepti.",
+      "span": {
+        "quote": "Interpretations must prioritize clear, frequently repeated doctrines over obscure passages, resolving ambiguities by cross-referencing similar texts and accepti"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "authors"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

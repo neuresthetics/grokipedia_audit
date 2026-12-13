@@ -1,0 +1,36 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0188",
+  "source_text": "In Spinoza's epistemology, this geometric presentation facilitates the second kind of knowledge\u2014reason\u2014by generating adequate ideas that adequately cause their effects, paralleling the causal necessity emanating from God or Nature. [74]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In Spinoza's epistemology, this geometric presentation facilitates the second kind of knowledge\u2014reason\u2014by generating adequate ideas that ade"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In Spinoza's epistemology, this geometric presentation facilitates the second kind of knowledge\u2014reason\u2014by generating adequate ideas that adequately cause their.",
+      "span": {
+        "quote": "In Spinoza's epistemology, this geometric presentation facilitates the second kind of knowledge\u2014reason\u2014by generating adequate ideas that adequately cause their "
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true,
+      "asserts_cause": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

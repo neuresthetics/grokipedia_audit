@@ -1,0 +1,19 @@
+{
+ "seeds": 27,
+ "breaks": 27,
+ "survives": 0,
+ "flagged": 2,
+ "open": 25,
+ "max_depth_hist": {
+  "1": 26,
+  "2": 1
+ },
+ "checked_nodes": 57,
+ "peel_kinds": {
+  "cite": 58,
+  "atom": 51,
+  "premise": 4,
+  "excerpt": 2
+ },
+ "records": 57
+}

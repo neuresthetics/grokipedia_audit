@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0389",
+  "source_text": "These principles underpin modern liberal republicanism by prioritizing collective power (potentia) over individual sovereignty, influencing arguments for institutional designs that channel passions like envy into productive ends, such as through democratic deliberation that fosters mutual accommodation rather than coercion. [46] [102]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "These principles underpin modern liberal republicanism by prioritizing collective power (potentia) over individual sovereignty, influencing"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "These principles underpin modern liberal republicanism by prioritizing collective power (potentia) over individual sovereignty, influencing arguments for instit.",
+      "span": {
+        "quote": "These principles underpin modern liberal republicanism by prioritizing collective power (potentia) over individual sovereignty, influencing arguments for instit"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

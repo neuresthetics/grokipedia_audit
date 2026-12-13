@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0359",
+  "source_text": "From an empirical standpoint, David Hume engaged directly with Spinoza's system, rejecting its rationalist foundations in favor of knowledge derived from sensory impressions and ideas, dismissing Spinoza's a priori deduction of one substance and infinite attributes as speculative conjecture unsupported by observable constant conjunctions. [129]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "From an empirical standpoint, David Hume engaged directly with Spinoza's system, rejecting its rationalist foundations in favor of knowledge"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "From an empirical standpoint, David Hume engaged directly with Spinoza's system, rejecting its rationalist foundations in favor of knowledge derived from sensor.",
+      "span": {
+        "quote": "From an empirical standpoint, David Hume engaged directly with Spinoza's system, rejecting its rationalist foundations in favor of knowledge derived from sensor"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

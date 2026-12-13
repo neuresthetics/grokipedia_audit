@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0128",
+  "source_text": "Nature divides into natura naturans (nature naturing), the active, productive essence of substance expressed through its attributes, and natura naturata (nature natured), the passive totality of modes following necessarily from that essence.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Nature divides into natura naturans (nature naturing), the active, productive essence of substance expressed through its attributes, and nat"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Nature divides into natura naturans (nature naturing), the active, productive essence of substance expressed through its attributes, and natura naturata (nature.",
+      "span": {
+        "quote": "Nature divides into natura naturans (nature naturing), the active, productive essence of substance expressed through its attributes, and natura naturata (nature"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

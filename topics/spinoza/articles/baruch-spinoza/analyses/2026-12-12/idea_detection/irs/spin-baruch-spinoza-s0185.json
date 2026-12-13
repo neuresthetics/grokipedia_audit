@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0185",
+  "source_text": "Influenced by Euclid's Elements (c. 300 BCE), which Spinoza studied and which provided the paradigm of axiomatic deduction from primitive notions, the method also reflects Ren\u00e9 Descartes's earlier attempts to geometrize philosophy, as in the appended Geometry to his Discourse on Method (1637) and the synthetic order of the Meditations (1641). [74]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Influenced by Euclid's Elements (c. 300 BCE), which Spinoza studied and which provided the paradigm of axiomatic deduction from primitive no"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Influenced by Euclid's Elements (c. 300 BCE), which Spinoza studied and which provided the paradigm of axiomatic deduction from primitive notions, the method al.",
+      "span": {
+        "quote": "Influenced by Euclid's Elements (c. 300 BCE), which Spinoza studied and which provided the paradigm of axiomatic deduction from primitive notions, the method al"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

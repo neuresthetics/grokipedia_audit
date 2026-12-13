@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0217",
+  "source_text": "Conversely, sadness denotes a transition to lesser perfection, diminishing both bodily and mental power. [84]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Conversely, sadness denotes a transition to lesser perfection, diminishing both bodily and mental power. [84]"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Conversely, sadness denotes a transition to lesser perfection, diminishing both bodily and mental power. [84].",
+      "span": {
+        "quote": "Conversely, sadness denotes a transition to lesser perfection, diminishing both bodily and mental power. [84]"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

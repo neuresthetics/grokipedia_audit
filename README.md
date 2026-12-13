@@ -13,7 +13,7 @@
 | Topic | Run | Summary |
 |---|---|---|
 | Circumcision | [fallacy_catalog benchmark, 2026-10-08](topics/circumcision/runs/2026-10-08_fallacy_catalog/README.md) ([walkthrough](topics/circumcision/runs/2026-10-08_fallacy_catalog/WALKTHROUGH.md)) | 58 articles checked for fallacies by three AI reviewers; flags are leads, not verdicts. |
-| Spinoza | [citation and fact check of Baruch Spinoza, 2026-10-15](topics/spinoza/articles/baruch-spinoza/analyses/2026-10-15/README.md) ([topic update](topics/spinoza/README.md#update-2026-10-15)) | 401 sentences checked against their linked sources; 30 are supported as linked and 135 once the footnote shift is undone. |
+| Spinoza | [pass 2, 2026-12-12](topics/spinoza/articles/baruch-spinoza/analyses/2026-12-12/README.md) (pass 1: [2026-10-15](topics/spinoza/articles/baruch-spinoza/analyses/2026-10-15/README.md)) | The live page fixed its footnote offset (0 miscited, down from 94). Working as-linked counts: 143 supported, 125 partly, 37 unsupported. Named content errors remain. idea_detection: 27 leads, none a reasoning fault on a manual read. |
 
 ![Spinoza headline chart: same 401 sentences, citations as linked vs with the footnote shift undone](docs/img/spinoza/2026-10-15/headline_content_vs_citations.png)
 
@@ -60,7 +60,7 @@ An audit only helps if people can check it. Plain steps, quoted sources and stan
 
 ## Older files
 
-Audits made before October 2026 used substance_lens, a custom framework that has since been retired. It has been replaced by the plain approach described above: a general-purpose agent, written steps and a standard fallacy list, so each finding is easier to see and easier to trust. Circumcision and Spinoza now have current runs: [circumcision](topics/circumcision/runs/2026-10-08_fallacy_catalog/) and [Spinoza](topics/spinoza/articles/baruch-spinoza/analyses/2026-10-15/). The older lens-era files are kept as a record and are not current findings.
+Audits made before October 2026 used substance_lens, a custom framework that has since been retired. It has been replaced by the plain approach described above: a general-purpose agent, written steps and a standard fallacy list, so each finding is easier to see and easier to trust. Circumcision and Spinoza now have current runs: [circumcision](topics/circumcision/runs/2026-10-08_fallacy_catalog/) and [Spinoza](topics/spinoza/articles/baruch-spinoza/analyses/2026-12-12/) (pass 2; pass 1 at [2026-10-15](topics/spinoza/articles/baruch-spinoza/analyses/2026-10-15/)). The older lens-era files are kept as a record and are not current findings.
 
 ## Credits
 

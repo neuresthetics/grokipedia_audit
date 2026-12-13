@@ -1,0 +1,55 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0203",
+  "source_text": "In Ethics Part III, Proposition 6, Spinoza posits that \"each thing, as far as it can by its own power, strives to persevere in its being,\" identifying this conatus\u2014Latin for \"striving\" or \"endeavor\"\u2014as the fundamental drive inherent to every finite entity as its actual essence (Proposition 7). [79] [80]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In Ethics Part III, Proposition 6, Spinoza posits that \"each thing, as far as it can by its own power, strives to persevere in its being,\" i"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In Ethics Part III, Proposition 6, Spinoza posits that \"each thing, as far as it can by its own power, strives to persevere in its being,\" identifying this cona.",
+      "span": {
+        "quote": "In Ethics Part III, Proposition 6, Spinoza posits that \"each thing, as far as it can by its own power, strives to persevere in its being,\" identifying this cona"
+      },
+      "role": "report",
+      "hedge": "weak",
+      "scope": "truth"
+    },
+    {
+      "id": "c2",
+      "text": "This conatus\u2014Latin for \"striving\" or \"endeavor\"\u2014as the fundamenta.",
+      "span": {
+        "quote": "this conatus\u2014Latin for \"striving\" or \"endeavor\"\u2014as the fundamenta"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "instantiates",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "this conatus\u2014Latin for \"striving\" or \"endeavor\"\u2014as the funda"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0350",
+  "source_text": "This intellectual liberation aligns the individual with the eternal order, transforming bondage to passions into active self-determination under reason. [13]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This intellectual liberation aligns the individual with the eternal order, transforming bondage to passions into active self-determination u"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This intellectual liberation aligns the individual with the eternal order, transforming bondage to passions into active self-determination under reason. [13].",
+      "span": {
+        "quote": "This intellectual liberation aligns the individual with the eternal order, transforming bondage to passions into active self-determination under reason. [13]"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0006",
+  "source_text": "Spinoza's emphasis on reason as the path to human flourishing through knowledge of necessities, intellectual love of God, and ethical conatus (striving for perseverance in being) influenced Enlightenment thinkers, secular biblical scholarship, and later philosophy, though his pantheistic monism and deterministic worldview remain debated for their implications on religion, morality, and politics. [8] [4]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza's emphasis on reason as the path to human flourishing through knowledge of necessities, intellectual love of God, and ethical conatu"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza's emphasis on reason as the path to human flourishing through knowledge of necessities, intellectual love of God, and ethical conatus (striving for pers.",
+      "span": {
+        "quote": "Spinoza's emphasis on reason as the path to human flourishing through knowledge of necessities, intellectual love of God, and ethical conatus (striving for pers"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

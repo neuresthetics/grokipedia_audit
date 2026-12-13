@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0044",
+  "source_text": "The ma'amad's decision reflected the Portuguese Jews' precarious position as former conversos rebuilding orthodoxy after Iberian persecution; maintaining doctrinal unity was essential to affirm loyalty to Dutch hosts wary of \"Judaizing\" influences. [17]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The ma'amad's decision reflected the Portuguese Jews' precarious position as former conversos rebuilding orthodoxy after Iberian persecution"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The ma'amad's decision reflected the Portuguese Jews' precarious position as former conversos rebuilding orthodoxy after Iberian persecution; maintaining doctri.",
+      "span": {
+        "quote": "The ma'amad's decision reflected the Portuguese Jews' precarious position as former conversos rebuilding orthodoxy after Iberian persecution; maintaining doctri"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0137",
+  "source_text": "Spinoza defines an attribute as \"that which the intellect perceives of substance, as constituting its essence.\"",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza defines an attribute as \"that which the intellect perceives of substance, as constituting its essence.\""
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza defines an attribute as \"that which the intellect perceives of substance, as constituting its essence.\".",
+      "span": {
+        "quote": "Spinoza defines an attribute as \"that which the intellect perceives of substance, as constituting its essence.\""
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

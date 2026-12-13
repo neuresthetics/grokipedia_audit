@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0396",
+  "source_text": "Spinoza's strict determinism, which precludes indeterminism and libertarian free will while allowing for intellectual freedom through adequate ideas, continues to provoke reassessments of its compatibility with moral agency and political liberty; for instance, 2020s scholarship explores how necessitarianism underpins his advocacy for democratic institutions that channel human affects toward stability without illusions of voluntarism. [80] [160]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza's strict determinism, which precludes indeterminism and libertarian free will while allowing for intellectual freedom through adequa"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza's strict determinism, which precludes indeterminism and libertarian free will while allowing for intellectual freedom through adequate ideas, continues.",
+      "span": {
+        "quote": "Spinoza's strict determinism, which precludes indeterminism and libertarian free will while allowing for intellectual freedom through adequate ideas, continues "
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

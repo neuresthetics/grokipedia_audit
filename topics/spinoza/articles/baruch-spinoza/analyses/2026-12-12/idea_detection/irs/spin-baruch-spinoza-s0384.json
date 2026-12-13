@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0384",
+  "source_text": "Einstein's admiration extended to Spinoza's intellectual detachment and systematic reasoning, viewing the philosopher's emphasis on conatus\u2014the drive toward self-preservation and increase in power\u2014as paralleling physical principles of conservation and equilibrium, though quantum mechanics later challenged strict determinism by introducing probabilistic elements incompatible with Spinoza's necessitarianism. [150]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Einstein's admiration extended to Spinoza's intellectual detachment and systematic reasoning, viewing the philosopher's emphasis on conatus\u2014"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Einstein's admiration extended to Spinoza's intellectual detachment and systematic reasoning, viewing the philosopher's emphasis on conatus\u2014the drive toward sel.",
+      "span": {
+        "quote": "Einstein's admiration extended to Spinoza's intellectual detachment and systematic reasoning, viewing the philosopher's emphasis on conatus\u2014the drive toward sel"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

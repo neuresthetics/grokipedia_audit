@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0055",
+  "source_text": "Though exact meeting details remain sparse due to the era's discretion around heterodox gatherings, correspondence and later writings indicate the group's role in critiquing religious superstition and exploring a deterministic worldview, with Spinoza dictating early drafts like parts of the Short Treatise to them by the early 1660s. [28]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Though exact meeting details remain sparse due to the era's discretion around heterodox gatherings, correspondence and later writings indica"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Though exact meeting details remain sparse due to the era's discretion around heterodox gatherings, correspondence and later writings indicate the group's role.",
+      "span": {
+        "quote": "Though exact meeting details remain sparse due to the era's discretion around heterodox gatherings, correspondence and later writings indicate the group's role "
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

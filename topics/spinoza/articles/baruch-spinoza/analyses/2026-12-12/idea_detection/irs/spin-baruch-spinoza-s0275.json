@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0275",
+  "source_text": "The work spans twenty chapters, with the first fifteen addressing theological topics such as prophecy, miracles, and scriptural interpretation, while the final five focus on political theory, including the foundations of state authority and the role of religion in society. [99]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The work spans twenty chapters, with the first fifteen addressing theological topics such as prophecy, miracles, and scriptural interpretati"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The work spans twenty chapters, with the first fifteen addressing theological topics such as prophecy, miracles, and scriptural interpretation, while the final.",
+      "span": {
+        "quote": "The work spans twenty chapters, with the first fifteen addressing theological topics such as prophecy, miracles, and scriptural interpretation, while the final "
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

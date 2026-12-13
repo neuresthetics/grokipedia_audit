@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0285",
+  "source_text": "Despite efforts to suppress it\u2014including multiple anonymous editions and Spinoza's own denials of authorship\u2014the work circulated widely in intellectual circles, influencing debates on toleration and secular authority, though mainstream religious institutions dismissed it as heretical due to its challenge to traditional interpretive authority. [6]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Despite efforts to suppress it\u2014including multiple anonymous editions and Spinoza's own denials of authorship\u2014the work circulated widely in i"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Despite efforts to suppress it\u2014including multiple anonymous editions and Spinoza's own denials of authorship\u2014the work circulated widely in intellectual circles,.",
+      "span": {
+        "quote": "Despite efforts to suppress it\u2014including multiple anonymous editions and Spinoza's own denials of authorship\u2014the work circulated widely in intellectual circles,"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

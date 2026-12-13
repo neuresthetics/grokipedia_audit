@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0166",
+  "source_text": "Spinoza emphasizes that this kind, while useful for survival and communication, cannot yield certain truth, as it fragments reality into disconnected particulars without causal insight. [73]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza emphasizes that this kind, while useful for survival and communication, cannot yield certain truth, as it fragments reality into dis"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Is kind, while useful for survival and communication, cannot yield certain truth, as it fragments reality into disconnected particulars without causal insight.",
+      "span": {
+        "quote": "is kind, while useful for survival and communication, cannot yield certain truth, as it fragments reality into disconnected particulars without causal insight."
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

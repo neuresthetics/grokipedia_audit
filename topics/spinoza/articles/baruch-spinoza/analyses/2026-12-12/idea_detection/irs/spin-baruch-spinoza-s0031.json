@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0031",
+  "source_text": "His father, Michael de Spinoza, managed the firm until his death on March 28, 1654, after which Spinoza and his half-brother Gabriel assumed control amid disputes with their sister Rebecca over inheritance and business claims. [3] [15]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "His father, Michael de Spinoza, managed the firm until his death on March 28, 1654, after which Spinoza and his half-brother Gabriel assumed"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": ".",
+      "span": {
+        "quote": "."
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "D the firm until his death on March 28, 1654, after which Spinoza and his half-brother Gabriel assumed control amid disputes with their sister Rebecca over inhe.",
+      "span": {
+        "quote": "d the firm until his death on March 28, 1654, after which Spinoza and his half-brother Gabriel assumed control amid disputes with their sister Rebecca over inhe"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "claims"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0267",
+  "source_text": "In Tractatus Politicus (TP), he argues that democracy best preserves individual liberty while achieving collective stability, as the multitude retains sovereignty by delegating only the exercise of power, not the right itself. [46]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In Tractatus Politicus (TP), he argues that democracy best preserves individual liberty while achieving collective stability, as the multitu"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "speaker": "he"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Democracy best preserves individual liberty while achieving collective stability, as the multitude retains sovereignty by delegating only the exercise of power,.",
+      "span": {
+        "quote": "democracy best preserves individual liberty while achieving collective stability, as the multitude retains sovereignty by delegating only the exercise of power,"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "In Tractatus Politicus (TP), he.",
+      "span": {
+        "quote": "In Tractatus Politicus (TP), he"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "argues"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

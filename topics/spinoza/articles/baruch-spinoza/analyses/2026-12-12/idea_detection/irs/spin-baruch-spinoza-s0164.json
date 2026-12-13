@@ -1,0 +1,36 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0164",
+  "source_text": "It arises passively from sensory perceptions and memory, producing ideas that reflect singular, contingent bodily encounters rather than essences; these ideas are mutilated, confused, and dependent on external causes, rendering them unreliable and prone to falsity. [70]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "It arises passively from sensory perceptions and memory, producing ideas that reflect singular, contingent bodily encounters rather than ess"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "It arises passively from sensory perceptions and memory, producing ideas that reflect singular, contingent bodily encounters rather than essences; these ideas a.",
+      "span": {
+        "quote": "It arises passively from sensory perceptions and memory, producing ideas that reflect singular, contingent bodily encounters rather than essences; these ideas a"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true,
+      "asserts_cause": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

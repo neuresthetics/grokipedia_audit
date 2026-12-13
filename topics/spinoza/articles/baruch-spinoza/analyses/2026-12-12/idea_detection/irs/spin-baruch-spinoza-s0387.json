@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0387",
+  "source_text": "Spinoza's conatus as the fundamental striving for perseverance in being also aligns with evolutionary psychology's emphasis on adaptive self-preservation, influencing analyses of motivation where human behavior is understood as striving to enhance one's capacity for action amid environmental constraints, though empirical psychology has largely integrated these ideas indirectly through behaviorist and cognitivist traditions rather than direct attribution. [152] [153]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza's conatus as the fundamental striving for perseverance in being also aligns with evolutionary psychology's emphasis on adaptive self"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza's conatus as the fundamental striving for perseverance in being also aligns with evolutionary psychology's emphasis on adaptive self-preservation, influ.",
+      "span": {
+        "quote": "Spinoza's conatus as the fundamental striving for perseverance in being also aligns with evolutionary psychology's emphasis on adaptive self-preservation, influ"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

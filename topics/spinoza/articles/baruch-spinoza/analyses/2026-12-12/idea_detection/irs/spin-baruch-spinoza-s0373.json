@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0373",
+  "source_text": "Subsequent Jewish engagement with Spinoza was largely negative among orthodox circles, viewing his pantheistic equation of God with Nature as idolatrous and antithetical to monotheistic transcendence, while his Tractatus Theologico-Politicus (1670) further eroded scriptural authority by positing the Bible as human-authored moral allegory rather than divine truth. [20]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Subsequent Jewish engagement with Spinoza was largely negative among orthodox circles, viewing his pantheistic equation of God with Nature a"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Subsequent Jewish engagement with Spinoza was largely negative among orthodox circles, viewing his pantheistic equation of God with Nature as idolatrous and ant.",
+      "span": {
+        "quote": "Subsequent Jewish engagement with Spinoza was largely negative among orthodox circles, viewing his pantheistic equation of God with Nature as idolatrous and ant"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

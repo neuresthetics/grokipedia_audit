@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0380",
+  "source_text": "However, mainstream theology, from Leibniz's critiques to 19th-century responses, upheld Spinoza's system as subversive, equating it to atheism by subordinating providence to mechanistic necessity and dismissing revelation as adaptive fable. [146]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "However, mainstream theology, from Leibniz's critiques to 19th-century responses, upheld Spinoza's system as subversive, equating it to athe"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "However, mainstream theology, from Leibniz's critiques to 19th-century responses, upheld Spinoza's system as subversive, equating it to atheism by subordinating.",
+      "span": {
+        "quote": "However, mainstream theology, from Leibniz's critiques to 19th-century responses, upheld Spinoza's system as subversive, equating it to atheism by subordinating"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

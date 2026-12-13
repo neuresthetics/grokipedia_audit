@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0061",
+  "source_text": "Operating from modest workshops in Amsterdam, Rijnsburg, Voorburg, and later The Hague, he produced components that supported empirical inquiries, including those by figures like Christiaan Huygens, while avoiding the vulnerabilities of reliance on wealthy benefactors. [32]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Operating from modest workshops in Amsterdam, Rijnsburg, Voorburg, and later The Hague, he produced components that supported empirical inqu"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "he",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Operating from modest workshops in Amsterdam, Rijnsburg, Voorburg, and later The Hague, he produced components that supported empirical inquiries, including tho.",
+      "span": {
+        "quote": "Operating from modest workshops in Amsterdam, Rijnsburg, Voorburg, and later The Hague, he produced components that supported empirical inquiries, including tho"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

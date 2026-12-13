@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0397",
+  "source_text": "Reconsiderations of his rationalism further integrate reason with imagination and emotion, portraying epistemology as a dynamic process rather than pure deduction, countering portrayals of Spinoza as overly intellectualist. [161]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Reconsiderations of his rationalism further integrate reason with imagination and emotion, portraying epistemology as a dynamic process rath"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Reconsiderations of his rationalism further integrate reason with imagination and emotion, portraying epistemology as a dynamic process rather than pure deducti.",
+      "span": {
+        "quote": "Reconsiderations of his rationalism further integrate reason with imagination and emotion, portraying epistemology as a dynamic process rather than pure deducti"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

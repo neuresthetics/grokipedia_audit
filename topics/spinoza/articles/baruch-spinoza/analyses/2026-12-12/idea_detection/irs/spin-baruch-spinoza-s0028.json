@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0028",
+  "source_text": "The school's emphasis on textual exegesis and communal piety shaped his early worldview, contrasting with the heterodox ideas he would later encounter from Cartesian philosophy and free-thinking circles in Amsterdam. [12]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The school's emphasis on textual exegesis and communal piety shaped his early worldview, contrasting with the heterodox ideas he would later"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "he",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The school's emphasis on textual exegesis and communal piety shaped his early worldview, contrasting with the heterodox ideas he would later encounter from Cart.",
+      "span": {
+        "quote": "The school's emphasis on textual exegesis and communal piety shaped his early worldview, contrasting with the heterodox ideas he would later encounter from Cart"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0356",
+  "source_text": "Leibniz maintained that God's choice among infinite possibilities, guided by moral necessity rather than logical compulsion, preserves both the principle of sufficient reason and genuine alternatives, contrasting Spinoza's view where all events follow inexorably from divine essence without room for unactualized potentials. [126]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Leibniz maintained that God's choice among infinite possibilities, guided by moral necessity rather than logical compulsion, preserves both"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "God's choice among infinite possibilities, guided by moral necessity rather than logical compulsion, preserves both the principle of sufficient reason and genui.",
+      "span": {
+        "quote": "God's choice among infinite possibilities, guided by moral necessity rather than logical compulsion, preserves both the principle of sufficient reason and genui"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

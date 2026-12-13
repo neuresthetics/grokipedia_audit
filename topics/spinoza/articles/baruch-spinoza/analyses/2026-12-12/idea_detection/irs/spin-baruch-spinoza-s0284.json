@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0284",
+  "source_text": "Upon publication, the treatise elicited immediate condemnation across Dutch provinces, with bans issued by synods and civil authorities in 1670 and 1674 for its perceived atheism and subversion of scripture. [103]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Upon publication, the treatise elicited immediate condemnation across Dutch provinces, with bans issued by synods and civil authorities in 1"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Upon publication, the treatise elicited immediate condemnation across Dutch provinces, with bans issued by synods and civil authorities in 1670 and 1674 for its.",
+      "span": {
+        "quote": "Upon publication, the treatise elicited immediate condemnation across Dutch provinces, with bans issued by synods and civil authorities in 1670 and 1674 for its"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

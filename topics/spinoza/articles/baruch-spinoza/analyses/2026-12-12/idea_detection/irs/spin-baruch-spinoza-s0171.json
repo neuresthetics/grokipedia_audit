@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0171",
+  "source_text": "The second kind of knowledge, or reason (ratio), involves adequate ideas formed from \"common notions\" (notiones communes)\u2014universal properties shared by all things, such as extension or the principle of contradiction, known through the intellect's innate capacity. [72]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The second kind of knowledge, or reason (ratio), involves adequate ideas formed from \"common notions\" (notiones communes)\u2014universal properti"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The second kind of knowledge, or reason (ratio), involves adequate ideas formed from \"common notions\" (notiones communes)\u2014universal properties shared by all thi.",
+      "span": {
+        "quote": "The second kind of knowledge, or reason (ratio), involves adequate ideas formed from \"common notions\" (notiones communes)\u2014universal properties shared by all thi"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

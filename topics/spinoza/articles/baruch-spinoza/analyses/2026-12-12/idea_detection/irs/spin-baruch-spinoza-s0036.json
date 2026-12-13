@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0036",
+  "source_text": "This engagement with modern rationalism intensified Spinoza's rejection of superstition in favor of a deterministic, substance-monist worldview, marking the onset of views later deemed heretical by community leaders. [16] [2]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This engagement with modern rationalism intensified Spinoza's rejection of superstition in favor of a deterministic, substance-monist worldv"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This engagement with modern rationalism intensified Spinoza's rejection of superstition in favor of a deterministic, substance-monist worldview, marking the ons.",
+      "span": {
+        "quote": "This engagement with modern rationalism intensified Spinoza's rejection of superstition in favor of a deterministic, substance-monist worldview, marking the ons"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

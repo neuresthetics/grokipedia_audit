@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0378",
+  "source_text": "Critics argued his impersonal Deus sive Natura precluded divine election, incarnation, or redemption, rendering Christianity's anthropomorphic God illusory and incompatible with biblical theism. [143] [144]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Critics argued his impersonal Deus sive Natura precluded divine election, incarnation, or redemption, rendering Christianity's anthropomorph"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "critics"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Is impersonal Deus sive Natura precluded divine election, incarnation, or redemption, rendering Christianity's anthropomorphic God illusory and incompatible wit.",
+      "span": {
+        "quote": "is impersonal Deus sive Natura precluded divine election, incarnation, or redemption, rendering Christianity's anthropomorphic God illusory and incompatible wit"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "critics",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0159",
+  "source_text": "Descartes' dualism thus fragments reality into competing finite entities, incompatible with the infinite, necessary nature of existence, whereas Spinoza's monism unifies all phenomena under deterministic necessity, eliminating arbitrary divine will and substance plurality. [66] [69] [13]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Descartes' dualism thus fragments reality into competing finite entities, incompatible with the infinite, necessary nature of existence, whe"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Descartes' dualism.",
+      "span": {
+        "quote": "Descartes' dualism"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    },
+    {
+      "id": "c2",
+      "text": "Fragments reality into competing finite entities, incompatible with the infinite, necessary nature of existence, whereas Spinoza's monism unifies all phenomena.",
+      "span": {
+        "quote": "fragments reality into competing finite entities, incompatible with the infinite, necessary nature of existence, whereas Spinoza's monism unifies all phenomena "
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "thus"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

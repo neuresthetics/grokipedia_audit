@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0147",
+  "source_text": "Spinoza's Renati des Cartes Principiorum Philosophiae Pars I & II, More Geometrico Demonstratae (1663), commonly known as the Principles of Cartesian Philosophy, served as both an exposition and a critique of Descartes' metaphysics, including his substance dualism.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza's Renati des Cartes Principiorum Philosophiae Pars I & II, More Geometrico Demonstratae (1663), commonly known as the Principles of"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza's Renati des Cartes Principiorum Philosophiae Pars I & II, More Geometrico Demonstratae (1663), commonly known as the Principles of Cartesian Philosophy.",
+      "span": {
+        "quote": "Spinoza's Renati des Cartes Principiorum Philosophiae Pars I & II, More Geometrico Demonstratae (1663), commonly known as the Principles of Cartesian Philosophy"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

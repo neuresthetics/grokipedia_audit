@@ -1,0 +1,59 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0021",
+  "source_text": "His family descended from Marranos\u2014Jews who had been forcibly converted to Christianity in Portugal but continued practicing Judaism secretly before emigrating to the Dutch Republic to escape persecution. [12]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "His family descended from Marranos\u2014Jews who had been forcibly converted to Christianity in Portugal but continued practicing Judaism secretl"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "speaker": "WHO"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "His family descended from Marranos\u2014Jews who had been forcibly converted to Christianity in Portugal but continued practicing Judaism secretly before emigrating.",
+      "span": {
+        "quote": "His family descended from Marranos\u2014Jews who had been forcibly converted to Christianity in Portugal but continued practicing Judaism secretly before emigrating "
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Who.",
+      "span": {
+        "quote": "who"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "appeals_to_source",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "who"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

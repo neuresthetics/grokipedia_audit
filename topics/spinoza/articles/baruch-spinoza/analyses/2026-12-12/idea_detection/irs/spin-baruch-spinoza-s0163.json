@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0163",
+  "source_text": "The first kind of knowledge, derived from \"vague or random experience\" (vaga experientia) or from signs such as words and images, constitutes the realm of imagination and opinion. [72]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The first kind of knowledge, derived from \"vague or random experience\" (vaga experientia) or from signs such as words and images, constitute"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The first kind of knowledge, derived from \"vague or random experience\" (vaga experientia) or from signs such as words and images, constitutes the realm of imagi.",
+      "span": {
+        "quote": "The first kind of knowledge, derived from \"vague or random experience\" (vaga experientia) or from signs such as words and images, constitutes the realm of imagi"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

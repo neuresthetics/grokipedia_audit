@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0228",
+  "source_text": "This joyful affirmation through understanding involves embracing the necessities of nature, where adequate knowledge aligns conatus with eternal truths, increasing one's power of acting and yielding beatitude as an active, enduring contentment. [94] [79]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This joyful affirmation through understanding involves embracing the necessities of nature, where adequate knowledge aligns conatus with ete"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This joyful affirmation through understanding involves embracing the necessities of nature, where adequate knowledge aligns conatus with eternal truths, increas.",
+      "span": {
+        "quote": "This joyful affirmation through understanding involves embracing the necessities of nature, where adequate knowledge aligns conatus with eternal truths, increas"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

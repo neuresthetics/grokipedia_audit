@@ -1,0 +1,59 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0051",
+  "source_text": "This period marked the emergence of Spinoza's core study circle, comprising key figures such as Pieter Balling (d. 1664), Jarig Jelles (c. 1620\u20131683), and Simon Joosten de Vries (d. 1667), who engaged in philosophical discussions that shaped his early systematic thought. [24]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This period marked the emergence of Spinoza's core study circle, comprising key figures such as Pieter Balling (d. 1664), Jarig Jelles (c. 1"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "speaker": "WHO"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This period marked the emergence of Spinoza's core study circle, comprising key figures such as Pieter Balling (d. 1664), Jarig Jelles (c. 1620\u20131683), and Simon.",
+      "span": {
+        "quote": "This period marked the emergence of Spinoza's core study circle, comprising key figures such as Pieter Balling (d. 1664), Jarig Jelles (c. 1620\u20131683), and Simon"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Who.",
+      "span": {
+        "quote": "who"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "appeals_to_source",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "who"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

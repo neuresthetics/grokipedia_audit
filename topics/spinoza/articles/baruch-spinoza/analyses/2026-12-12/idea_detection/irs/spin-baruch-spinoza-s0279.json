@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0279",
+  "source_text": "Prophecy, for Spinoza, arises from vivid imagination rather than superior intellect, serving to promote obedience and social cohesion among the masses, while miracles are events understood within the fixed order of nature, not supernatural interventions. [99]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Prophecy, for Spinoza, arises from vivid imagination rather than superior intellect, serving to promote obedience and social cohesion among"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Prophecy, for Spinoza, arises from vivid imagination rather than superior intellect, serving to promote obedience and social cohesion among the masses, while mi.",
+      "span": {
+        "quote": "Prophecy, for Spinoza, arises from vivid imagination rather than superior intellect, serving to promote obedience and social cohesion among the masses, while mi"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

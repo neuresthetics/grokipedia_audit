@@ -1,0 +1,36 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0386",
+  "source_text": "His doctrine that adequate ideas of causes enable mastery over passive affects\u2014where understanding necessity diminishes suffering\u2014anticipated cognitive therapies by linking intellectual clarity to emotional resilience, as seen in contemporary interpretations framing Spinozist insight as a form of philosophical psychotherapy that reframes desires without supernatural intervention. [79] [151]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "His doctrine that adequate ideas of causes enable mastery over passive affects\u2014where understanding necessity diminishes suffering\u2014anticipate"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "His doctrine that adequate ideas of causes enable mastery over passive affects\u2014where understanding necessity diminishes suffering\u2014anticipated cognitive therapie.",
+      "span": {
+        "quote": "His doctrine that adequate ideas of causes enable mastery over passive affects\u2014where understanding necessity diminishes suffering\u2014anticipated cognitive therapie"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true,
+      "asserts_cause": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

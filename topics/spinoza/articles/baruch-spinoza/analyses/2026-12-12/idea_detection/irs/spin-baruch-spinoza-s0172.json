@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0172",
+  "source_text": "Accessible via deductive reasoning and the geometric method, it provides clear and distinct understanding of essences and laws governing finite modes, independent of imagination's distortions. [70]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Accessible via deductive reasoning and the geometric method, it provides clear and distinct understanding of essences and laws governing fin"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Accessible via deductive reasoning and the geometric method, it provides clear and distinct understanding of essences and laws governing finite modes, independe.",
+      "span": {
+        "quote": "Accessible via deductive reasoning and the geometric method, it provides clear and distinct understanding of essences and laws governing finite modes, independe"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

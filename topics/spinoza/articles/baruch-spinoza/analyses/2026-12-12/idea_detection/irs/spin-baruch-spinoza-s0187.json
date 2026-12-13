@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0187",
+  "source_text": "Spinoza critiqued Descartes's method for insufficient rigor in deducing extended reality from thought, instead grounding his own in a parallelism of attributes where order of ideas mirrors order of things. [12]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza critiqued Descartes's method for insufficient rigor in deducing extended reality from thought, instead grounding his own in a parall"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza critiqued Descartes's method for insufficient rigor in deducing extended reality from thought, instead grounding his own in a parallelism of attributes.",
+      "span": {
+        "quote": "Spinoza critiqued Descartes's method for insufficient rigor in deducing extended reality from thought, instead grounding his own in a parallelism of attributes "
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

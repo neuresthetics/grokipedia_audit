@@ -1,0 +1,59 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0364",
+  "source_text": "This monistic framework influenced Gottfried Wilhelm Leibniz, who visited Spinoza in The Hague on November 18\u201321, 1676, and engaged critically with his ideas, incorporating elements of parallelism between mind and body into his own pre-established harmony theory, though Leibniz rejected Spinoza's necessitarianism to preserve contingency and divine freedom. [133] [134] [39]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This monistic framework influenced Gottfried Wilhelm Leibniz, who visited Spinoza in The Hague on November 18\u201321, 1676, and engaged critical"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "speaker": "WHO"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This monistic framework influenced Gottfried Wilhelm Leibniz, who visited Spinoza in The Hague on November 18\u201321, 1676, and engaged critically with his ideas, i.",
+      "span": {
+        "quote": "This monistic framework influenced Gottfried Wilhelm Leibniz, who visited Spinoza in The Hague on November 18\u201321, 1676, and engaged critically with his ideas, i"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Who.",
+      "span": {
+        "quote": "who"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "appeals_to_source",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "who"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

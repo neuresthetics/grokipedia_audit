@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0063",
+  "source_text": "The profession yielded a modest income sufficient for lower-middle-class sustenance\u2014covering rent, basic furnishings, and occasional aid to associates\u2014without debt or ostentation, thus enabling Spinoza to prioritize intellectual labor over economic pressures. [25]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The profession yielded a modest income sufficient for lower-middle-class sustenance\u2014covering rent, basic furnishings, and occasional aid to"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The profession yielded a modest income sufficient for lower-middle-class sustenance\u2014covering rent, basic furnishings, and occasional aid to associates\u2014without d.",
+      "span": {
+        "quote": "The profession yielded a modest income sufficient for lower-middle-class sustenance\u2014covering rent, basic furnishings, and occasional aid to associates\u2014without d"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    },
+    {
+      "id": "c2",
+      "text": "Enabling Spinoza to prioritize intellectual labor over economic pressures. [25].",
+      "span": {
+        "quote": "enabling Spinoza to prioritize intellectual labor over economic pressures. [25]"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "thus"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

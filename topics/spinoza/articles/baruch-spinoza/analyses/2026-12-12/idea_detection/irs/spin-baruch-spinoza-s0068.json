@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0068",
+  "source_text": "This residence, spanning from before July 29, 1661, to late April or July 1663, provided Spinoza with the seclusion needed after his excommunication, while remaining proximate to Leiden's university resources. [12] [36]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This residence, spanning from before July 29, 1661, to late April or July 1663, provided Spinoza with the seclusion needed after his excommu"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This residence, spanning from before July 29, 1661, to late April or July 1663, provided Spinoza with the seclusion needed after his excommunication, while rema.",
+      "span": {
+        "quote": "This residence, spanning from before July 29, 1661, to late April or July 1663, provided Spinoza with the seclusion needed after his excommunication, while rema"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

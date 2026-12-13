@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0152",
+  "source_text": "Spinoza critiques Descartes' acceptance of multiple finite substances alongside God, contending that such a view equivocates on the concept of substance: true substance must be self-caused and independent (causa sui), allowing no room for plural, created substances dependent on a divine creator.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza critiques Descartes' acceptance of multiple finite substances alongside God, contending that such a view equivocates on the concept"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza critiques Descartes' acceptance of multiple finite substances alongside God, contending that such a view equivocates on the concept of substance: true s.",
+      "span": {
+        "quote": "Spinoza critiques Descartes' acceptance of multiple finite substances alongside God, contending that such a view equivocates on the concept of substance: true s"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true,
+      "asserts_cause": true
+    },
+    {
+      "id": "c2",
+      "text": "A view equivocates on the concept of substance: true substance.",
+      "span": {
+        "quote": "a view equivocates on the concept of substance: true substance"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "instantiates",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "a view equivocates on the concept of substance: true substan"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "flags": [],
+  "possible_issues": [
+    {
+      "id": "spin-baruch-spinoza-s0001",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0002",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0009",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0013",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0020",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0021",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0041",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0042",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0050",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0051",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0094",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0106",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0108",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0119",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0186",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0209",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0257",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0298",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0300",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0332",
+      "entry": "hasty-generalization",
+      "reason": "possible issue; excerpt boundary \u2014 support may lie outside the passage"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0337",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0351",
+      "entry": "hasty-generalization",
+      "reason": "possible issue; excerpt boundary \u2014 support may lie outside the passage"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0364",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0368",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0382",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0383",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    },
+    {
+      "id": "spin-baruch-spinoza-s0400",
+      "entry": "appeal-to-authority",
+      "reason": "possible issue; missing fact: whether the source is an expert on this question; whether experts substantially disagree; whether the source can be trusted; whether the source is misquoted"
+    }
+  ]
+}

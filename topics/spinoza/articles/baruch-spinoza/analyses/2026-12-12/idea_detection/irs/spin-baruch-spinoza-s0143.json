@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0143",
+  "source_text": "Spinoza demonstrates that infinitely many modes flow from any attribute, as the substance's productive necessity yields infinite effects (Ethics I, p16). [63]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza demonstrates that infinitely many modes flow from any attribute, as the substance's productive necessity yields infinite effects (Et"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza demonstrates that infinitely many modes flow from any attribute, as the substance's productive necessity yields infinite effects (Ethics I, p16). [63].",
+      "span": {
+        "quote": "Spinoza demonstrates that infinitely many modes flow from any attribute, as the substance's productive necessity yields infinite effects (Ethics I, p16). [63]"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

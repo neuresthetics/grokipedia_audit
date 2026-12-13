@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0226",
+  "source_text": "In Ethics Part V, Spinoza argues that the mind's liberation from these passions occurs via rational self-mastery, where actions proceed from conatus\u2014the striving to persevere in being\u2014guided by reason rather than fortune or impulse. [93]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In Ethics Part V, Spinoza argues that the mind's liberation from these passions occurs via rational self-mastery, where actions proceed from"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "E mind's liberation from these passions occurs via rational self-mastery, where actions proceed from conatus\u2014the striving to persevere in being\u2014guided by reason.",
+      "span": {
+        "quote": "e mind's liberation from these passions occurs via rational self-mastery, where actions proceed from conatus\u2014the striving to persevere in being\u2014guided by reason"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "In Ethics Part V, Spinoza.",
+      "span": {
+        "quote": "In Ethics Part V, Spinoza"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "argues"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

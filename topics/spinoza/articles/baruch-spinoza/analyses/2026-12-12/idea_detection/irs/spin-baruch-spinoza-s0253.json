@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0253",
+  "source_text": "Scripture, accommodated to the capacities of ordinary people across diverse historical contexts, employs imaginative narratives and prophetic visions tailored to promote moral conduct and social harmony, not rational demonstration of truths.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Scripture, accommodated to the capacities of ordinary people across diverse historical contexts, employs imaginative narratives and propheti"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Scripture, accommodated to the capacities of ordinary people across diverse historical contexts, employs imaginative narratives and prophetic visions tailored t.",
+      "span": {
+        "quote": "Scripture, accommodated to the capacities of ordinary people across diverse historical contexts, employs imaginative narratives and prophetic visions tailored t"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

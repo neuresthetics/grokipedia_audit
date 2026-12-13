@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0328",
+  "source_text": "Letters exchanged with Gottfried Wilhelm Leibniz in 1671 (Letters 45\u201346) concern optics and lens design; Leibniz later visited Spinoza in The Hague in 1676. [112] [113] [114]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Letters exchanged with Gottfried Wilhelm Leibniz in 1671 (Letters 45\u201346) concern optics and lens design; Leibniz later visited Spinoza in Th"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Letters exchanged with Gottfried Wilhelm Leibniz in 1671 (Letters 45\u201346) concern optics and lens design; Leibniz later visited Spinoza in The Hague in 1676. [11.",
+      "span": {
+        "quote": "Letters exchanged with Gottfried Wilhelm Leibniz in 1671 (Letters 45\u201346) concern optics and lens design; Leibniz later visited Spinoza in The Hague in 1676. [11"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

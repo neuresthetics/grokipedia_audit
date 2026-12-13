@@ -1,0 +1,77 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0131",
+  "source_text": "All particular things\u2014bodies, minds, events\u2014are thus finite modes of this one substance, not separate entities but modifications thereof, precluding dualistic or pluralistic ontologies. [61]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "All particular things\u2014bodies, minds, events\u2014are thus finite modes of this one substance, not separate entities but modifications thereof, pr"
+      },
+      "claim_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "All particular things\u2014bodies, minds, events\u2014are.",
+      "span": {
+        "quote": "All particular things\u2014bodies, minds, events\u2014are"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    },
+    {
+      "id": "c2",
+      "text": "Finite modes of this one substance, not separate entities but modifications thereof, precluding dualistic or pluralistic ontologies. [61].",
+      "span": {
+        "quote": "finite modes of this one substance, not separate entities but modifications thereof, precluding dualistic or pluralistic ontologies. [61]"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c3",
+      "text": "This one substance.",
+      "span": {
+        "quote": "this one substance"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "thus"
+      },
+      "warrant": "asserted"
+    },
+    {
+      "id": "e2",
+      "type": "instantiates",
+      "source": "c3",
+      "target": "c2",
+      "span": {
+        "quote": "this one substance"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

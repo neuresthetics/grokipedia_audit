@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0062",
+  "source_text": "This self-sufficiency was deliberate: Spinoza rejected a large annuity offered by admirer Simon de Vries around 1661, accepting only a smaller periodic sum to preserve his autonomy in philosophical pursuits. [33]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This self-sufficiency was deliberate: Spinoza rejected a large annuity offered by admirer Simon de Vries around 1661, accepting only a small"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This self-sufficiency was deliberate: Spinoza rejected a large annuity offered by admirer Simon de Vries around 1661, accepting only a smaller periodic sum to p.",
+      "span": {
+        "quote": "This self-sufficiency was deliberate: Spinoza rejected a large annuity offered by admirer Simon de Vries around 1661, accepting only a smaller periodic sum to p"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0105",
+  "source_text": "In Letter 69, Spinoza outlined how the infinite intellect comprehends God's attributes sub specie aeternitatis, influencing Leibniz's later formulations on substance and monads, though Leibniz ultimately rejected Spinoza's pantheism as deterministic excess. [51]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In Letter 69, Spinoza outlined how the infinite intellect comprehends God's attributes sub specie aeternitatis, influencing Leibniz's later"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In Letter 69, Spinoza outlined how the infinite intellect comprehends God's attributes sub specie aeternitatis, influencing Leibniz's later formulations on subs.",
+      "span": {
+        "quote": "In Letter 69, Spinoza outlined how the infinite intellect comprehends God's attributes sub specie aeternitatis, influencing Leibniz's later formulations on subs"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

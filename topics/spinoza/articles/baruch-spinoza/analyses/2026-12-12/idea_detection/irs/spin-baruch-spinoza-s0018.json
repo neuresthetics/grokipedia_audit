@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0018",
+  "source_text": "Michael held leadership roles, such as on the Mahamad, the community's governing body, reflecting the family's integration into this immigrant network of merchants and scholars. [10]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Michael held leadership roles, such as on the Mahamad, the community's governing body, reflecting the family's integration into this immigra"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "scholars",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Michael held leadership roles, such as on the Mahamad, the community's governing body, reflecting the family's integration into this immigrant network of mercha.",
+      "span": {
+        "quote": "Michael held leadership roles, such as on the Mahamad, the community's governing body, reflecting the family's integration into this immigrant network of mercha"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "scholars"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

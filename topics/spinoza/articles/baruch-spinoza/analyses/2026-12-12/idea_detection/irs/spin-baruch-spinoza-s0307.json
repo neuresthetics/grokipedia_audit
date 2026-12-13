@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0307",
+  "source_text": "The state emerges not from rational agreement but from the necessities of human weakness and shared passions, as solitary individuals cannot adequately defend their conatus. [46] [102]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The state emerges not from rational agreement but from the necessities of human weakness and shared passions, as solitary individuals cannot"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The state emerges not from rational agreement but from the necessities of human weakness and shared passions, as solitary individuals cannot adequately defend t.",
+      "span": {
+        "quote": "The state emerges not from rational agreement but from the necessities of human weakness and shared passions, as solitary individuals cannot adequately defend t"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

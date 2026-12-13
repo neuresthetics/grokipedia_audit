@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0073",
+  "source_text": "Key early writings from this formative phase include the unfinished Tractatus de Intellectus Emendatione, a methodological treatise on remedying the intellect begun in the late 1650s and likely refined here, emphasizing clear and distinct ideas over imagination or hearsay. [12]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Key early writings from this formative phase include the unfinished Tractatus de Intellectus Emendatione, a methodological treatise on remed"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Key early writings from this formative phase include the unfinished Tractatus de Intellectus Emendatione, a methodological treatise on remedying the intellect b.",
+      "span": {
+        "quote": "Key early writings from this formative phase include the unfinished Tractatus de Intellectus Emendatione, a methodological treatise on remedying the intellect b"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

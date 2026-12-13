@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0250",
+  "source_text": "This historical-critical framework treats the Bible as a human document, composed through editorial processes like those attributed to Ezra, rather than an infallible supernatural artifact. [99]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This historical-critical framework treats the Bible as a human document, composed through editorial processes like those attributed to Ezra,"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This historical-critical framework treats the Bible as a human document, composed through editorial processes like those attributed to Ezra, rather than an infa.",
+      "span": {
+        "quote": "This historical-critical framework treats the Bible as a human document, composed through editorial processes like those attributed to Ezra, rather than an infa"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

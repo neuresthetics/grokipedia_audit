@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0370",
+  "source_text": "On 27 July 1656, at age 23, the Talmud Torah congregation of Amsterdam's Portuguese-Jewish community issued a cherem against him, the harshest such ban in its history, cursing him with the consent of divine judgment and expelling him eternally from the community of Israel. [3] [140]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "On 27 July 1656, at age 23, the Talmud Torah congregation of Amsterdam's Portuguese-Jewish community issued a cherem against him, the harshe"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On 27 July 1656, at age 23, the Talmud Torah congregation of Amsterdam's Portuguese-Jewish community issued a cherem against him, the harshest such ban in its h.",
+      "span": {
+        "quote": "On 27 July 1656, at age 23, the Talmud Torah congregation of Amsterdam's Portuguese-Jewish community issued a cherem against him, the harshest such ban in its h"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

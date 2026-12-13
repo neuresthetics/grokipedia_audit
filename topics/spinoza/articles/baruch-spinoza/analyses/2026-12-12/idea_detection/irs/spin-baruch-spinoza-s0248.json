@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0248",
+  "source_text": "Ceremonial laws and historical narratives, by contrast, are context-specific and non-binding outside their original settings. [99]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Ceremonial laws and historical narratives, by contrast, are context-specific and non-binding outside their original settings. [99]"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Ceremonial laws and historical narratives, by contrast, are context-specific and non-binding outside their original settings. [99].",
+      "span": {
+        "quote": "Ceremonial laws and historical narratives, by contrast, are context-specific and non-binding outside their original settings. [99]"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0270",
+  "source_text": "Spinoza's advocacy for enlightened rule emphasizes institutional designs that promote rational governance without relying on the virtue of rulers. [46]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza's advocacy for enlightened rule emphasizes institutional designs that promote rational governance without relying on the virtue of r"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Institutional designs that promote rational governance without relying on the virtue of rulers.",
+      "span": {
+        "quote": "institutional designs that promote rational governance without relying on the virtue of rulers."
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Spinoza's advocacy for enlightened rule.",
+      "span": {
+        "quote": "Spinoza's advocacy for enlightened rule"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "emphasizes"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

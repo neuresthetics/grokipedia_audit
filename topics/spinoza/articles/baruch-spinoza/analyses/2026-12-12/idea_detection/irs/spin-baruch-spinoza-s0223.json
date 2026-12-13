@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0223",
+  "source_text": "Spinoza's taxonomy, appended as definitions at Part III's close, enumerates 48 specific affects (e.g., wonder, contempt, generosity), all reducible to the primaries and analyzable for their effects on perseverance. [91]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza's taxonomy, appended as definitions at Part III's close, enumerates 48 specific affects (e.g., wonder, contempt, generosity), all re"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza's taxonomy, appended as definitions at Part III's close, enumerates 48 specific affects (e.g., wonder, contempt, generosity), all reducible to the prima.",
+      "span": {
+        "quote": "Spinoza's taxonomy, appended as definitions at Part III's close, enumerates 48 specific affects (e.g., wonder, contempt, generosity), all reducible to the prima"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

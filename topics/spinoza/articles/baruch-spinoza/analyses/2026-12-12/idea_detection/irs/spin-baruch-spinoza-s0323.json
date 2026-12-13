@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0323",
+  "source_text": "The Principles of Cartesian Philosophy systematically reconstructs Descartes' Principles of Philosophy using Euclidean deduction, covering topics from substance and attributes to motion and cosmology, while the appended Metaphysical Thoughts critiques Cartesian mind-body dualism and introduces Spinozistic views on the soul's union with body as extension of divine nature.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The Principles of Cartesian Philosophy systematically reconstructs Descartes' Principles of Philosophy using Euclidean deduction, covering t"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The Principles of Cartesian Philosophy systematically reconstructs Descartes' Principles of Philosophy using Euclidean deduction, covering topics from substance.",
+      "span": {
+        "quote": "The Principles of Cartesian Philosophy systematically reconstructs Descartes' Principles of Philosophy using Euclidean deduction, covering topics from substance"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

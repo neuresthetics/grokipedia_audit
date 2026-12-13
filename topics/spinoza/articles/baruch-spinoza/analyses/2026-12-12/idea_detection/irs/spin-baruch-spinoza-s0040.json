@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0040",
+  "source_text": "Contemporary accounts and later historical analysis suggest the primary triggers were Spinoza's expressed doubts about core Jewish doctrines, including the divine authorship of the Torah, the nature of prophecy, and the immortality of the soul\u2014views that prefigured his mature philosophy but were already circulating in private discussions. [2]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Contemporary accounts and later historical analysis suggest the primary triggers were Spinoza's expressed doubts about core Jewish doctrines"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "E primary triggers were Spinoza's expressed doubts about core Jewish doctrines, including the divine authorship of the Torah, the nature of prophecy, and the im.",
+      "span": {
+        "quote": "e primary triggers were Spinoza's expressed doubts about core Jewish doctrines, including the divine authorship of the Torah, the nature of prophecy, and the im"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Contemporary accounts and later historical analysis.",
+      "span": {
+        "quote": "Contemporary accounts and later historical analysis"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "suggest"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

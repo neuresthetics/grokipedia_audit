@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0149",
+  "source_text": "He argues that Descartes' dualism fails to adequately explain the union of mind and body, as separate substances with distinct principal attributes\u2014thought for mind and extension for body\u2014cannot causally interact without violating the independence inherent to substances. [61] [65]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "He argues that Descartes' dualism fails to adequately explain the union of mind and body, as separate substances with distinct principal att"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "he"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Descartes' dualism fails to adequately explain the union of mind and body, as separate substances with distinct principal attributes\u2014thought for mind and extens.",
+      "span": {
+        "quote": "Descartes' dualism fails to adequately explain the union of mind and body, as separate substances with distinct principal attributes\u2014thought for mind and extens"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

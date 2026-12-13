@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0112",
+  "source_text": "Later letters with mathematicians like Ehrenfried Walther von Tschirnhaus (e.g., Letters 81\u201382, 1676) probed the Ethics' geometric method and proofs of God's existence, with Tschirnhaus pressing for demonstrations of thought's independence from extension, to which Spinoza responded that finite minds express infinite substance adequately only intuitively.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Later letters with mathematicians like Ehrenfried Walther von Tschirnhaus (e.g., Letters 81\u201382, 1676) probed the Ethics' geometric method an"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Later letters with mathematicians like Ehrenfried Walther von Tschirnhaus (e.g., Letters 81\u201382, 1676) probed the Ethics' geometric method and proofs of God's ex.",
+      "span": {
+        "quote": "Later letters with mathematicians like Ehrenfried Walther von Tschirnhaus (e.g., Letters 81\u201382, 1676) probed the Ethics' geometric method and proofs of God's ex"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

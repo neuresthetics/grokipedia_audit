@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0327",
+  "source_text": "Notable exchanges include 13 letters with Henry Oldenburg (1661\u20131665), discussing optics, the vacuum, and biblical interpretation; four with Willem van Blyenbergh (1664\u20131665) on evil's necessity within divine nature and human sin; and communications with Jarig Jelles and others on epistemology and ethics.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Notable exchanges include 13 letters with Henry Oldenburg (1661\u20131665), discussing optics, the vacuum, and biblical interpretation; four with"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Notable exchanges include 13 letters with Henry Oldenburg (1661\u20131665), discussing optics, the vacuum, and biblical interpretation; four with Willem van Blyenber.",
+      "span": {
+        "quote": "Notable exchanges include 13 letters with Henry Oldenburg (1661\u20131665), discussing optics, the vacuum, and biblical interpretation; four with Willem van Blyenber"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

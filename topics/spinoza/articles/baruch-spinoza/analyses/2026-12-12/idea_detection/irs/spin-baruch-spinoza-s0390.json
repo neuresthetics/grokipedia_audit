@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0390",
+  "source_text": "In contemporary politics, Spinoza's emphasis on freedom of thought as essential to societal stability informs defenses of expressive liberties against authoritarianism, with scholars applying his conatus-based psychology to analyze how states can enhance citizens' autonomy by mitigating fear and promoting adequate knowledge, as evidenced in reassessments linking his vitalism to participatory models that counter apathetic crowds with empowered judgment. [154] [155]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In contemporary politics, Spinoza's emphasis on freedom of thought as essential to societal stability informs defenses of expressive liberti"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "scholars",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In contemporary politics, Spinoza's emphasis on freedom of thought as essential to societal stability informs defenses of expressive liberties against authorita.",
+      "span": {
+        "quote": "In contemporary politics, Spinoza's emphasis on freedom of thought as essential to societal stability informs defenses of expressive liberties against authorita"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "scholars"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

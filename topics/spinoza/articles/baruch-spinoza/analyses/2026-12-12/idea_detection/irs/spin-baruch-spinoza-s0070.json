@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0070",
+  "source_text": "Concurrently, he formed a small study circle, teaching Cartesian philosophy to students including Johannes Casearius, focusing on parts 2 and 3 of Descartes' Principles of Philosophy. [36]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Concurrently, he formed a small study circle, teaching Cartesian philosophy to students including Johannes Casearius, focusing on parts 2 an"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "he",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Concurrently, he formed a small study circle, teaching Cartesian philosophy to students including Johannes Casearius, focusing on parts 2 and 3 of Descartes' Pr.",
+      "span": {
+        "quote": "Concurrently, he formed a small study circle, teaching Cartesian philosophy to students including Johannes Casearius, focusing on parts 2 and 3 of Descartes' Pr"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

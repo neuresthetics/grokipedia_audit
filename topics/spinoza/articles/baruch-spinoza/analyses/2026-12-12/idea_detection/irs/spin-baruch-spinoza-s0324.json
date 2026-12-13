@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0324",
+  "source_text": "Published anonymously to aid instruction, this work demonstrates Spinoza's pedagogical approach and early mastery of geometrical method, revealing tensions with Descartes on free will, error, and the eternity of matter. [111]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Published anonymously to aid instruction, this work demonstrates Spinoza's pedagogical approach and early mastery of geometrical method, rev"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Published anonymously to aid instruction, this work demonstrates Spinoza's pedagogical approach and early mastery of geometrical method, revealing tensions with.",
+      "span": {
+        "quote": "Published anonymously to aid instruction, this work demonstrates Spinoza's pedagogical approach and early mastery of geometrical method, revealing tensions with"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

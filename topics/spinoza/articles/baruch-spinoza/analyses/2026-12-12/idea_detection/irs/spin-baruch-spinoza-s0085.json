@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0085",
+  "source_text": "Spinoza's Voorburg years thus marked a pivot from private exposition to public intervention, with the treatise's core thesis\u2014that the Bible conveys moral truths accessible via historical-critical analysis rather than divine dictation\u2014drawing on his earlier studies of Maimonides and Cartesian method while prioritizing causal explanations of belief formation over supernatural claims. [41]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza's Voorburg years thus marked a pivot from private exposition to public intervention, with the treatise's core thesis\u2014that the Bible"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza's Voorburg years.",
+      "span": {
+        "quote": "Spinoza's Voorburg years"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    },
+    {
+      "id": "c2",
+      "text": "Marked a pivot from private exposition to public intervention, with the treatise's core thesis\u2014that the Bible conveys moral truths accessible via historical-cri.",
+      "span": {
+        "quote": "marked a pivot from private exposition to public intervention, with the treatise's core thesis\u2014that the Bible conveys moral truths accessible via historical-cri"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "thus"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

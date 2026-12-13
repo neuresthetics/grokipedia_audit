@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0117",
+  "source_text": "Spinoza's respiratory health, undermined over two decades by chronic phthisis (tuberculosis) and likely worsened by prolonged inhalation of fine glass particles from lens polishing, began a marked decline in 1676. [58] [59]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza's respiratory health, undermined over two decades by chronic phthisis (tuberculosis) and likely worsened by prolonged inhalation of"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza's respiratory health, undermined over two decades by chronic phthisis (tuberculosis) and likely worsened by prolonged inhalation of fine glass particles.",
+      "span": {
+        "quote": "Spinoza's respiratory health, undermined over two decades by chronic phthisis (tuberculosis) and likely worsened by prolonged inhalation of fine glass particles"
+      },
+      "role": "report",
+      "hedge": "weak",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

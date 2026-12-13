@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0208",
+  "source_text": "This human striving grounds Spinoza's analysis of affects, where transitions in conatus determine emotional states: joy signifies an increase in power (Part III, Proposition 11 scholium), sadness a decrease, and active emotions arise from adequate ideas enhancing perseverance (Proposition 59). [79]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This human striving grounds Spinoza's analysis of affects, where transitions in conatus determine emotional states: joy signifies an increas"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This human striving grounds Spinoza's analysis of affects, where transitions in conatus determine emotional states: joy signifies an increase in power (Part III.",
+      "span": {
+        "quote": "This human striving grounds Spinoza's analysis of affects, where transitions in conatus determine emotional states: joy signifies an increase in power (Part III"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

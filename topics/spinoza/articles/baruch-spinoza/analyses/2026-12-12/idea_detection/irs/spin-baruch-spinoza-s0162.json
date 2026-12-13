@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0162",
+  "source_text": "The first two kinds predominate in ordinary human experience and often yield inadequate ideas susceptible to error, while the third represents the pinnacle of intellectual perfection, enabling direct comprehension of things sub specie aeternitatis (under the aspect of eternity). [72]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The first two kinds predominate in ordinary human experience and often yield inadequate ideas susceptible to error, while the third represen"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The first two kinds predominate in ordinary human experience and often yield inadequate ideas susceptible to error, while the third represents the pinnacle of i.",
+      "span": {
+        "quote": "The first two kinds predominate in ordinary human experience and often yield inadequate ideas susceptible to error, while the third represents the pinnacle of i"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

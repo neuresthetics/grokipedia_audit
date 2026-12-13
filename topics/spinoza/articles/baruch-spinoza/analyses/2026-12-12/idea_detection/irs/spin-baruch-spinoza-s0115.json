@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0115",
+  "source_text": "During this period, he advanced work on his Tractatus Politicus, an unfinished treatise examining political structures and governance, which was published posthumously by his associates. [13]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "During this period, he advanced work on his Tractatus Politicus, an unfinished treatise examining political structures and governance, which"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "he",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "During this period, he advanced work on his Tractatus Politicus, an unfinished treatise examining political structures and governance, which was published posth.",
+      "span": {
+        "quote": "During this period, he advanced work on his Tractatus Politicus, an unfinished treatise examining political structures and governance, which was published posth"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

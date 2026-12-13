@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0256",
+  "source_text": "Spinoza maintains that scripture neither teaches nor contradicts philosophy because its aim is practical obedience, not theoretical wisdom; any attempt to extract philosophical doctrines from it, as attempted by medieval thinkers like Maimonides, distorts both domains and breeds superstition and doctrinal strife. [46]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza maintains that scripture neither teaches nor contradicts philosophy because its aim is practical obedience, not theoretical wisdom;"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza maintains that scripture neither teaches nor contradicts philosophy.",
+      "span": {
+        "quote": "Spinoza maintains that scripture neither teaches nor contradicts philosophy"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Its aim is practical obedience, not theoretical wisdom; any attempt to extract philosophical doctrines from it, as attempted by medieval thinkers like Maimonide.",
+      "span": {
+        "quote": "its aim is practical obedience, not theoretical wisdom; any attempt to extract philosophical doctrines from it, as attempted by medieval thinkers like Maimonide"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "because its aim is practical obedience, not theoretical wisdom; any"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0232",
+  "source_text": "The result is not escape from determinism\u2014since all things follow necessarily from God's nature\u2014but liberation from ignorance of necessity, allowing the mind to \"possess\" eternity during life and persist immortally beyond bodily death in the form of its intellectual capacities. [71]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The result is not escape from determinism\u2014since all things follow necessarily from God's nature\u2014but liberation from ignorance of necessity,"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The result is not escape from determinism\u2014.",
+      "span": {
+        "quote": "The result is not escape from determinism\u2014"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "All things follow necessarily from God's nature\u2014but liberation from ignorance of necessity, allowing the mind to \"possess\" eternity during life and persist immo.",
+      "span": {
+        "quote": "all things follow necessarily from God's nature\u2014but liberation from ignorance of necessity, allowing the mind to \"possess\" eternity during life and persist immo"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "since all things follow necessarily from God's nature\u2014but liberati"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

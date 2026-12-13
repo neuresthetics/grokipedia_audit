@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0033",
+  "source_text": "During this period, Spinoza developed profound doubts regarding core tenets of Judaism, including the anthropomorphic nature of God, the personal immortality of the soul, and the eternal validity of Mosaic Law beyond its historical context. [16]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "During this period, Spinoza developed profound doubts regarding core tenets of Judaism, including the anthropomorphic nature of God, the per"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "During this period, Spinoza developed profound doubts regarding core tenets of Judaism, including the anthropomorphic nature of God, the personal immortality of.",
+      "span": {
+        "quote": "During this period, Spinoza developed profound doubts regarding core tenets of Judaism, including the anthropomorphic nature of God, the personal immortality of"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

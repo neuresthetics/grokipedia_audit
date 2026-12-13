@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0293",
+  "source_text": "Part I, \"Of God,\" posits a single infinite substance\u2014God\u2014with infinite attributes, of which humans perceive only thought and extension; modes are affections of this substance, rejecting finite independent entities or a personal deity acting by will. [60]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Part I, \"Of God,\" posits a single infinite substance\u2014God\u2014with infinite attributes, of which humans perceive only thought and extension; mode"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Part I, \"Of God,\" posits a single infinite substance\u2014God\u2014with infinite attributes, of which humans perceive only thought and extension; modes are affections of.",
+      "span": {
+        "quote": "Part I, \"Of God,\" posits a single infinite substance\u2014God\u2014with infinite attributes, of which humans perceive only thought and extension; modes are affections of "
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

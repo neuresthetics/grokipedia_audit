@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0038",
+  "source_text": "The decree, pronounced publicly in Hebrew and Portuguese during services, invoked curses from Deuteronomy and other biblical sources, declaring Spinoza accursed by day and night, and forbidding any Jewish contact with him under pain of similar excommunication. [19]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The decree, pronounced publicly in Hebrew and Portuguese during services, invoked curses from Deuteronomy and other biblical sources, declar"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The decree, pronounced publicly in Hebrew and Portuguese during services, invoked curses from Deuteronomy and other biblical sources, declaring Spinoza accursed.",
+      "span": {
+        "quote": "The decree, pronounced publicly in Hebrew and Portuguese during services, invoked curses from Deuteronomy and other biblical sources, declaring Spinoza accursed"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

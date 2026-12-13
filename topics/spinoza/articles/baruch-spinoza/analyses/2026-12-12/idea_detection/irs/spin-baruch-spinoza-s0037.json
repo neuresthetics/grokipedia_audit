@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0037",
+  "source_text": "On 27 July 1656, the parnasim (lay leaders) of the Talmud Torah congregation in Amsterdam issued a cherem (ban of excommunication) against Baruch de Spinoza, then aged 23 or 24, permanently expelling him from the Portuguese-Jewish community. [3]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "On 27 July 1656, the parnasim (lay leaders) of the Talmud Torah congregation in Amsterdam issued a cherem (ban of excommunication) against B"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On 27 July 1656, the parnasim (lay leaders) of the Talmud Torah congregation in Amsterdam issued a cherem (ban of excommunication) against Baruch de Spinoza, th.",
+      "span": {
+        "quote": "On 27 July 1656, the parnasim (lay leaders) of the Talmud Torah congregation in Amsterdam issued a cherem (ban of excommunication) against Baruch de Spinoza, th"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

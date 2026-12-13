@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0099",
+  "source_text": "The letters addressed philosophical disputes, scientific inquiries, and theological critiques, often clarifying Spinoza's doctrines from unpublished treatises like the Short Treatise on God, Man, and His Well-Being. [50] [51]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The letters addressed philosophical disputes, scientific inquiries, and theological critiques, often clarifying Spinoza's doctrines from unp"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The letters addressed philosophical disputes, scientific inquiries, and theological critiques, often clarifying Spinoza's doctrines from unpublished treatises l.",
+      "span": {
+        "quote": "The letters addressed philosophical disputes, scientific inquiries, and theological critiques, often clarifying Spinoza's doctrines from unpublished treatises l"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

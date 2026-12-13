@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0211",
+  "source_text": "In Ethics Part III, Spinoza systematically examines the origin and nature of the affects (Latin: affectus), which encompass both passions and active emotions, presenting them as modifications of the body that increase or diminish its power of acting, paralleled by corresponding ideas in the mind. [81]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In Ethics Part III, Spinoza systematically examines the origin and nature of the affects (Latin: affectus), which encompass both passions an"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In Ethics Part III, Spinoza systematically examines the origin and nature of the affects (Latin: affectus), which encompass both passions and active emotions, p.",
+      "span": {
+        "quote": "In Ethics Part III, Spinoza systematically examines the origin and nature of the affects (Latin: affectus), which encompass both passions and active emotions, p"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

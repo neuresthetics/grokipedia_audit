@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0100",
+  "source_text": "A significant portion involved Oldenburg, beginning in July 1661 when he requested explanations of Spinoza's metaphysics.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "A significant portion involved Oldenburg, beginning in July 1661 when he requested explanations of Spinoza's metaphysics."
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "he",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A significant portion involved Oldenburg, beginning in July 1661 when he requested explanations of Spinoza's metaphysics.",
+      "span": {
+        "quote": "A significant portion involved Oldenburg, beginning in July 1661 when he requested explanations of Spinoza's metaphysics."
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

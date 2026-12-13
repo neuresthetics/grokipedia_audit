@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0258",
+  "source_text": "This bifurcation extends to political implications, justifying freedom of philosophizing under sovereign authority.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This bifurcation extends to political implications, justifying freedom of philosophizing under sovereign authority."
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This bifurcation extends to political implications, justifying freedom of philosophizing under sovereign authority.",
+      "span": {
+        "quote": "This bifurcation extends to political implications, justifying freedom of philosophizing under sovereign authority."
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

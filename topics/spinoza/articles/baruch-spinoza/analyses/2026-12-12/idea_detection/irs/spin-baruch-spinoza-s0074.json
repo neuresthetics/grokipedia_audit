@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0074",
+  "source_text": "The Korte Verhandeling van God, de Mensch en deszelvs Welstand (Short Treatise on God, Man, and His Well-Being), outlining Spinoza's monistic ontology, attributes of God, and path to human beatitude through reason, was composed around this period and circulated in manuscript among associates like Simon Joosten de Vries and Lodewijk Meyer. [12] [36]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The Korte Verhandeling van God, de Mensch en deszelvs Welstand (Short Treatise on God, Man, and His Well-Being), outlining Spinoza's monisti"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The Korte Verhandeling van God, de Mensch en deszelvs Welstand (Short Treatise on God, Man, and His Well-Being), outlining Spinoza's monistic ontology, attribut.",
+      "span": {
+        "quote": "The Korte Verhandeling van God, de Mensch en deszelvs Welstand (Short Treatise on God, Man, and His Well-Being), outlining Spinoza's monistic ontology, attribut"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

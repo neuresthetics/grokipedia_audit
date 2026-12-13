@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0201",
+  "source_text": "These limitations impede adequate understanding and perpetuate bondage to passions, as imaginative ideas render the mind passive toward external influences (IIp3). [78]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "These limitations impede adequate understanding and perpetuate bondage to passions, as imaginative ideas render the mind passive toward exte"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "These limitations impede adequate understanding and perpetuate bondage to passions, as imaginative ideas render the mind passive toward external influences (IIp.",
+      "span": {
+        "quote": "These limitations impede adequate understanding and perpetuate bondage to passions, as imaginative ideas render the mind passive toward external influences (IIp"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

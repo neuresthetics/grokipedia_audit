@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0039",
+  "source_text": "It accused him of holding and teaching \"abominable heresies\" and committing \"monstrous deeds,\" without specifying particulars, a vagueness typical of such communal edicts to emphasize severity while avoiding public scandal that could jeopardize the community's fragile tolerance in Calvinist Dutch society. [3] [17]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "It accused him of holding and teaching \"abominable heresies\" and committing \"monstrous deeds,\" without specifying particulars, a vagueness t"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Severity while avoiding public scandal that could jeopardize the community's fragile tolerance in Calvinist Dutch society.",
+      "span": {
+        "quote": "severity while avoiding public scandal that could jeopardize the community's fragile tolerance in Calvinist Dutch society."
+      },
+      "role": "conclusion",
+      "hedge": "weak",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "It accused him of holding and teaching \"abominable heresies\" and committing \"monstrous deeds,\" without specifying particulars, a vagueness typical of such commu.",
+      "span": {
+        "quote": "It accused him of holding and teaching \"abominable heresies\" and committing \"monstrous deeds,\" without specifying particulars, a vagueness typical of such commu"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "emphasize"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

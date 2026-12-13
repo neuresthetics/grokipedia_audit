@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0083",
+  "source_text": "Prompted by friends seeking a defense of philosophical liberty against theological dogmatism, Spinoza composed the Tractatus Theologico-Politicus (Theological-Political Treatise), a critique of scriptural interpretation, prophetic authority, and clerical power that argued for the separation of faith from reason and state tolerance of diverse opinions. [12]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Prompted by friends seeking a defense of philosophical liberty against theological dogmatism, Spinoza composed the Tractatus Theologico-Poli"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "For the separation of faith from reason and state tolerance of diverse opinions.",
+      "span": {
+        "quote": "for the separation of faith from reason and state tolerance of diverse opinions."
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Gmatism, Spinoza composed the Tractatus Theologico-Politicus (Theological-Political Treatise), a critique of scriptural interpretation, prophetic authority, and.",
+      "span": {
+        "quote": "gmatism, Spinoza composed the Tractatus Theologico-Politicus (Theological-Political Treatise), a critique of scriptural interpretation, prophetic authority, and"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "argued"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

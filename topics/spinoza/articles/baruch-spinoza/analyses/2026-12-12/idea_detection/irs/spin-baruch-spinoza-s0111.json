@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0111",
+  "source_text": "These letters exemplify Spinoza's critique of superstition as a barrier to rational understanding. [55] [51]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "These letters exemplify Spinoza's critique of superstition as a barrier to rational understanding. [55] [51]"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "These letters exemplify Spinoza's critique of superstition as a barrier to rational understanding. [55] [51].",
+      "span": {
+        "quote": "These letters exemplify Spinoza's critique of superstition as a barrier to rational understanding. [55] [51]"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

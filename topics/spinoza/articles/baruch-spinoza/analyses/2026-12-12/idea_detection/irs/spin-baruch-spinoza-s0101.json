@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0101",
+  "source_text": "In Letter 32 (dated November 1665), Spinoza argued that every part of nature necessarily agrees with the whole, as all things follow from God's nature by eternal necessity, rejecting mechanistic alternatives like those of Descartes.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In Letter 32 (dated November 1665), Spinoza argued that every part of nature necessarily agrees with the whole, as all things follow from Go"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Every part of nature necessarily agrees with the whole, as all things follow from God's nature by eternal necessity, rejecting mechanistic alternatives like tho.",
+      "span": {
+        "quote": "every part of nature necessarily agrees with the whole, as all things follow from God's nature by eternal necessity, rejecting mechanistic alternatives like tho"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "In Letter 32 (dated November 1665), Spinoza.",
+      "span": {
+        "quote": "In Letter 32 (dated November 1665), Spinoza"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "argued"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

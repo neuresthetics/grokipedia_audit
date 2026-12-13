@@ -1,0 +1,56 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0351",
+  "source_text": "For morality, Spinoza grounds ethics in the conatus doctrine: every thing, as far as it is in itself, strives to persevere in its being (Ethics Part III, Proposition 6), with human essence defined by this rational appetite to increase one's power of acting. [122]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "For morality, Spinoza grounds ethics in the conatus doctrine: every thing, as far as it is in itself, strives to persevere in its being (Eth"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "For morality, Spinoza grounds ethics in the conatus doctrine: every thing, as far as it is in itself, strives to persevere in its being (Ethics Part III, Propos.",
+      "span": {
+        "quote": "For morality, Spinoza grounds ethics in the conatus doctrine: every thing, as far as it is in itself, strives to persevere in its being (Ethics Part III, Propos"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "This rational appetite to increase one's power of acting.",
+      "span": {
+        "quote": "this rational appetite to increase one's power of acting"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "instantiates",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "this rational appetite to increase one's power of acting"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

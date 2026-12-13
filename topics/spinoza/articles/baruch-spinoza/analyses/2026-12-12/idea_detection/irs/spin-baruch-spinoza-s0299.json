@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0299",
+  "source_text": "Upon publication, Ethics provoked outrage for its apparent pantheism and denial of divine transcendence, prompting condemnations from religious authorities and bans in the Netherlands; Leibniz praised its rigor privately but distanced publicly. [106]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Upon publication, Ethics provoked outrage for its apparent pantheism and denial of divine transcendence, prompting condemnations from religi"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Upon publication, Ethics provoked outrage for its apparent pantheism and denial of divine transcendence, prompting condemnations from religious authorities and.",
+      "span": {
+        "quote": "Upon publication, Ethics provoked outrage for its apparent pantheism and denial of divine transcendence, prompting condemnations from religious authorities and "
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

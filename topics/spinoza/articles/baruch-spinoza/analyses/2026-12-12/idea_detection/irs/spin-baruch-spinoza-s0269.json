@@ -1,0 +1,36 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0269",
+  "source_text": "Democracy's epistemic advantages arise from broad deliberation in large assemblies, which enhance rational decision-making and reduce factionalism by aligning public and private interests. [46]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Democracy's epistemic advantages arise from broad deliberation in large assemblies, which enhance rational decision-making and reduce factio"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Democracy's epistemic advantages arise from broad deliberation in large assemblies, which enhance rational decision-making and reduce factionalism by aligning p.",
+      "span": {
+        "quote": "Democracy's epistemic advantages arise from broad deliberation in large assemblies, which enhance rational decision-making and reduce factionalism by aligning p"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true,
+      "asserts_cause": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

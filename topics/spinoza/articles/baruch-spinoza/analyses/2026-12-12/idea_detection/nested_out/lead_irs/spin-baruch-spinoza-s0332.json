@@ -1,0 +1,56 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0332",
+  "source_text": "Spinoza innovatively argued that nearly all Hebrew words function as nouns (with force of signification under the intellect), except for a few particles, challenging traditional grammatical categories and possibly influenced by his philosophical monism.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza innovatively argued that nearly all Hebrew words function as nouns (with force of signification under the intellect), except for a f"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Nearly all Hebrew words function as nouns (with force of signification under the intellect), except for a few particles, challenging traditional grammatical cat.",
+      "span": {
+        "quote": "nearly all Hebrew words function as nouns (with force of signification under the intellect), except for a few particles, challenging traditional grammatical cat"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "A few particles.",
+      "span": {
+        "quote": "a few particles"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "instantiates",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "a few particles"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0292",
+  "source_text": "The treatise divides into five parts.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The treatise divides into five parts."
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The treatise divides into five parts.",
+      "span": {
+        "quote": "The treatise divides into five parts."
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

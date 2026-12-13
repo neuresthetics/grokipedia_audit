@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0222",
+  "source_text": "This analysis rejects voluntarist or faculty-psychology models prevalent in Cartesian thought, treating emotions not as irrational perturbations but as lawful expressions of nature's geometry, where mitigation occurs not by suppression but by opposing affects of greater power or intellectual insight into necessity. [82]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This analysis rejects voluntarist or faculty-psychology models prevalent in Cartesian thought, treating emotions not as irrational perturbat"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This analysis rejects voluntarist or faculty-psychology models prevalent in Cartesian thought, treating emotions not as irrational perturbations but as lawful e.",
+      "span": {
+        "quote": "This analysis rejects voluntarist or faculty-psychology models prevalent in Cartesian thought, treating emotions not as irrational perturbations but as lawful e"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

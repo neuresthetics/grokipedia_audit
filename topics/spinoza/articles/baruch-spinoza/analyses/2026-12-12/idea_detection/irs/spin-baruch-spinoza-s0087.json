@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0087",
+  "source_text": "In late 1669 or early 1670, Spinoza relocated from Voorburg to The Hague, the political heart of the Dutch Republic, initially renting rooms at Stille Veerkade no. 32 until early 1671, before moving to Paviljoensgracht nos. 72\u201374, where he resided until his death. [42] [43]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In late 1669 or early 1670, Spinoza relocated from Voorburg to The Hague, the political heart of the Dutch Republic, initially renting rooms"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "he",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In late 1669 or early 1670, Spinoza relocated from Voorburg to The Hague, the political heart of the Dutch Republic, initially renting rooms at Stille Veerkade.",
+      "span": {
+        "quote": "In late 1669 or early 1670, Spinoza relocated from Voorburg to The Hague, the political heart of the Dutch Republic, initially renting rooms at Stille Veerkade "
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0080",
+  "source_text": "He sustained himself through lens grinding, a craft he refined for producing optical instruments, while maintaining correspondence with European thinkers including Henry Oldenburg and Robert Boyle. [13]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "He sustained himself through lens grinding, a craft he refined for producing optical instruments, while maintaining correspondence with Euro"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "he",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "He sustained himself through lens grinding, a craft he refined for producing optical instruments, while maintaining correspondence with European thinkers includ.",
+      "span": {
+        "quote": "He sustained himself through lens grinding, a craft he refined for producing optical instruments, while maintaining correspondence with European thinkers includ"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

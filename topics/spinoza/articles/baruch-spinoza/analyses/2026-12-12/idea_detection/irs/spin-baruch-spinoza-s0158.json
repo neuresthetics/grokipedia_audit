@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0158",
+  "source_text": "While thought and extension are indeed conceived through themselves (Ethics 1d4, 1d5), this does not entail separate substances, as attributes can inhere in one underlying substance comprehensible only sub specie aeternitatis.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "While thought and extension are indeed conceived through themselves (Ethics 1d4, 1d5), this does not entail separate substances, as attribut"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "While thought and extension are indeed conceived through themselves (Ethics 1d4, 1d5), this does not entail separate substances, as attributes can inhere in one.",
+      "span": {
+        "quote": "While thought and extension are indeed conceived through themselves (Ethics 1d4, 1d5), this does not entail separate substances, as attributes can inhere in one"
+      },
+      "role": "report",
+      "hedge": "weak",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

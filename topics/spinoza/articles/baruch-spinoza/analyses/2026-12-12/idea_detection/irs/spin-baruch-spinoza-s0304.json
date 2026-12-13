@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0304",
+  "source_text": "Spinoza structures the treatise in eleven chapters, beginning with foundational principles derived from human nature and concluding with analyses of specific government forms, though it remains unfinished.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza structures the treatise in eleven chapters, beginning with foundational principles derived from human nature and concluding with ana"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza structures the treatise in eleven chapters, beginning with foundational principles derived from human nature and concluding with analyses of specific go.",
+      "span": {
+        "quote": "Spinoza structures the treatise in eleven chapters, beginning with foundational principles derived from human nature and concluding with analyses of specific go"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

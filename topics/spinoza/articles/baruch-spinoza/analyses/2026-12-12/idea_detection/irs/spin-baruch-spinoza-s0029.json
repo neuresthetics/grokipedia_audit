@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0029",
+  "source_text": "By around age 18 in 1650, Spinoza's formal education ended as he entered the family importing business, marking the transition from structured learning to independent intellectual exploration. [13]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "By around age 18 in 1650, Spinoza's formal education ended as he entered the family importing business, marking the transition from structur"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "he",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "By around age 18 in 1650, Spinoza's formal education ended as he entered the family importing business, marking the transition from structured learning to indep.",
+      "span": {
+        "quote": "By around age 18 in 1650, Spinoza's formal education ended as he entered the family importing business, marking the transition from structured learning to indep"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

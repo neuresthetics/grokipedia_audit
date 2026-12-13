@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0017",
+  "source_text": "Spinoza's immediate family included siblings Isaac, Gabriel (also known as Abraham), Miriam, and Rebecca, raised in Amsterdam's Jewish quarter along the Houtgracht, near synagogues and markets frequented by the Portuguese community. [10]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza's immediate family included siblings Isaac, Gabriel (also known as Abraham), Miriam, and Rebecca, raised in Amsterdam's Jewish quart"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza's immediate family included siblings Isaac, Gabriel (also known as Abraham), Miriam, and Rebecca, raised in Amsterdam's Jewish quarter along the Houtgra.",
+      "span": {
+        "quote": "Spinoza's immediate family included siblings Isaac, Gabriel (also known as Abraham), Miriam, and Rebecca, raised in Amsterdam's Jewish quarter along the Houtgra"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

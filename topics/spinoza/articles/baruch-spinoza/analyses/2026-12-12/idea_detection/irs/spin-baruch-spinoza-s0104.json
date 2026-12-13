@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0104",
+  "source_text": "Spinoza's exchanges with Leibniz occurred late in his life, around 1676, when Leibniz sought clarification on concepts like infinite modes and the parallelism of thought and extension from the Ethics.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza's exchanges with Leibniz occurred late in his life, around 1676, when Leibniz sought clarification on concepts like infinite modes a"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza's exchanges with Leibniz occurred late in his life, around 1676, when Leibniz sought clarification on concepts like infinite modes and the parallelism o.",
+      "span": {
+        "quote": "Spinoza's exchanges with Leibniz occurred late in his life, around 1676, when Leibniz sought clarification on concepts like infinite modes and the parallelism o"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0221",
+  "source_text": "Yet, Spinoza emphasizes that passions follow the same necessity as other natural phenomena, admitting no exceptions for human will; their force equals that of adequate ideas, but comprehension of their causes\u2014via reason\u2014transforms passive suffering into active mastery, as understanding yields joy and reduces sadness's dominion. [89] [90]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Yet, Spinoza emphasizes that passions follow the same necessity as other natural phenomena, admitting no exceptions for human will; their fo"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Passions follow the same necessity as other natural phenomena, admitting no exceptions for human will;.",
+      "span": {
+        "quote": "passions follow the same necessity as other natural phenomena, admitting no exceptions for human will;"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true,
+      "asserts_cause": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

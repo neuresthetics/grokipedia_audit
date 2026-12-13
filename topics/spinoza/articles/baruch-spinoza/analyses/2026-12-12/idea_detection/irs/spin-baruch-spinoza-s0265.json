@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0265",
+  "source_text": "This authority is absolute in principle, as subjects transfer their natural rights to the sovereign in exchange for protection, though the sovereign remains bound by the need to preserve its own power. [102]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This authority is absolute in principle, as subjects transfer their natural rights to the sovereign in exchange for protection, though the s"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This authority is absolute in principle, as subjects transfer their natural rights to the sovereign in exchange for protection, though the sovereign remains bou.",
+      "span": {
+        "quote": "This authority is absolute in principle, as subjects transfer their natural rights to the sovereign in exchange for protection, though the sovereign remains bou"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

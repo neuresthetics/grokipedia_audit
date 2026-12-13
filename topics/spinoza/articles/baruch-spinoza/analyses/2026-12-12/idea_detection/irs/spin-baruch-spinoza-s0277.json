@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0277",
+  "source_text": "In the treatise, Spinoza advances a method of biblical hermeneutics grounded in historical and contextual analysis rather than dogmatic presuppositions.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In the treatise, Spinoza advances a method of biblical hermeneutics grounded in historical and contextual analysis rather than dogmatic pres"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In the treatise, Spinoza advances a method of biblical hermeneutics grounded in historical and contextual analysis rather than dogmatic presuppositions.",
+      "span": {
+        "quote": "In the treatise, Spinoza advances a method of biblical hermeneutics grounded in historical and contextual analysis rather than dogmatic presuppositions."
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

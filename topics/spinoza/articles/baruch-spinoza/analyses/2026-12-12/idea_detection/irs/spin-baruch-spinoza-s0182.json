@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0182",
+  "source_text": "The method's formal elements ensure logical progression without reliance on empirical induction or rhetorical persuasion, aiming to replicate the certainty of mathematical reasoning in philosophical inquiry. [76]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The method's formal elements ensure logical progression without reliance on empirical induction or rhetorical persuasion, aiming to replicat"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The method's formal elements ensure logical progression without reliance on empirical induction or rhetorical persuasion, aiming to replicate the certainty of m.",
+      "span": {
+        "quote": "The method's formal elements ensure logical progression without reliance on empirical induction or rhetorical persuasion, aiming to replicate the certainty of m"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

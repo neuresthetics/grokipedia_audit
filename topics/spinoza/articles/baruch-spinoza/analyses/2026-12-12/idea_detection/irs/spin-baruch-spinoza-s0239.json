@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0239",
+  "source_text": "Spinoza emphasized that prophecy does not confer superior intellectual wisdom but serves a moral purpose, accessible to non-Hebrews as well, as evidenced by figures like Balaam. [99]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza emphasized that prophecy does not confer superior intellectual wisdom but serves a moral purpose, accessible to non-Hebrews as well,"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Prophecy does not confer superior intellectual wisdom but serves a moral purpose, accessible to non-Hebrews as well, as evidenced by figures like Balaam.",
+      "span": {
+        "quote": "prophecy does not confer superior intellectual wisdom but serves a moral purpose, accessible to non-Hebrews as well, as evidenced by figures like Balaam."
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

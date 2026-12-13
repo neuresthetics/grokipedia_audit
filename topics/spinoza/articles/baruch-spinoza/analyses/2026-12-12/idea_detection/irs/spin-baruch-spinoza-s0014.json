@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0014",
+  "source_text": "As descendants of New Christians\u2014Jews forcibly converted to Christianity in Spain and Portugal during the late 15th century\u2014the Spinozas exemplified Marrano heritage, characterized by secret adherence to Judaism amid Inquisition threats. [10] [11]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "As descendants of New Christians\u2014Jews forcibly converted to Christianity in Spain and Portugal during the late 15th century\u2014the Spinozas exe"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "As descendants of New Christians\u2014Jews forcibly converted to Christianity in Spain and Portugal during the late 15th century\u2014the Spinozas exemplified Marrano her.",
+      "span": {
+        "quote": "As descendants of New Christians\u2014Jews forcibly converted to Christianity in Spain and Portugal during the late 15th century\u2014the Spinozas exemplified Marrano her"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

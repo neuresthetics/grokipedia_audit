@@ -1,0 +1,36 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0102",
+  "source_text": "Oldenburg subsequently shared details of Christiaan Huygens's experiments on the sublimation of nitre, which Spinoza incorporated into Letter 73 (June 1666), affirming God as an immanent rather than transient cause of natural phenomena.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Oldenburg subsequently shared details of Christiaan Huygens's experiments on the sublimation of nitre, which Spinoza incorporated into Lette"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Oldenburg subsequently shared details of Christiaan Huygens's experiments on the sublimation of nitre, which Spinoza incorporated into Letter 73 (June 1666), af.",
+      "span": {
+        "quote": "Oldenburg subsequently shared details of Christiaan Huygens's experiments on the sublimation of nitre, which Spinoza incorporated into Letter 73 (June 1666), af"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true,
+      "asserts_cause": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

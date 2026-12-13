@@ -1,0 +1,67 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0180",
+  "source_text": "This approach begins with definitions of key terms, such as \"substance\" as that which exists in itself and is conceived through itself, followed by axioms that assert self-evident truths, like the proposition that from a given determinate cause an effect necessarily follows. [75]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This approach begins with definitions of key terms, such as \"substance\" as that which exists in itself and is conceived through itself, foll"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Self-evident truths, like the proposition that from a given determinate cause an effect necessarily follows.",
+      "span": {
+        "quote": "self-evident truths, like the proposition that from a given determinate cause an effect necessarily follows."
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true,
+      "asserts_cause": true
+    },
+    {
+      "id": "c2",
+      "text": "This approach begins with definitions of key terms, such as \"substance\" as that which exists in itself and is conceived through itself, followed by axioms that.",
+      "span": {
+        "quote": "This approach begins with definitions of key terms, such as \"substance\" as that which exists in itself and is conceived through itself, followed by axioms that"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "assert"
+      },
+      "warrant": "asserted"
+    },
+    {
+      "id": "e2",
+      "type": "causes",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "cause"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

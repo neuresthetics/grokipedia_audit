@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0209",
+  "source_text": "Ethically, unaided conatus yields bondage to passive affects from external causes, but rational understanding redirects striving toward self-determination, equating virtue with \"acting according to the laws of one's own nature\" (Part IV, Proposition 37). [80]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Ethically, unaided conatus yields bondage to passive affects from external causes, but rational understanding redirects striving toward self"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Ethically, unaided conatus yields bondage to passive affects from external causes, but rational understanding redirects striving toward self-determination, equa.",
+      "span": {
+        "quote": "Ethically, unaided conatus yields bondage to passive affects from external causes, but rational understanding redirects striving toward self-determination, equa"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true,
+      "asserts_cause": true
+    },
+    {
+      "id": "c2",
+      "text": "According to the laws of one's own nature\" (Part IV.",
+      "span": {
+        "quote": "according to the laws of one's own nature\" (Part IV"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "appeals_to_source",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "according to the laws of one's own nature\" (Part IV"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

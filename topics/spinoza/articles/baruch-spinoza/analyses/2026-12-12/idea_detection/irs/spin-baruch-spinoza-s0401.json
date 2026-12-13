@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0401",
+  "source_text": "Commemorative efforts, including 2020 special issues on the Tractatus Theologico-Politicus, reassess its critiques of superstition and clerical power as blueprints for secular governance, relevant to contemporary struggles against illiberalism. [167] [168]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Commemorative efforts, including 2020 special issues on the Tractatus Theologico-Politicus, reassess its critiques of superstition and cleri"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Commemorative efforts, including 2020 special issues on the Tractatus Theologico-Politicus, reassess its critiques of superstition and clerical power as bluepri.",
+      "span": {
+        "quote": "Commemorative efforts, including 2020 special issues on the Tractatus Theologico-Politicus, reassess its critiques of superstition and clerical power as bluepri"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

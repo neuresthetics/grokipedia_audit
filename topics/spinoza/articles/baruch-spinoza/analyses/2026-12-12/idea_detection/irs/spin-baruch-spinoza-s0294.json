@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0294",
+  "source_text": "Part II, \"On the Nature and Origin of the Mind,\" argues the human mind is the idea of the body, with knowledge progressing from imagination (inadequate), reason (adequate), to intuitive science of essences. [71]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Part II, \"On the Nature and Origin of the Mind,\" argues the human mind is the idea of the body, with knowledge progressing from imagination"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "E human mind is the idea of the body, with knowledge progressing from imagination (inadequate), reason (adequate), to intuitive science of essences.",
+      "span": {
+        "quote": "e human mind is the idea of the body, with knowledge progressing from imagination (inadequate), reason (adequate), to intuitive science of essences."
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Part II, \"On the Nature and Origin of the Mind,\".",
+      "span": {
+        "quote": "Part II, \"On the Nature and Origin of the Mind,\""
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "argues"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

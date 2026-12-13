@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0272",
+  "source_text": "Rather than enlightened despotism, he favors democratic mechanisms\u2014like councils and checks on power\u2014to channel passions toward peace via rational affects, acknowledging that most citizens are guided by imagination rather than pure reason. [46] [102]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Rather than enlightened despotism, he favors democratic mechanisms\u2014like councils and checks on power\u2014to channel passions toward peace via ra"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "he",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Rather than enlightened despotism, he favors democratic mechanisms\u2014like councils and checks on power\u2014to channel passions toward peace via rational affects, ackn.",
+      "span": {
+        "quote": "Rather than enlightened despotism, he favors democratic mechanisms\u2014like councils and checks on power\u2014to channel passions toward peace via rational affects, ackn"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

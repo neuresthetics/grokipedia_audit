@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0098",
+  "source_text": "These exchanges involved Dutch associates such as Lodewijk Meyer, Jarig Jelles, and Simon de Vries, as well as foreign intellectuals including Henry Oldenburg, the secretary of the Royal Society of London, and the German polymath Gottfried Wilhelm Leibniz.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "These exchanges involved Dutch associates such as Lodewijk Meyer, Jarig Jelles, and Simon de Vries, as well as foreign intellectuals includi"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "These exchanges involved Dutch associates such as Lodewijk Meyer, Jarig Jelles, and Simon de Vries, as well as foreign intellectuals including Henry Oldenburg,.",
+      "span": {
+        "quote": "These exchanges involved Dutch associates such as Lodewijk Meyer, Jarig Jelles, and Simon de Vries, as well as foreign intellectuals including Henry Oldenburg, "
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0314",
+  "source_text": "This pragmatic realism underscores that effective states harness passions for mutual benefit, rendering the Tractatus Politicus a bold defense of republican principles amid Spinoza's era of political upheaval in the Dutch Republic. [46] [102]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This pragmatic realism underscores that effective states harness passions for mutual benefit, rendering the Tractatus Politicus a bold defen"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This pragmatic realism underscores that effective states harness passions for mutual benefit, rendering the Tractatus Politicus a bold defense of republican pri.",
+      "span": {
+        "quote": "This pragmatic realism underscores that effective states harness passions for mutual benefit, rendering the Tractatus Politicus a bold defense of republican pri"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

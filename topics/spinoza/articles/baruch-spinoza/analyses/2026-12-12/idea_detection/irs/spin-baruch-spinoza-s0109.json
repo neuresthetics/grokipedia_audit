@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0109",
+  "source_text": "In 1674, Hugo Boxel initiated correspondence defending apparitions and ghosts, referencing classical sources like Pliny and Suetonius as evidence.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In 1674, Hugo Boxel initiated correspondence defending apparitions and ghosts, referencing classical sources like Pliny and Suetonius as evi"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In 1674, Hugo Boxel initiated correspondence defending apparitions and ghosts, referencing classical sources like Pliny and Suetonius as evidence.",
+      "span": {
+        "quote": "In 1674, Hugo Boxel initiated correspondence defending apparitions and ghosts, referencing classical sources like Pliny and Suetonius as evidence."
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

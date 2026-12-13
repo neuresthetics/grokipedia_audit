@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0088",
+  "source_text": "This move positioned him closer to governmental institutions and intellectual networks, facilitating greater involvement in political discourse amid tensions between the republican regime of Grand Pensionary Johan de Witt and monarchist Orangist factions. [44]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This move positioned him closer to governmental institutions and intellectual networks, facilitating greater involvement in political discou"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This move positioned him closer to governmental institutions and intellectual networks, facilitating greater involvement in political discourse amid tensions be.",
+      "span": {
+        "quote": "This move positioned him closer to governmental institutions and intellectual networks, facilitating greater involvement in political discourse amid tensions be"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

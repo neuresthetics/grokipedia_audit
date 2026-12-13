@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0291",
+  "source_text": "Propositions build sequentially; for instance, Proposition 7 in Part I states that \"the order and connection of ideas is the same as the order and connection of things,\" establishing mind-body parallelism. [75]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Propositions build sequentially; for instance, Proposition 7 in Part I states that \"the order and connection of ideas is the same as the ord"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Propositions build sequentially; for instance, Proposition 7 in Part I states that \"the order and connection of ideas is the same as the order and connection of.",
+      "span": {
+        "quote": "Propositions build sequentially; for instance, Proposition 7 in Part I states that \"the order and connection of ideas is the same as the order and connection of"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

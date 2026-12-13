@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0237",
+  "source_text": "Unlike rational knowledge, which is universal and adequate, prophetic knowledge varies by individual imaginative capacity and background; for instance, cheerful prophets envisioned triumphs while melancholic ones foresaw calamities. [99]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Unlike rational knowledge, which is universal and adequate, prophetic knowledge varies by individual imaginative capacity and background; fo"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Unlike rational knowledge, which is universal and adequate, prophetic knowledge varies by individual imaginative capacity and background; for instance, cheerful.",
+      "span": {
+        "quote": "Unlike rational knowledge, which is universal and adequate, prophetic knowledge varies by individual imaginative capacity and background; for instance, cheerful"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

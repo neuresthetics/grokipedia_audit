@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0363",
+  "source_text": "Spinoza's Ethics, published posthumously in 1677, advanced continental rationalism by systematizing metaphysics, epistemology, and ethics through a rigorous geometrical method modeled on Euclid's Elements, positing a single infinite substance identified as both God and Nature, thereby challenging dualistic ontologies like Descartes' while emphasizing deductive certainty over sensory experience.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza's Ethics, published posthumously in 1677, advanced continental rationalism by systematizing metaphysics, epistemology, and ethics th"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Nalism by systematizing metaphysics, epistemology, and ethics through a rigorous geometrical method modeled on Euclid's Elements, positing a single infinite sub.",
+      "span": {
+        "quote": "nalism by systematizing metaphysics, epistemology, and ethics through a rigorous geometrical method modeled on Euclid's Elements, positing a single infinite sub"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    },
+    {
+      "id": "c2",
+      "text": "Challenging dualistic ontologies like Descartes' while emphasizing deductive certainty over sensory experience.",
+      "span": {
+        "quote": "challenging dualistic ontologies like Descartes' while emphasizing deductive certainty over sensory experience."
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "thereby"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

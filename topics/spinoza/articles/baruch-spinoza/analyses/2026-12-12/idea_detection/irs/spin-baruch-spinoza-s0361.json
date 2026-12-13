@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0361",
+  "source_text": "Broader empiricist objections, echoed in the tradition from Locke onward, faulted Spinoza's geometric method for prioritizing innate conceptions and deductive certainty over experiential verification, positing an unchanging, self-contained reality that contradicts observed variability, change, and apparent contingencies in nature. [131]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Broader empiricist objections, echoed in the tradition from Locke onward, faulted Spinoza's geometric method for prioritizing innate concept"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Broader empiricist objections, echoed in the tradition from Locke onward, faulted Spinoza's geometric method for prioritizing innate conceptions and deductive c.",
+      "span": {
+        "quote": "Broader empiricist objections, echoed in the tradition from Locke onward, faulted Spinoza's geometric method for prioritizing innate conceptions and deductive c"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

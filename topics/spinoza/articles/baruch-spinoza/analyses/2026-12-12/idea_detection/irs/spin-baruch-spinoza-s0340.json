@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0340",
+  "source_text": "Modern scholarly assessments remain divided, with some, like those emphasizing Spinoza's geometrical demonstrations of God's necessity in the Ethics, rejecting atheistic labels as anachronistic, arguing that his system constitutes a rigorous theism stripped of superstition, akin to non-theistic monotheism. [115] [116]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Modern scholarly assessments remain divided, with some, like those emphasizing Spinoza's geometrical demonstrations of God's necessity in th"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Modern scholarly assessments remain divided, with some, like those emphasizing Spinoza's geometrical demonstrations of God's necessity in the Ethics, rejecting.",
+      "span": {
+        "quote": "Modern scholarly assessments remain divided, with some, like those emphasizing Spinoza's geometrical demonstrations of God's necessity in the Ethics, rejecting "
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

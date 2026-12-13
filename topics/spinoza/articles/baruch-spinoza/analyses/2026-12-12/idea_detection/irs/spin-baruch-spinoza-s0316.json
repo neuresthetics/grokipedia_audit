@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0316",
+  "source_text": "These include the Treatise on the Emendation of the Intellect (Tractatus de Intellectus Emendatione, c. 1661\u20131662), an unfinished methodological essay; the Short Treatise on God, Man, and His Well-Being (Korte Verhandeling van God, de Mensch en deszelvs Welstand, c. 1660), drafted in Dutch; and the Principles of Cartesian Philosophy (Renati des Cartes Principiorum Philosophiae, 1663), with its appendix Metaphysical Thoughts. [107] [108]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "These include the Treatise on the Emendation of the Intellect (Tractatus de Intellectus Emendatione, c. 1661\u20131662), an unfinished methodolog"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "These include the Treatise on the Emendation of the Intellect (Tractatus de Intellectus Emendatione, c. 1661\u20131662), an unfinished methodological essay; the Shor.",
+      "span": {
+        "quote": "These include the Treatise on the Emendation of the Intellect (Tractatus de Intellectus Emendatione, c. 1661\u20131662), an unfinished methodological essay; the Shor"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

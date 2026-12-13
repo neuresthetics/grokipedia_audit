@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0271",
+  "source_text": "While full rational enlightenment is rare and a private virtue, the state should foster conditions for reason's exercise, such as freedom of thought and expression, which he deems essential for stability in Tractatus Theologico-Politicus (TTP). [46]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "While full rational enlightenment is rare and a private virtue, the state should foster conditions for reason's exercise, such as freedom of"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "he",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "While full rational enlightenment is rare and a private virtue, the state should foster conditions for reason's exercise, such as freedom of thought and express.",
+      "span": {
+        "quote": "While full rational enlightenment is rare and a private virtue, the state should foster conditions for reason's exercise, such as freedom of thought and express"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

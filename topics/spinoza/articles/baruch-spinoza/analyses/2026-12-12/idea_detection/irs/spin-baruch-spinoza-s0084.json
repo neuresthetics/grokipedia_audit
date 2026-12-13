@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0084",
+  "source_text": "The Tractatus appeared anonymously in 1670, falsely attributed to a Hamburg imprint but produced by Dutch printers to evade censorship; its 200-page Latin text immediately provoked outrage for allegedly undermining religion and sovereignty, leading to bans in the Netherlands by 1674. [40]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "The Tractatus appeared anonymously in 1670, falsely attributed to a Hamburg imprint but produced by Dutch printers to evade censorship; its"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The Tractatus appeared anonymously in 1670, falsely attributed to a Hamburg imprint but produced by Dutch printers to evade censorship; its 200-page Latin text.",
+      "span": {
+        "quote": "The Tractatus appeared anonymously in 1670, falsely attributed to a Hamburg imprint but produced by Dutch printers to evade censorship; its 200-page Latin text "
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

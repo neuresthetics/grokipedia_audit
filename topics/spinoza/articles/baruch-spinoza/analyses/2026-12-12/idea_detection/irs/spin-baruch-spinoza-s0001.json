@@ -1,0 +1,59 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0001",
+  "source_text": "Baruch Spinoza (24 November 1632 \u2013 21 February 1677) was a Dutch philosopher of Sephardic Portuguese-Jewish origin, born in Amsterdam to parents who had immigrated from Portugal to escape religious persecution. [1]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Baruch Spinoza (24 November 1632 \u2013 21 February 1677) was a Dutch philosopher of Sephardic Portuguese-Jewish origin, born in Amsterdam to par"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "speaker": "WHO"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Baruch Spinoza (24 November 1632 \u2013 21 February 1677) was a Dutch philosopher of Sephardic Portuguese-Jewish origin, born in Amsterdam to parents who had immigra.",
+      "span": {
+        "quote": "Baruch Spinoza (24 November 1632 \u2013 21 February 1677) was a Dutch philosopher of Sephardic Portuguese-Jewish origin, born in Amsterdam to parents who had immigra"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Who.",
+      "span": {
+        "quote": "who"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "appeals_to_source",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "who"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

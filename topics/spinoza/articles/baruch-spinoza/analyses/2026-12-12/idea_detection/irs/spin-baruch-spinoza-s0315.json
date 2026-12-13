@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0315",
+  "source_text": "Spinoza's shorter works consist of early treatises that outline key elements of his methodology and metaphysics, many left unpublished during his lifetime and included in posthumous collections such as the Opera Posthuma of 1677.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza's shorter works consist of early treatises that outline key elements of his methodology and metaphysics, many left unpublished durin"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza's shorter works consist of early treatises that outline key elements of his methodology and metaphysics, many left unpublished during his lifetime and i.",
+      "span": {
+        "quote": "Spinoza's shorter works consist of early treatises that outline key elements of his methodology and metaphysics, many left unpublished during his lifetime and i"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

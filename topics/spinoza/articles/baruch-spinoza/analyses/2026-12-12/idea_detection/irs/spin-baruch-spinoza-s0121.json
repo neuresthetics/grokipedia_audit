@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0121",
+  "source_text": "Spinoza defines substance in his Ethics (Part I, Definition 3) as \"that which is in itself, and is conceived through itself: in other words, that of which a conception can be formed independently of any other conception.\" [60]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza defines substance in his Ethics (Part I, Definition 3) as \"that which is in itself, and is conceived through itself: in other words,"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza defines substance in his Ethics (Part I, Definition 3) as \"that which is in itself, and is conceived through itself: in other words, that of which a con.",
+      "span": {
+        "quote": "Spinoza defines substance in his Ethics (Part I, Definition 3) as \"that which is in itself, and is conceived through itself: in other words, that of which a con"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

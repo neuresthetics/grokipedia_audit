@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0046",
+  "source_text": "Attempts by rabbis, including Saul Levi Morteira, to reclaim him through persuasion failed, indicating deeply entrenched heterodoxy rather than mere youthful rebellion. [3]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Attempts by rabbis, including Saul Levi Morteira, to reclaim him through persuasion failed, indicating deeply entrenched heterodoxy rather t"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Attempts by rabbis, including Saul Levi Morteira, to reclaim him through persuasion failed, indicating deeply entrenched heterodoxy rather than mere youthful re.",
+      "span": {
+        "quote": "Attempts by rabbis, including Saul Levi Morteira, to reclaim him through persuasion failed, indicating deeply entrenched heterodoxy rather than mere youthful re"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

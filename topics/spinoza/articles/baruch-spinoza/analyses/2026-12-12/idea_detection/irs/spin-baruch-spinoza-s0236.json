@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0236",
+  "source_text": "Prophets achieve moral certainty via accompanying signs, such as miracles, but their insights lack the inherent certainty of rational demonstration. [99]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Prophets achieve moral certainty via accompanying signs, such as miracles, but their insights lack the inherent certainty of rational demons"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Prophets achieve moral certainty via accompanying signs, such as miracles, but their insights lack the inherent certainty of rational demonstration. [99].",
+      "span": {
+        "quote": "Prophets achieve moral certainty via accompanying signs, such as miracles, but their insights lack the inherent certainty of rational demonstration. [99]"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0375",
+  "source_text": "Orthodox Judaism continues to regard him as a heretic whose system dissolves covenantal particularism into impersonal necessity.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Orthodox Judaism continues to regard him as a heretic whose system dissolves covenantal particularism into impersonal necessity."
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Orthodox Judaism continues to regard him as a heretic whose system dissolves covenantal particularism into impersonal necessity.",
+      "span": {
+        "quote": "Orthodox Judaism continues to regard him as a heretic whose system dissolves covenantal particularism into impersonal necessity."
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

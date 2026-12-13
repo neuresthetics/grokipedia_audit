@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0003",
+  "source_text": "Spinoza earned his living grinding optical lenses while developing a comprehensive rationalist philosophy known as Spinozism (also Spinozaism) grounded in geometric-demonstrative method, most fully expounded in his posthumously published Ethics (1677), which posits substance monism\u2014identifying God with Nature (Deus sive Natura) as the sole infinite substance possessing attributes like thought and extension, from which follows strict causal determinism rejecting free will in the ordinary sense. [4] [5]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza earned his living grinding optical lenses while developing a comprehensive rationalist philosophy known as Spinozism (also Spinozais"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza earned his living grinding optical lenses while developing a comprehensive rationalist philosophy known as Spinozism (also Spinozaism) grounded in geome.",
+      "span": {
+        "quote": "Spinoza earned his living grinding optical lenses while developing a comprehensive rationalist philosophy known as Spinozism (also Spinozaism) grounded in geome"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

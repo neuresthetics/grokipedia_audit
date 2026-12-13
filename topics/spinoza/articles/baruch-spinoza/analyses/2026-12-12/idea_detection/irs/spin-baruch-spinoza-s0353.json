@@ -1,0 +1,60 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0353",
+  "source_text": "Moral responsibility thus shifts from blameworthy free choices to causal understanding; actions are praiseworthy or blameworthy only insofar as they promote or hinder communal perseverance, serving as heuristic fictions for social order rather than absolute truths. [124]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Moral responsibility thus shifts from blameworthy free choices to causal understanding; actions are praiseworthy or blameworthy only insofar"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "speaker": "they"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Moral responsibility.",
+      "span": {
+        "quote": "Moral responsibility"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "they"
+    },
+    {
+      "id": "c2",
+      "text": "Shifts from blameworthy free choices to causal understanding; actions are praiseworthy or blameworthy only insofar as they promote or hinder communal perseveran.",
+      "span": {
+        "quote": "shifts from blameworthy free choices to causal understanding; actions are praiseworthy or blameworthy only insofar as they promote or hinder communal perseveran"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "they",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "thus"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

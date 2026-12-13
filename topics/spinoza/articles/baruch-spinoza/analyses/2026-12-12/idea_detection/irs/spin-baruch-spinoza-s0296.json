@@ -1,0 +1,36 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0296",
+  "source_text": "Part IV, \"Of Human Bondage, or the Strength of the Affects,\" examines how passive affects enslave individuals to external causes, defining virtue as acting from one's nature alone and good/evil as what increases or diminishes power of acting, respectively. [60]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Part IV, \"Of Human Bondage, or the Strength of the Affects,\" examines how passive affects enslave individuals to external causes, defining v"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Part IV, \"Of Human Bondage, or the Strength of the Affects,\" examines how passive affects enslave individuals to external causes, defining virtue as acting from.",
+      "span": {
+        "quote": "Part IV, \"Of Human Bondage, or the Strength of the Affects,\" examines how passive affects enslave individuals to external causes, defining virtue as acting from"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true,
+      "asserts_cause": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

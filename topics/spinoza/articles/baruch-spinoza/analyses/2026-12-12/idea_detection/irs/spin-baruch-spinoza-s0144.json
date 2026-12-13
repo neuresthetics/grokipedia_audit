@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0144",
+  "source_text": "Under the attribute of extension, Spinoza identifies extension itself as an infinite attribute of God, such that \"extension is an attribute of God, or God is an extended thing\" (Ethics II, p2).",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Under the attribute of extension, Spinoza identifies extension itself as an infinite attribute of God, such that \"extension is an attribute"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Under the attribute of extension, Spinoza identifies extension itself as an infinite attribute of God, such that \"extension is an attribute of God, or God is an.",
+      "span": {
+        "quote": "Under the attribute of extension, Spinoza identifies extension itself as an infinite attribute of God, such that \"extension is an attribute of God, or God is an"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0078",
+  "source_text": "In 1663, Spinoza moved from Rijnsburg to Voorburg, a village southeast of The Hague, settling between late April and early August in the home of painter Daniel Harmensz Tydeman on Kerklaan. [38]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "In 1663, Spinoza moved from Rijnsburg to Voorburg, a village southeast of The Hague, settling between late April and early August in the hom"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In 1663, Spinoza moved from Rijnsburg to Voorburg, a village southeast of The Hague, settling between late April and early August in the home of painter Daniel.",
+      "span": {
+        "quote": "In 1663, Spinoza moved from Rijnsburg to Voorburg, a village southeast of The Hague, settling between late April and early August in the home of painter Daniel "
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

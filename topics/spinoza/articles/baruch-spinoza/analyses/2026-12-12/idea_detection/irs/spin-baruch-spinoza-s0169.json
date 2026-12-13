@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0169",
+  "source_text": "Due to their historical and cultural origins, natural languages are often ambiguous, imprecise, and ill-suited for expressing eternal truths or clear and distinct ideas.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Due to their historical and cultural origins, natural languages are often ambiguous, imprecise, and ill-suited for expressing eternal truths"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Due to their historical and cultural origins, natural languages are often ambiguous, imprecise, and ill-suited for expressing eternal truths or clear and distin.",
+      "span": {
+        "quote": "Due to their historical and cultural origins, natural languages are often ambiguous, imprecise, and ill-suited for expressing eternal truths or clear and distin"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

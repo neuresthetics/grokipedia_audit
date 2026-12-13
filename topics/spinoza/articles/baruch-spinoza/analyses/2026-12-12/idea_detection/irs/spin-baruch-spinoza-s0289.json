@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0289",
+  "source_text": "Spinoza employs a geometrical method, beginning each part with definitions of key terms (e.g., substance, attribute, mode), axioms as self-evident truths, and then deriving propositions\u2014hundreds in total\u2014supported by demonstrations, corollaries, and explanatory scholia.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza employs a geometrical method, beginning each part with definitions of key terms (e.g., substance, attribute, mode), axioms as self-e"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza employs a geometrical method, beginning each part with definitions of key terms (e.g., substance, attribute, mode), axioms as self-evident truths, and t.",
+      "span": {
+        "quote": "Spinoza employs a geometrical method, beginning each part with definitions of key terms (e.g., substance, attribute, mode), axioms as self-evident truths, and t"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

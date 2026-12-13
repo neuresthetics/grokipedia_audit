@@ -1,0 +1,60 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0366",
+  "source_text": "This approach resonated with French materialists like Denis Diderot, whose works exhibit parallels to Spinozist determinism and conatus (striving for perseverance) in discussions of human motivation and virtue, as seen in Diderot's Philosophical Thoughts (1746), where he adapts Spinozist ideas to argue against supernaturalism and for naturalistic ethics. [135] [136]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This approach resonated with French materialists like Denis Diderot, whose works exhibit parallels to Spinozist determinism and conatus (str"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "speaker": "he"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Gainst supernaturalism and for naturalistic ethics.",
+      "span": {
+        "quote": "gainst supernaturalism and for naturalistic ethics."
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Minism and conatus (striving for perseverance) in discussions of human motivation and virtue, as seen in Diderot's Philosophical Thoughts (1746), where he adapt.",
+      "span": {
+        "quote": "minism and conatus (striving for perseverance) in discussions of human motivation and virtue, as seen in Diderot's Philosophical Thoughts (1746), where he adapt"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "argue"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0155",
+  "source_text": "Spinoza resolves this via the doctrine of parallelism (Ethics 2p7), where mental events and physical events are not causally interactive but numerically identical modes under different attributes; the order and connection of ideas in the mind mirrors that of bodies in extension, determined by the necessity of the divine nature alone.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza resolves this via the doctrine of parallelism (Ethics 2p7), where mental events and physical events are not causally interactive but"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza resolves this via the doctrine of parallelism (Ethics 2p7), where mental events and physical events are not causally interactive but numerically identic.",
+      "span": {
+        "quote": "Spinoza resolves this via the doctrine of parallelism (Ethics 2p7), where mental events and physical events are not causally interactive but numerically identic"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0257",
+  "source_text": "Theologians who philosophize via revelation impose dogmas that stifle inquiry, while philosophers meddling in exegesis undermine scriptural simplicity; proper demarcation preserves philosophy's autonomy for truth-seeking while upholding theology's role in civic virtue. [99]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Theologians who philosophize via revelation impose dogmas that stifle inquiry, while philosophers meddling in exegesis undermine scriptural"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "speaker": "WHO"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Theologians who philosophize via revelation impose dogmas that stifle inquiry, while philosophers meddling in exegesis undermine scriptural simplicity; proper d.",
+      "span": {
+        "quote": "Theologians who philosophize via revelation impose dogmas that stifle inquiry, while philosophers meddling in exegesis undermine scriptural simplicity; proper d"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Who.",
+      "span": {
+        "quote": "who"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "appeals_to_source",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "who"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0205",
+  "source_text": "For human beings, as composite modes of extension and thought, conatus manifests as the effort to maintain and augment one's power of acting (potentia agendi), encompassing both body and mind (Part III, Proposition 9 and scholium). [79]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "For human beings, as composite modes of extension and thought, conatus manifests as the effort to maintain and augment one's power of acting"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Nd augment one's power of acting (potentia agendi), encompassing both body and mind (Part III, Proposition 9 and scholium).",
+      "span": {
+        "quote": "nd augment one's power of acting (potentia agendi), encompassing both body and mind (Part III, Proposition 9 and scholium)."
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "For human beings, as composite modes of extension and thought, conatus manifests as the effort to.",
+      "span": {
+        "quote": "For human beings, as composite modes of extension and thought, conatus manifests as the effort to"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "maintain"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

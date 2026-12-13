@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0192",
+  "source_text": "This form of cognition originates in the mind's ideas of the affections of the body as affected by external bodies, producing images or signs rather than a direct grasp of essences or necessary properties. [78]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This form of cognition originates in the mind's ideas of the affections of the body as affected by external bodies, producing images or sign"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This form of cognition originates in the mind's ideas of the affections of the body as affected by external bodies, producing images or signs rather than a dire.",
+      "span": {
+        "quote": "This form of cognition originates in the mind's ideas of the affections of the body as affected by external bodies, producing images or signs rather than a dire"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

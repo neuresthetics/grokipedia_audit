@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0333",
+  "source_text": "Intended perhaps to be demonstrated more geometrico like the Ethics, it represents an \"open project\" of systematizing and loving description of the language of his origins, deferred in synthesis of Jewish, Christian, and Islamic monotheisms.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Intended perhaps to be demonstrated more geometrico like the Ethics, it represents an \"open project\" of systematizing and loving description"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Intended perhaps to be demonstrated more geometrico like the Ethics, it represents an \"open project\" of systematizing and loving description of the language of.",
+      "span": {
+        "quote": "Intended perhaps to be demonstrated more geometrico like the Ethics, it represents an \"open project\" of systematizing and loving description of the language of "
+      },
+      "role": "report",
+      "hedge": "weak",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

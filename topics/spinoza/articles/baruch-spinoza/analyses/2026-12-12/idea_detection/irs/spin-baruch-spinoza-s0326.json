@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0326",
+  "source_text": "Published posthumously in the Opera Posthuma, these epistles clarify ambiguities in his treatises, defend against misunderstandings, and engage critics.",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Published posthumously in the Opera Posthuma, these epistles clarify ambiguities in his treatises, defend against misunderstandings, and eng"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "critics",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Published posthumously in the Opera Posthuma, these epistles clarify ambiguities in his treatises, defend against misunderstandings, and engage critics.",
+      "span": {
+        "quote": "Published posthumously in the Opera Posthuma, these epistles clarify ambiguities in his treatises, defend against misunderstandings, and engage critics."
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "critics"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

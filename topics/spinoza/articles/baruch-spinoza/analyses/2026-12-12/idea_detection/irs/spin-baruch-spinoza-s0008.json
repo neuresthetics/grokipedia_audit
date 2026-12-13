@@ -1,0 +1,59 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0008",
+  "source_text": "Michael's first wife had died in 1627, leaving two daughters, Miriam and Rebekah, while Hannah Deborah, who bore Baruch and possibly other children, died in 1638 when Baruch was five years old. [9] [10]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Michael's first wife had died in 1627, leaving two daughters, Miriam and Rebekah, while Hannah Deborah, who bore Baruch and possibly other c"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "speaker": "WHO"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Michael's first wife had died in 1627, leaving two daughters, Miriam and Rebekah, while Hannah Deborah, who bore Baruch and possibly other children, died in 163.",
+      "span": {
+        "quote": "Michael's first wife had died in 1627, leaving two daughters, Miriam and Rebekah, while Hannah Deborah, who bore Baruch and possibly other children, died in 163"
+      },
+      "role": "conclusion",
+      "hedge": "weak",
+      "scope": "truth",
+      "speaker": "WHO",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Who.",
+      "span": {
+        "quote": "who"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "WHO"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "appeals_to_source",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "who"
+      }
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

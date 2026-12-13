@@ -1,0 +1,78 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0124",
+  "source_text": "Proposition 14 of Part I asserts: \"Except God, no substance can be granted or conceived,\" since any posited second substance would either share an attribute (impossible without mutual limitation) or possess entirely distinct attributes (rendering mutual conception impossible). [61]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Proposition 14 of Part I asserts: \"Except God, no substance can be granted or conceived,\" since any posited second substance would either sh"
+      },
+      "claim_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Proposition 14 of Part I asserts: \"Except God, no substance can be granted or conceived,\".",
+      "span": {
+        "quote": "Proposition 14 of Part I asserts: \"Except God, no substance can be granted or conceived,\""
+      },
+      "role": "conclusion",
+      "hedge": "weak",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    },
+    {
+      "id": "c2",
+      "text": "Any posited second substance would either share an attribute (impossible without mutual limitation) or possess entirely distinct attributes (rendering mutual co.",
+      "span": {
+        "quote": "any posited second substance would either share an attribute (impossible without mutual limitation) or possess entirely distinct attributes (rendering mutual co"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    },
+    {
+      "id": "c3",
+      "text": "Either share an attribute (impossible without mutual limitation) or possess entirely distinct attributes (rendering mutual conception impossible.",
+      "span": {
+        "quote": "either share an attribute (impossible without mutual limitation) or possess entirely distinct attributes (rendering mutual conception impossible"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c2",
+      "target": "c1",
+      "span": {
+        "quote": "since any posited second substance would either share an attribute"
+      },
+      "warrant": "asserted"
+    },
+    {
+      "id": "e2",
+      "type": "supports",
+      "source": "c3",
+      "target": "c1",
+      "span": {
+        "quote": "either share an attribute (impossible without mutual limitation) or possess enti"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

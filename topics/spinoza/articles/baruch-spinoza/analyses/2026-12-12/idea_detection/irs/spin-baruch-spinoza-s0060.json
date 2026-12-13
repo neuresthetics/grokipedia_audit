@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0060",
+  "source_text": "Spinoza's lenses gained a reputation for superior quality among contemporaries, such as instrument makers and natural philosophers, though he contributed no major theoretical innovations to optics beyond enthusiastic observation through the devices. [31]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Spinoza's lenses gained a reputation for superior quality among contemporaries, such as instrument makers and natural philosophers, though h"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "he",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Spinoza's lenses gained a reputation for superior quality among contemporaries, such as instrument makers and natural philosophers, though he contributed no maj.",
+      "span": {
+        "quote": "Spinoza's lenses gained a reputation for superior quality among contemporaries, such as instrument makers and natural philosophers, though he contributed no maj"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

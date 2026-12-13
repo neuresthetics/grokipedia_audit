@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0136",
+  "source_text": "Critics of anthropomorphic religion, including Spinoza himself in the Theological-Political Treatise (1670), viewed traditional God-concepts as superstitious projections, privileging instead this impersonal, self-subsistent totality. [13]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Critics of anthropomorphic religion, including Spinoza himself in the Theological-Political Treatise (1670), viewed traditional God-concepts"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "critics",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Critics of anthropomorphic religion, including Spinoza himself in the Theological-Political Treatise (1670), viewed traditional God-concepts as superstitious pr.",
+      "span": {
+        "quote": "Critics of anthropomorphic religion, including Spinoza himself in the Theological-Political Treatise (1670), viewed traditional God-concepts as superstitious pr"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "critics"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

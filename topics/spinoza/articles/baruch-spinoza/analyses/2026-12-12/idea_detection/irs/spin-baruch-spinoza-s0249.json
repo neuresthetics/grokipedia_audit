@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0249",
+  "source_text": "By divorcing interpretation from philosophical presuppositions or ecclesiastical authority, Spinoza aimed to extract practical guidance for virtuous living, fostering piety without superstition and safeguarding intellectual freedom. [99]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "By divorcing interpretation from philosophical presuppositions or ecclesiastical authority, Spinoza aimed to extract practical guidance for"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "By divorcing interpretation from philosophical presuppositions or ecclesiastical authority, Spinoza aimed to extract practical guidance for virtuous living, fos.",
+      "span": {
+        "quote": "By divorcing interpretation from philosophical presuppositions or ecclesiastical authority, Spinoza aimed to extract practical guidance for virtuous living, fos"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

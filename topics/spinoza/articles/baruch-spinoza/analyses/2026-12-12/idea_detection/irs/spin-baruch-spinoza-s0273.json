@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0273",
+  "source_text": "Thus, enlightened rule manifests through structural incentives for the sovereign to prioritize security and tolerance, enabling philosophical inquiry without direct enforcement of rational doctrines. [46]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Thus, enlightened rule manifests through structural incentives for the sovereign to prioritize security and tolerance, enabling philosophica"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Enlightened rule manifests through structural incentives for the sovereign to prioritize security and tolerance, enabling philosophical inquiry without direct e.",
+      "span": {
+        "quote": "enlightened rule manifests through structural incentives for the sovereign to prioritize security and tolerance, enabling philosophical inquiry without direct e"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

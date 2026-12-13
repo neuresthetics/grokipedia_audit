@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0206",
+  "source_text": "Appetite denotes conatus in relation to mind and body conjointly, while desire (cupiditas) emerges when this striving becomes conscious, defining human motivation at its core: \"Desire can be defined as appetite together with consciousness of the appetite\" (Part III, Definition of Affects I). [79] [80]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Appetite denotes conatus in relation to mind and body conjointly, while desire (cupiditas) emerges when this striving becomes conscious, def"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Appetite denotes conatus in relation to mind and body conjointly, while desire (cupiditas) emerges when this striving becomes conscious, defining human motivati.",
+      "span": {
+        "quote": "Appetite denotes conatus in relation to mind and body conjointly, while desire (cupiditas) emerges when this striving becomes conscious, defining human motivati"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

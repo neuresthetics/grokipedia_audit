@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0345",
+  "source_text": "Nothing occurs contingently; the order of nature follows eternally and immutably from God's attributes, rendering all things determined without exception or randomness. [80]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Nothing occurs contingently; the order of nature follows eternally and immutably from God's attributes, rendering all things determined with"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Nothing occurs contingently; the order of nature follows eternally and immutably from God's attributes, rendering all things determined without exception or ran.",
+      "span": {
+        "quote": "Nothing occurs contingently; the order of nature follows eternally and immutably from God's attributes, rendering all things determined without exception or ran"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

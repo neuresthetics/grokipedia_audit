@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0287",
+  "source_text": "Composed in Latin between approximately 1661 and 1675, the treatise was published posthumously in 1677 as part of his Opera Posthuma, following his death on February 21, 1677, due to concerns over censorship and personal safety amid accusations of atheism. [60] [75]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Composed in Latin between approximately 1661 and 1675, the treatise was published posthumously in 1677 as part of his Opera Posthuma, follow"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Composed in Latin between approximately 1661 and 1675, the treatise was published posthumously in 1677 as part of his Opera Posthuma, following his death on Feb.",
+      "span": {
+        "quote": "Composed in Latin between approximately 1661 and 1675, the treatise was published posthumously in 1677 as part of his Opera Posthuma, following his death on Feb"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0213",
+  "source_text": "This deterministic framework derives from the conatus doctrine established earlier, wherein each thing's essence is its striving to persevere in its being; thus, affects reflect transitions in the power of acting inherent to finite modes like human bodies./Part_3#Proposition_6)",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "This deterministic framework derives from the conatus doctrine established earlier, wherein each thing's essence is its striving to persever"
+      },
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "This deterministic framework derives from the conatus doctrine established earlier, wherein each thing's essence is its striving to persevere in its being.",
+      "span": {
+        "quote": "This deterministic framework derives from the conatus doctrine established earlier, wherein each thing's essence is its striving to persevere in its being"
+      },
+      "role": "premise",
+      "hedge": "none",
+      "scope": "truth"
+    },
+    {
+      "id": "c2",
+      "text": "Affects reflect transitions in the power of acting inherent to finite modes like human bodies./Part_3#Proposition_6).",
+      "span": {
+        "quote": "affects reflect transitions in the power of acting inherent to finite modes like human bodies./Part_3#Proposition_6)"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "type": "supports",
+      "source": "c1",
+      "target": "c2",
+      "span": {
+        "quote": "thus"
+      },
+      "warrant": "asserted"
+    }
+  ],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

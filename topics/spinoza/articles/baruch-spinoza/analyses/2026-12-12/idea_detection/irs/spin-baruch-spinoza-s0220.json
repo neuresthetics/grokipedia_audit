@@ -1,0 +1,35 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0220",
+  "source_text": "Passions dominate human experience due to the prevalence of sensory and imaginative knowledge, subjecting individuals to \"bondage\" as external causes drive vacillations in power, akin to \"waves of the sea driven by contrary winds.\" [88]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "Passions dominate human experience due to the prevalence of sensory and imaginative knowledge, subjecting individuals to \"bondage\" as extern"
+      },
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Passions dominate human experience due to the prevalence of sensory and imaginative knowledge, subjecting individuals to \"bondage\" as external causes drive vaci.",
+      "span": {
+        "quote": "Passions dominate human experience due to the prevalence of sensory and imaginative knowledge, subjecting individuals to \"bondage\" as external causes drive vaci"
+      },
+      "role": "conclusion",
+      "hedge": "none",
+      "scope": "truth",
+      "is_argument_or_proposal": true
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}

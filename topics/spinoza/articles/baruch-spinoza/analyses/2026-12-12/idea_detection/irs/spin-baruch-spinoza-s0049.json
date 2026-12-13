@@ -1,0 +1,37 @@
+{
+  "passage_id": "spin-baruch-spinoza-s0049",
+  "source_text": "He faced social ostracism, as the ban prohibited Jews from communicating with him under penalty of excommunication, yet he avoided destitution through support from non-Jewish acquaintances formed during his mercantile days. [25]",
+  "excerpt": true,
+  "steps": [
+    {
+      "id": "s1",
+      "span": {
+        "quote": "He faced social ostracism, as the ban prohibited Jews from communicating with him under penalty of excommunication, yet he avoided destituti"
+      },
+      "claim_ids": [
+        "c1"
+      ],
+      "speaker": "he",
+      "no_argument": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "He faced social ostracism, as the ban prohibited Jews from communicating with him under penalty of excommunication, yet he avoided destitution through support f.",
+      "span": {
+        "quote": "He faced social ostracism, as the ban prohibited Jews from communicating with him under penalty of excommunication, yet he avoided destitution through support f"
+      },
+      "role": "report",
+      "hedge": "none",
+      "scope": "truth",
+      "speaker": "he"
+    }
+  ],
+  "edges": [],
+  "extractor": {
+    "kind": "llm",
+    "model": "cue-extractor-v1",
+    "charity_applied": true
+  }
+}
