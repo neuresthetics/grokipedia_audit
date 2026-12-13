@@ -32,9 +32,9 @@ me: why is the necessary? Why should this be necessary when we have these massiv
 [Pass 2 README](articles/baruch-spinoza/analyses/2026-12-12/README.md), built on a fresh snapshot (2026-12-12). Flags are leads to check, not verdicts.
 
 - **The footnote offset is repaired on the live page.** The list grew from 153 to 169 entries. 375 of 388 markers on unchanged sentences now link to the URL pass 1 judged as intended, and no marker dangles.
-- **Three sentences changed** (C328, C364, C398): Leibniz letters and visit dates, and the 2015 cherem symposium. All three are now cited and supported.
-- **Working as-linked counts:** 143 supported, 125 partly supported, 37 unsupported, 0 miscited, 22 unverifiable, 74 uncited. Most of these rows carry forward pass 1's "intended" verdicts; 11 sentences in the Part III block and the 3 changed sentences were re-read.
-- **Still wrong in the article:** the 2 + 2 = 4 example (C173, C177), the E4P37 locator (C209), the burial near Grotius (C120), the 1678 papal condemnation (C368), and the Einstein "interview" (C383). New: C223 lists wonder as an affect, but Spinoza excludes it.
+- **Three sentences changed** (C328, C364, C398): Leibniz letters and visit dates, and the 2015 cherem symposium. All three are now cited. C398 is supported; C328 and C364 are partly supported (the date and letter fixes hold, but one clause in each is not in a readable cited source).
+- **Working as-linked counts:** 140 supported, 129 partly supported, 36 unsupported, 0 miscited, 22 unverifiable, 74 uncited (corrected on a same-day self-check; the first push said 143/125/37). 385 rows carry forward pass 1's "intended" verdicts without a re-read; 11 sentences in the Part III block, the 3 changed sentences, and 2 spot-checked rows were re-read. A spot check moved 1 of 14 randomly drawn carried rows (C274), plus the known C383 inconsistency, so the carried counts are approximate.
+- **Still wrong in the article:** the 2 + 2 = 4 example (C173, C177), the E4P37 locator (C209), the burial near Grotius (C120), the 1678 papal condemnation (C368), and the Einstein "interview" (C383). New: C223 gives wonder, contempt and generosity as examples of the 48 affects, but Spinoza excludes wonder (and contempt for the same reason), and generosity is not in the list.
 - **fallacy_catalog idea_detection** (`1bfbd61`): 27 possible_issue out of 401; nested peel 0 survive, 2 flagged, 25 open. On a manual read none is a reasoning fault; 19 come from an extractor "who"/WHO artifact.
 
 ## Update 2026-10-15

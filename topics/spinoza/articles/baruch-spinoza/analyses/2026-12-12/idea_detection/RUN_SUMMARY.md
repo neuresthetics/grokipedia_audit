@@ -33,7 +33,7 @@ By entry: appeal-to-authority 25, hasty-generalization 2. Outputs: `out/leads.js
 No outside facts were added.
 
 ```
-cd /workspace/fallacy_catalog
+cd <fallacy_catalog checkout>
 python3 -m idea_detection.nested --context-map <run>/contexts.jsonl --method-record --json <run>/nested_out/lead_irs
 ```
 

@@ -1,0 +1,18 @@
+claim_id,p1_verdict_vs_intended,pass2_cites,fresh_source_readable,spot_check_result,note
+C334,supported,115,yes,holds,"[115] Philosophy Now has 'God, or Nature' (Deus sive Natura) and natura naturans/naturata."
+C311,supported,46 102,yes,holds,"[46] SEP political: model democracy excludes those not sui iuris (women, children, servants), TP 11.2; [102] IEP has 'the most natural' quote and the untimely-death interruption. [102] labels the quote TP: XVI, which is a TTP locator."
+C126,supported,13,yes,holds,[13] SEP gives the definition of God as 'a being absolutely infinite'; Elwes E1D6 matches.
+C386,supported,79 151,yes,holds,[151] Robertson: Spinoza's philosophical psychotherapy pre-empts CBT.
+C123,supported,60,yes,"holds, with a lead","[60] IEP covers substance monism. Pass 1's own reason notes E1D6 defines God, not substance in general, as absolutely infinite; the locator part looks like partly supported. Left as carried; lead to re-judge."
+C313,unsupported,102,yes,holds,"[102] IEP has the 'keep his faith' passage under '(TP: XVI ...)', a TTP ch. 16 locator; the article copies the slip."
+C063,unsupported,25,yes,holds,"[25] Murphy: lens-grinding gave an independent income; nothing on rent, furnishings or aid to associates."
+C274,unsupported,6,yes (newly),CHANGED to partly supported,[6] was not reachable in pass 1; fresh [6] Cambridge page says the TTP 'was published anonymously in 1670'. 1665-1669 and Rieuwertsz not in it. Moved to data/pass2_checks.csv.
+C362,unsupported,132,yes,holds,"[132] discusses Spinoza's refutation of empiricism, not empiricist objections to him."
+C130,partly supported,60 62,yes,holds,Teleology discussed in [60]; Daoist names appear in [62] only in its bibliography.
+C391,partly supported,156,yes,holds,[156] NDPR: naturalism and determinism make his political philosophy 'an awkward fit'; the rest is not shown.
+C027,partly supported,13,yes,holds,"[13] SEP: medieval Jewish rationalism among influences, Maimonides; 'likely occurred later' not shown."
+C005,unverifiable,7,no (fetch failed),holds,[7] Wiley not read this pass either.
+C231,unverifiable,97,no (fetch failed),holds,[97] ResearchGate not read this pass either.
+C383,supported,148 149,yes,CHANGED to partly supported,Pass 1 counted it supported while naming 'interview' as an error. [148] has the Goldstein reply; no '1929' or interview in [148] or [149]. Moved to data/pass2_checks.csv.
+C368,unsupported,137 138 139,yes,holds,No '1678' papal condemnation in [137]-[139]; [138] mentions the Papal Index only for a 1738 listing of another book.
+C120,unsupported,50,no (fetch failed),not re-read,"[50] EMLO not fetched this pass; pass 1 finding (de Witt, not Grotius) stands unverified this pass."
